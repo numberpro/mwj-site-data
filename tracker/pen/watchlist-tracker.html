@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watchlist Tracker</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      background: #fff;
+      color: #1a1a1a;
+      padding: 24px;
+      max-width: 1100px;
+      margin: 0 auto;
+      line-height: 1.5;
+    }
+
+    h1 { font-size: 2.2rem; font-weight: 700; margin-bottom: 12px; }
+
+    .intro { color: #444; font-size: 1.05rem; margin-bottom: 4px; }
+
+    .as-of { color: #888; font-size: 0.85rem; margin-bottom: 16px; }
+
+    .privacy-note {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      color: #166534;
+      margin-bottom: 24px;
+    }
+    .privacy-note strong { color: #14532d; }
+
+    .notice {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      color: #92400e;
+      margin-bottom: 16px;
+    }
+    .notice:empty { display: none; }
+
+    /* Brand buttons */
+    .brands { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .brand-btn {
+      border: 1px solid #ddd;
+      background: #fff;
+      border-radius: 999px;
+      padding: 7px 16px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      color: #333;
+    }
+    .brand-btn:hover { border-color: #999; }
+    .brand-btn[aria-pressed="true"] { background: #1a1a1a; border-color: #1a1a1a; color: #fff; }
+
+    /* Filters */
+    .filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; align-items: flex-end; }
+    .filter-group { display: flex; flex-direction: column; gap: 4px; }
+    .filter-group label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .filter-group select, .filter-group input[type="search"] {
+      padding: 8px 12px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      background: #fff;
+      min-width: 140px;
+    }
+    .filter-group select { cursor: pointer; }
+    .filter-group input[type="search"] { min-width: 220px; }
+    .filter-group select:hover, .filter-group input[type="search"]:hover { border-color: #999; }
+
+    .scope-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-bottom: 28px; font-size: 0.9rem; color: #444; }
+    .scope-row label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+    .reset-btn { background: none; border: none; color: #2563eb; cursor: pointer; font-size: 0.9rem; padding: 0; }
+    .reset-btn:hover { text-decoration: underline; }
+
+    /* Sections */
+    .section { margin-bottom: 40px; }
+    .section-header { margin-bottom: 16px; }
+    .section-header h2 { font-size: 1.4rem; font-weight: 600; }
+    .section-header p { color: #666; font-size: 0.9rem; margin-top: 2px; }
+
+    .empty-state {
+      background: #f9fafb;
+      border: 1px dashed #d1d5db;
+      border-radius: 8px;
+      padding: 32px;
+      text-align: center;
+      color: #6b7280;
+    }
+
+    /* Table */
+    .table-container { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th {
+      text-align: left;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 12px 10px;
+      border-bottom: 2px solid #eee;
+      white-space: nowrap;
+    }
+    th.num, td.num { text-align: right; }
+    th:first-child { width: 40px; }
+    .sort-btn {
+      background: none;
+      border: none;
+      font: inherit;
+      color: inherit;
+      text-transform: inherit;
+      letter-spacing: inherit;
+      cursor: pointer;
+      padding: 0;
+    }
+    .sort-btn:hover { color: #333; }
+    th.sorted-asc .sort-btn::after { content: ' ↑'; }
+    th.sorted-desc .sort-btn::after { content: ' ↓'; }
+
+    td { padding: 14px 10px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+    tr:hover { background: #fafafa; }
+
+    .star-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3rem;
+      color: #d1d5db;
+      transition: color 0.15s, transform 0.15s;
+      padding: 4px;
+    }
+    .star-btn:hover { color: #fbbf24; transform: scale(1.1); }
+    .star-btn.active { color: #f59e0b; }
+
+    .model-name { font-weight: 600; color: #1a1a1a; }
+    .model-details { font-size: 0.85rem; color: #888; margin-top: 3px; }
+    .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      border-radius: 4px;
+      padding: 1px 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+      background: #f3f4f6;
+      color: #6b7280;
+    }
+
+    .price, .premium, .trend { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .sub { display: block; font-size: 0.8rem; font-weight: 400; color: #888; margin-top: 2px; }
+    .positive { color: #16a34a; }
+    .negative { color: #dc2626; }
+    .muted { color: #bbb; font-weight: 400; }
+
+    .volatility-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .volatility-badge.stable { background: #dcfce7; color: #166534; }
+    .volatility-badge.moderate { background: #fef9c3; color: #854d0e; }
+    .volatility-badge.volatile { background: #fee2e2; color: #991b1b; }
+    .volatility-badge.na { background: #f3f4f6; color: #6b7280; }
+
+    .gone-row td { color: #999; }
+    .remove-btn { background: none; border: 1px solid #ddd; border-radius: 6px; padding: 3px 10px; cursor: pointer; font-size: 0.8rem; color: #555; }
+
+    .more-btn {
+      display: block;
+      margin: 16px auto 0;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 8px 18px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .more-btn:hover { border-color: #999; }
+
+    .legend { font-size: 0.8rem; color: #888; margin-top: 10px; }
+
+    @media (max-width: 768px) {
+      body { padding: 16px; }
+      h1 { font-size: 1.6rem; }
+      .filters { gap: 8px; }
+      .filter-group select { min-width: 100px; font-size: 0.85rem; padding: 6px 8px; }
+      .filter-group input[type="search"] { min-width: 0; width: 100%; }
+      .filter-group.search { flex-basis: 100%; }
+      .model-details { font-size: 0.75rem; }
+      td, th { padding: 10px 6px; }
+      .price, .premium, .trend { font-size: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Watchlist Tracker</h1>
+  <p class="intro">Track your favorite watches in one place. Save references, monitor market prices, and spot trends.</p>
+  <p class="as-of" id="as-of">Loading prices…</p>
+
+  <div class="privacy-note">
+    <strong>🔒 Your data is private.</strong> Your watchlist is saved locally on this device and browser. Your data never leaves your device.
+  </div>
+
+  <div class="notice" id="notice" role="status"></div>
+
+  <div class="brands" id="brands" role="group" aria-label="Brand"></div>
+
+  <div class="filters">
+    <div class="filter-group search">
+      <label for="filter-search">Search</label>
+      <input type="search" id="filter-search" placeholder="Model or reference" autocomplete="off">
+    </div>
+    <div class="filter-group">
+      <label for="filter-material">Material</label>
+      <select id="filter-material"></select>
+    </div>
+    <div class="filter-group">
+      <label for="filter-size">Size</label>
+      <select id="filter-size"></select>
+    </div>
+    <div class="filter-group">
+      <label for="filter-dial">Dial Color</label>
+      <select id="filter-dial"></select>
+    </div>
+    <div class="filter-group">
+      <label for="filter-risk">Risk</label>
+      <select id="filter-risk">
+        <option value="all">All</option>
+        <option value="stable">Low</option>
+        <option value="moderate">Medium</option>
+        <option value="volatile">High</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label for="filter-premium">Premium</label>
+      <select id="filter-premium">
+        <option value="all">All</option>
+        <option value="above">Above Retail</option>
+        <option value="below">Below Retail</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="scope-row">
+    <label><input type="checkbox" id="show-all"> Show all references, including discontinued</label>
+    <button type="button" class="reset-btn" id="reset-filters">Clear filters</button>
+  </div>
+
+  <div class="section" id="watchlist-section">
+    <div class="section-header">
+      <h2>My Watchlist</h2>
+      <p id="watchlist-count">Tracking 0 references</p>
+    </div>
+    <div id="watchlist-container">
+      <div class="empty-state">Click the star next to any watch to add it to your watchlist.</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <h2 id="all-title">Featured References</h2>
+      <p id="all-count">Loading…</p>
+    </div>
+    <div id="all-container"></div>
+    <p class="legend">Dealer is the average dealer asking price; the line under it compares it with the market price. 3M and 6M are market price changes over the past 3 and 6 months. Risk is WatchCharts' risk score (0 to 100).</p>
+  </div>
+
+  <script>
+    // =====================================================
+    // SETTINGS
+    // Prices are no longer in this code. They load from the
+    // mwj-site-data repository on GitHub. To refresh prices,
+    // update the files there; nothing here needs to change.
+    // =====================================================
+    const DATA_URL = 'https://raw.githubusercontent.com/numberpro/mwj-site-data/main/data/tracker/';
+    const DEFAULT_BRAND = 'rolex';     // brand selected when the page opens ('all' for every brand)
+    const RISK_LOW_BELOW = 35;         // risk score under this = Low
+    const RISK_HIGH_ABOVE = 60;        // risk score over this = High
+    const PAGE_SIZE = 150;             // rows shown before "Show more"
+
+    // =====================================================
+    // APP LOGIC - No need to edit below this line
+    // =====================================================
+    const OLD_KEY = 'watchlist-bookmarks';   // first tracker: array of Rolex refs
+    const KEY = 'mwj-watchlist-v2';          // array of ids like "rolex:126610LV"
+    const CACHE_KEY = 'mwj-tracker-cache-v1';
+
+    const storage = {
+      get(key, fallback) {
+        try {
+          const item = localStorage.getItem(key);
+          return item ? JSON.parse(item) : fallback;
+        } catch (e) { return fallback; }
+      },
+      set(key, value) {
+        try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+        catch (e) { return false; }   // storage unavailable: works for this visit only
+      }
+    };
+
+    // Bring over stars saved by the first tracker (Rolex only). The old list is left untouched.
+    function loadBookmarks() {
+      const saved = storage.get(KEY, null);
+      if (Array.isArray(saved)) return saved;
+      const old = storage.get(OLD_KEY, []);
+      const migrated = Array.isArray(old) ? old.filter(r => typeof r === 'string').map(r => 'rolex:' + r) : [];
+      storage.set(KEY, migrated);
+      return migrated;
+    }
+
+    let bookmarks = loadBookmarks();
+    let brands = [];            // [{slug, name, pull_date}]
+    let rows = [];              // every priced row, all brands
+    let unpriced = [];          // refs without a market price
+    let byId = new Map();
+    let currentBrand = DEFAULT_BRAND;
+    let currentSort = { column: 'featured', direction: 'asc' };
+    let shownLimit = PAGE_SIZE;
+    let filters = { search: '', material: 'all', size: 'all', dial: 'all', risk: 'all', premium: 'all', showAll: false };
+
+    const $ = id => document.getElementById(id);
+
+    function esc(value) {
+      return String(value == null ? '' : value)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    const isNum = v => typeof v === 'number' && isFinite(v);
+
+    // ---------- value helpers ----------
+    function riskLevel(score) {
+      if (!isNum(score)) return 'na';
+      if (score < RISK_LOW_BELOW) return 'stable';
+      if (score <= RISK_HIGH_ABOVE) return 'moderate';
+      return 'volatile';
+    }
+    const RISK_LABELS = { stable: 'Low', moderate: 'Medium', volatile: 'High', na: 'N/A' };
+
+    function premiumPct(w) {
+      return isNum(w.market) && isNum(w.retail) && w.retail > 0 ? ((w.market - w.retail) / w.retail) * 100 : null;
+    }
+    function dealerPct(w) {
+      return isNum(w.dealer) && isNum(w.market) && w.market > 0 ? ((w.dealer - w.market) / w.market) * 100 : null;
+    }
+    function formatPrice(p) { return isNum(p) ? '$' + Math.round(p).toLocaleString('en-US') : '—'; }
+    function formatPct(p, digits) {
+      if (!isNum(p)) return '—';
+      const s = p.toFixed(digits);
+      return (p > 0 && Number(s) !== 0 ? '+' : '') + s + '%';
+    }
+    function signClass(p) { return !isNum(p) ? 'muted' : p > 0 ? 'positive' : p < 0 ? 'negative' : ''; }
+
+    function sizeBucket(mm) {
+      if (!isNum(mm)) return null;
+      if (mm < 34) return 'u34';
+      if (mm < 37) return '34';
+      if (mm < 40) return '37';
+      if (mm < 42) return '40';
+      if (mm < 44) return '42';
+      return '44';
+    }
+    const SIZE_LABELS = { u34: 'Under 34mm', '34': '34–36mm', '37': '37–39mm', '40': '40–41mm', '42': '42–43mm', '44': '44mm+' };
+    const SIZE_ORDER = ['u34', '34', '37', '40', '42', '44'];
+
+    function dialGroup(dial) {
+      if (!dial) return null;
+      const d = dial.toLowerCase();
+      if (d.includes('silver') || d.includes('white')) return 'White/Silver';
+      if (d.includes('champagne') || d.includes('gold')) return 'Champagne/Gold';
+      if (d.includes('mother')) return 'Mother of Pearl';
+      const first = dial.split('/')[0].trim();
+      return first.charAt(0).toUpperCase() + first.slice(1);
+    }
+
+    function formatSize(mm) { return isNum(mm) ? (Math.round(mm * 10) / 10) + 'mm' : ''; }
+
+    function normalize(s) { return String(s || '').toLowerCase().replace(/[\s\-.]/g, ''); }
+    function matchesSearch(w, q) {
+      if (!q) return true;
+      return normalize(w.ref).includes(q) || normalize(w.model).includes(q) || normalize(w.brand + w.model).includes(q);
+    }
+
+    // ---------- scope and filters ----------
+    function inBrand(w) { return currentBrand === 'all' || w.id.startsWith(currentBrand + ':'); }
+
+    // Rows the filter menus are built from: the brand, and featured only unless widened.
+    function scopeRows() {
+      const q = normalize(filters.search);
+      const wide = filters.showAll || q;
+      return rows.filter(w => inBrand(w) && (wide || w.featured));
+    }
+
+    function matchesFilters(w) {
+      if (!matchesSearch(w, normalize(filters.search))) return false;
+      if (filters.material !== 'all' && w.material !== filters.material) return false;
+      if (filters.size !== 'all' && sizeBucket(w.size_mm) !== filters.size) return false;
+      if (filters.dial !== 'all' && dialGroup(w.dial) !== filters.dial) return false;
+      if (filters.risk !== 'all' && riskLevel(w.risk_score) !== filters.risk) return false;
+      const prem = premiumPct(w);
+      if (filters.premium === 'above' && !(prem !== null && prem >= 0)) return false;
+      if (filters.premium === 'below' && !(prem !== null && prem < 0)) return false;
+      return true;
+    }
+
+    function fillSelect(el, allLabel, values, labels) {
+      const keep = el.value;
+      el.innerHTML = '<option value="all">' + esc(allLabel) + '</option>' +
+        values.map(v => '<option value="' + esc(v) + '">' + esc(labels ? labels[v] : v) + '</option>').join('');
+      el.value = values.includes(keep) ? keep : 'all';
+      return el.value;
+    }
+
+    function buildFilterOptions() {
+      const scope = scopeRows();
+      const mats = [...new Set(scope.map(w => w.material).filter(Boolean))].sort();
+      const sizes = SIZE_ORDER.filter(b => scope.some(w => sizeBucket(w.size_mm) === b));
+      const dials = [...new Set(scope.map(w => dialGroup(w.dial)).filter(Boolean))].sort();
+      filters.material = fillSelect($('filter-material'), 'All Materials', mats);
+      filters.size = fillSelect($('filter-size'), 'All Sizes', sizes, SIZE_LABELS);
+      filters.dial = fillSelect($('filter-dial'), 'All Colors', dials);
+    }
+
+    // ---------- sorting ----------
+    function sortValue(w, column) {
+      switch (column) {
+        case 'model': return (w.brand + ' ' + w.model + ' ' + w.ref).toLowerCase();
+        case 'market': return w.market;
+        case 'premium': return premiumPct(w);
+        case 'dealer': return dealerPct(w);
+        case 'trend3m': return w.trend_3m_pct;
+        case 'trend6m': return w.trend_6m_pct;
+        case 'risk': return w.risk_score;
+        default: return w._order;    // curated order, then the rest
+      }
+    }
+
+    function sortWatches(list) {
+      const dir = currentSort.direction === 'asc' ? 1 : -1;
+      return [...list].sort((a, b) => {
+        const va = sortValue(a, currentSort.column), vb = sortValue(b, currentSort.column);
+        const na = va === null || va === undefined, nb = vb === null || vb === undefined;
+        if (na || nb) return na === nb ? 0 : na ? 1 : -1;   // blanks always last
+        if (typeof va === 'string') return va.localeCompare(vb, undefined, { numeric: true }) * dir;
+        return (va - vb) * dir;
+      });
+    }
+
+    // ---------- bookmarks ----------
+    const isBookmarked = id => bookmarks.includes(id);
+    function toggleBookmark(id) {
+      bookmarks = isBookmarked(id) ? bookmarks.filter(b => b !== id) : [...bookmarks, id];
+      storage.set(KEY, bookmarks);
+      render();
+    }
+
+    // ---------- rendering ----------
+    const COLUMNS = [
+      { key: 'model', label: 'Model' },
+      { key: 'market', label: 'Market Price', num: true },
+      { key: 'premium', label: 'VS Retail', num: true },
+      { key: 'dealer', label: 'Dealer', num: true },
+      { key: 'trend3m', label: '3M', num: true },
+      { key: 'trend6m', label: '6M', num: true },
+      { key: 'risk', label: 'Risk' }
+    ];
+
+    function headerHtml() {
+      return '<thead><tr><th scope="col"><span class="visually-hidden" style="position:absolute;left:-9999px">Watchlist</span></th>' +
+        COLUMNS.map(c => {
+          const sorted = currentSort.column === c.key ? ' sorted-' + currentSort.direction : '';
+          const aria = currentSort.column === c.key ? ' aria-sort="' + (currentSort.direction === 'asc' ? 'ascending' : 'descending') + '"' : '';
+          return '<th scope="col" class="' + (c.num ? 'num' : '') + sorted + '"' + aria + '>' +
+            '<button type="button" class="sort-btn" data-sort="' + c.key + '">' + c.label + '</button></th>';
+        }).join('') + '</tr></thead>';
+    }
+
+    function rowHtml(w) {
+      const starred = isBookmarked(w.id);
+      const prem = premiumPct(w);
+      const dPct = dealerPct(w);
+      const level = riskLevel(w.risk_score);
+      const details = [w.ref, w.material, formatSize(w.size_mm), w.dial].filter(Boolean).map(esc).join(' · ');
+      const brandLine = currentBrand === 'all' || w.id.split(':')[0] !== currentBrand ? esc(w.brand) + ' ' : '';
+      const tag = w.status === 'discontinued' ? '<span class="tag">Discontinued</span>' : '';
+      const riskText = isNum(w.risk_score) ? RISK_LABELS[level] + ' · ' + Math.round(w.risk_score) : 'N/A';
+      return '<tr>' +
+        '<td><button type="button" class="star-btn' + (starred ? ' active' : '') + '" data-id="' + esc(w.id) + '"' +
+          ' aria-pressed="' + starred + '" aria-label="' + (starred ? 'Remove ' : 'Add ') + esc(w.model + ' ' + w.ref) + (starred ? ' from' : ' to') + ' watchlist">' +
+          (starred ? '★' : '☆') + '</button></td>' +
+        '<td><div class="model-name">' + brandLine + esc(w.model) + tag + '</div><div class="model-details">' + details + '</div></td>' +
+        '<td class="num price">' + formatPrice(w.market) + '</td>' +
+        '<td class="num premium ' + signClass(prem) + '">' + formatPct(prem, 0) +
+          (isNum(w.retail) ? '<span class="sub">Retail ' + formatPrice(w.retail) + '</span>' : '') + '</td>' +
+        '<td class="num price">' + formatPrice(w.dealer) +
+          (dPct !== null ? '<span class="sub">' + formatPct(dPct, 0) + ' vs market</span>' : '') + '</td>' +
+        '<td class="num trend ' + signClass(w.trend_3m_pct) + '">' + formatPct(w.trend_3m_pct, 1) + '</td>' +
+        '<td class="num trend ' + signClass(w.trend_6m_pct) + '">' + formatPct(w.trend_6m_pct, 1) + '</td>' +
+        '<td><span class="volatility-badge ' + level + '">' + riskText + '</span></td>' +
+        '</tr>';
+    }
+
+    function goneRowHtml(id, label, reason) {
+      return '<tr class="gone-row"><td><button type="button" class="star-btn active" data-id="' + esc(id) + '" aria-pressed="true" aria-label="Remove ' + esc(label) + ' from watchlist">★</button></td>' +
+        '<td colspan="' + COLUMNS.length + '"><div class="model-name">' + esc(label) + '</div><div class="model-details">' + esc(reason) +
+        ' <button type="button" class="remove-btn" data-id="' + esc(id) + '">Remove</button></div></td></tr>';
+    }
+
+    function tableHtml(bodyRows) {
+      return '<div class="table-container"><table>' + headerHtml() + '<tbody>' + bodyRows + '</tbody></table></div>';
+    }
+
+    function renderWatchlist() {
+      const found = [], gone = [];
+      bookmarks.forEach(id => {
+        const w = byId.get(id);
+        if (w) { found.push(w); return; }
+        if (!rows.length) return;   // data not loaded yet
+        const u = unpriced.find(x => x.id === id);
+        const [slug, ref] = id.split(':');
+        const b = brands.find(x => x.slug === slug);
+        if (!b && slug !== 'rolex') return;   // brand not on the tracker right now
+        const label = (b ? b.name + ' ' : '') + (u ? u.model + ' ' + u.ref : ref);
+        gone.push(goneRowHtml(id, label, u ? 'No current market price.' : 'No longer tracked.'));
+      });
+      const count = found.length + gone.length;
+      $('watchlist-count').textContent = 'Tracking ' + count + ' reference' + (count !== 1 ? 's' : '');
+      $('watchlist-container').innerHTML = count === 0
+        ? '<div class="empty-state">Click the star next to any watch to add it to your watchlist.</div>'
+        : tableHtml(sortWatches(found).map(rowHtml).join('') + gone.join(''));
+    }
+
+    function renderSearchNotice() {
+      const q = normalize(filters.search);
+      if (q.length < 3) { $('notice').textContent = ''; return; }
+      const hits = unpriced.filter(u => (currentBrand === 'all' || u.id.startsWith(currentBrand + ':')) &&
+        (normalize(u.ref).includes(q) || normalize(u.model).includes(q)));
+      if (!hits.length) { $('notice').textContent = ''; return; }
+      const names = hits.slice(0, 5).map(u => esc(u.model + ' ' + u.ref)).join(', ') + (hits.length > 5 ? ' and ' + (hits.length - 5) + ' more' : '');
+      const allDisc = hits.every(u => u.status === 'discontinued');
+      const allCurrent = hits.every(u => u.status !== 'discontinued');
+      const msg = allDisc ? (hits.length === 1 ? 'This discontinued model has' : 'These discontinued models have')
+        : allCurrent ? (hits.length === 1 ? 'This model has' : 'These models have')
+        : 'These models have';
+      $('notice').innerHTML = '<strong>' + names + ':</strong> ' + msg + ' no current market price' + (allCurrent ? ' yet' : '') + ', so ' + (hits.length === 1 ? 'it is' : 'they are') + ' not listed.';
+    }
+
+    function render() {
+      renderWatchlist();
+      renderSearchNotice();
+
+      const wide = filters.showAll || normalize(filters.search);
+      const list = sortWatches(scopeRows().filter(matchesFilters));
+      const shown = list.slice(0, shownLimit);
+
+      $('all-title').textContent = wide ? 'All References' : 'Featured References';
+      $('all-count').textContent = rows.length
+        ? 'Showing ' + (shown.length < list.length ? shown.length + ' of ' : '') + list.length + ' reference' + (list.length !== 1 ? 's' : '')
+        : $('all-count').textContent;
+
+      if (!rows.length) return;
+      if (!list.length) {
+        $('all-container').innerHTML = '<div class="empty-state">No watches match these filters.</div>';
+        return;
+      }
+      $('all-container').innerHTML = tableHtml(shown.map(rowHtml).join('')) +
+        (list.length > shown.length ? '<button type="button" class="more-btn" id="show-more">Show more (' + (list.length - shown.length) + ' left)</button>' : '');
+    }
+
+    function renderBrands() {
+      const opts = [{ slug: 'all', name: 'All Brands' }].concat(brands);
+      $('brands').innerHTML = opts.map(b =>
+        '<button type="button" class="brand-btn" data-brand="' + esc(b.slug) + '" aria-pressed="' + (b.slug === currentBrand) + '">' + esc(b.name) + '</button>'
+      ).join('');
+    }
+
+    function renderAsOf(fromCache) {
+      const dates = [...new Set(brands.map(b => b.pull_date).filter(Boolean))].sort();
+      const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+      const text = dates.length ? 'Prices as of ' + fmt(dates[dates.length - 1]) + ' · Source: WatchCharts' : '';
+      $('as-of').textContent = text + (fromCache ? ' (saved copy)' : '');
+    }
+
+    // ---------- data loading ----------
+    function useData(data) {
+      brands = data.brands;
+      rows = []; unpriced = [];
+      data.files.forEach(file => {
+        (file.rows || []).forEach((w, i) => {
+          if (!w || !w.id) return;
+          w._order = (w.featured ? 0 : 100000) + i;
+          rows.push(w);
+        });
+        (file.unpriced || []).forEach(u => { if (u && u.id) unpriced.push(u); });
+      });
+      byId = new Map(rows.map(w => [w.id, w]));
+      if (currentBrand !== 'all' && !brands.some(b => b.slug === currentBrand)) currentBrand = brands.length ? brands[0].slug : 'all';
+    }
+
+    async function fetchJson(url) {
+      const res = await fetch(url, { cache: 'no-cache' });
+      if (!res.ok) throw new Error(url + ' ' + res.status);
+      return res.json();
+    }
+
+    async function loadData() {
+      try {
+        const index = await fetchJson(DATA_URL + 'index.json');
+        const list = (index.brands || []).filter(b => b && b.slug && b.file);
+        const results = await Promise.allSettled(list.map(b => fetchJson(DATA_URL + b.file)));
+        const okBrands = [], files = [];
+        results.forEach((r, i) => {
+          if (r.status === 'fulfilled') { okBrands.push(list[i]); files.push(r.value); }
+        });
+        if (!files.length) throw new Error('no brand files loaded');
+        const data = { brands: okBrands, files };
+        storage.set(CACHE_KEY, data);
+        useData(data);
+        renderAsOf(false);
+        if (okBrands.length < list.length) {
+          $('notice').textContent = 'Some brands could not be loaded right now. Try refreshing the page.';
+        }
+      } catch (err) {
+        const cached = storage.get(CACHE_KEY, null);
+        if (cached && cached.files) {
+          useData(cached);
+          renderAsOf(true);
+          $('as-of').textContent += ' · Live prices could not be loaded, so these may be out of date.';
+        } else {
+          $('as-of').textContent = '';
+          $('all-count').textContent = '';
+          $('all-container').innerHTML = '<div class="empty-state">Prices could not be loaded right now. Please refresh the page in a minute.</div>';
+          return;
+        }
+      }
+      renderBrands();
+      buildFilterOptions();
+      render();
+    }
+
+    // ---------- events ----------
+    document.addEventListener('click', e => {
+      const star = e.target.closest('.star-btn, .remove-btn');
+      if (star) { toggleBookmark(star.dataset.id); return; }
+
+      const sortBtn = e.target.closest('.sort-btn');
+      if (sortBtn) {
+        const column = sortBtn.dataset.sort;
+        if (currentSort.column === column) {
+          currentSort.direction = currentSort.direction === 'asc' ? 'desc' : 'asc';
+        } else {
+          currentSort.column = column;
+          currentSort.direction = column === 'model' ? 'asc' : 'desc';
+        }
+        render();
+        return;
+      }
+
+      const brandBtn = e.target.closest('.brand-btn');
+      if (brandBtn) {
+        currentBrand = brandBtn.dataset.brand;
+        shownLimit = PAGE_SIZE;
+        renderBrands();
+        buildFilterOptions();
+        render();
+        return;
+      }
+
+      if (e.target.id === 'show-more') { shownLimit += PAGE_SIZE; render(); return; }
+
+      if (e.target.id === 'reset-filters') {
+        filters = { search: '', material: 'all', size: 'all', dial: 'all', risk: 'all', premium: 'all', showAll: false };
+        $('filter-search').value = '';
+        $('show-all').checked = false;
+        $('filter-risk').value = 'all';
+        $('filter-premium').value = 'all';
+        currentSort = { column: 'featured', direction: 'asc' };
+        shownLimit = PAGE_SIZE;
+        buildFilterOptions();
+        render();
+      }
+    });
+
+    [['filter-material', 'material'], ['filter-size', 'size'], ['filter-dial', 'dial'], ['filter-risk', 'risk'], ['filter-premium', 'premium']]
+      .forEach(([id, key]) => $(id).addEventListener('change', e => { filters[key] = e.target.value; shownLimit = PAGE_SIZE; render(); }));
+
+    $('show-all').addEventListener('change', e => {
+      filters.showAll = e.target.checked;
+      shownLimit = PAGE_SIZE;
+      buildFilterOptions();
+      render();
+    });
+
+    let searchTimer;
+    $('filter-search').addEventListener('input', e => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        filters.search = e.target.value.trim();
+        shownLimit = PAGE_SIZE;
+        buildFilterOptions();
+        render();
+      }, 200);
+    });
+
+    $('filter-material').innerHTML = '<option value="all">All Materials</option>';
+    $('filter-size').innerHTML = '<option value="all">All Sizes</option>';
+    $('filter-dial').innerHTML = '<option value="all">All Colors</option>';
+    renderWatchlist();
+    loadData();
+  </script>
+</body>
+</html>
