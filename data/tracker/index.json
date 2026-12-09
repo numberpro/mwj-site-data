@@ -1,0 +1,10 @@
+{
+ "brands": [
+  {
+   "slug": "rolex",
+   "name": "Rolex",
+   "file": "rolex.json",
+   "pull_date": "2026-12-07"
+  }
+ ]
+}

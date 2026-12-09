@@ -1,0 +1,2445 @@
+{
+ "brand": "Rolex",
+ "slug": "rolex",
+ "source": "WatchCharts",
+ "pull_date": "2026-12-07",
+ "rows": [
+  {
+   "id": "rolex:126300",
+   "ref": "126300",
+   "brand": "Rolex",
+   "model": "Datejust 41",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 8950,
+   "market": 9659,
+   "risk_score": 44,
+   "trend_1y_pct": 0.8
+  },
+  {
+   "id": "rolex:126334",
+   "ref": "126334",
+   "brand": "Rolex",
+   "model": "Datejust 41",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 11650,
+   "market": 13982,
+   "risk_score": 31,
+   "trend_1y_pct": 5.6
+  },
+  {
+   "id": "rolex:126720",
+   "ref": "126720",
+   "brand": "Rolex",
+   "model": "Sprite GMT-Master II",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 12300,
+   "market": 15879,
+   "risk_score": 62,
+   "trend_1y_pct": -1.6
+  },
+  {
+   "id": "rolex:226570",
+   "ref": "226570",
+   "brand": "Rolex",
+   "model": "Explorer II",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 10600,
+   "market": 10605,
+   "risk_score": 57,
+   "trend_1y_pct": 1.1
+  },
+  {
+   "id": "rolex:126610LV",
+   "ref": "126610LV",
+   "brand": "Rolex",
+   "model": "Submariner Date",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 11900,
+   "market": 14257,
+   "risk_score": 54,
+   "trend_1y_pct": 2.2
+  },
+  {
+   "id": "rolex:126713",
+   "ref": "126713",
+   "brand": "Rolex",
+   "model": "GMT-Master II",
+   "material": "Gold/Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 20450,
+   "market": 20508,
+   "risk_score": 47,
+   "trend_1y_pct": 2.6
+  },
+  {
+   "id": "rolex:126710GRNR",
+   "ref": "126710GRNR",
+   "brand": "Rolex",
+   "model": "GMT-Master II (Bruce Wayne)",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 11800,
+   "market": 20059,
+   "risk_score": 56,
+   "trend_1y_pct": 4.3
+  },
+  {
+   "id": "rolex:126613LB",
+   "ref": "126613LB",
+   "brand": "Rolex",
+   "model": "Submariner Date",
+   "material": "Gold/Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "300M",
+   "retail": 19450,
+   "market": 16800,
+   "risk_score": 50,
+   "trend_1y_pct": 1.6
+  },
+  {
+   "id": "rolex:126711CHNR",
+   "ref": "126711CHNR",
+   "brand": "Rolex",
+   "model": "GMT-Master II (Root Beer)",
+   "material": "Gold/Steel",
+   "size_mm": 40,
+   "dial": "Brown",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 20050,
+   "market": 18410,
+   "risk_score": 53,
+   "trend_1y_pct": 1.4
+  },
+  {
+   "id": "rolex:126200",
+   "ref": "126200",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Blue",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 8150,
+   "market": 8867,
+   "risk_score": 31,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "rolex:126900",
+   "ref": "126900",
+   "brand": "Rolex",
+   "model": "Air-King",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 8150,
+   "market": 8238,
+   "risk_score": 42,
+   "trend_1y_pct": 5.5
+  },
+  {
+   "id": "rolex:126622",
+   "ref": "126622",
+   "brand": "Rolex",
+   "model": "Yacht-Master",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 13200,
+   "market": 13505,
+   "risk_score": 56,
+   "trend_1y_pct": -1.9
+  },
+  {
+   "id": "rolex:134300",
+   "ref": "134300",
+   "brand": "Rolex",
+   "model": "Oyster Perpetual",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Green",
+   "dial_options": [
+    "Champagne",
+    "Green",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 7050,
+   "market": 9955,
+   "risk_score": 65,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "rolex:126515",
+   "ref": "126515",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Pink",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 44800,
+   "market": 46881,
+   "risk_score": 42,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "rolex:126331",
+   "ref": "126331",
+   "brand": "Rolex",
+   "model": "Datejust 41",
+   "material": "Gold/Steel",
+   "size_mm": 41,
+   "dial": "Brown",
+   "dial_options": [
+    "Grey",
+    "Pink",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 17550,
+   "market": 16889,
+   "risk_score": 32,
+   "trend_1y_pct": 5.1
+  },
+  {
+   "id": "rolex:228235",
+   "ref": "228235",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 54200,
+   "market": 52928,
+   "risk_score": 33,
+   "trend_1y_pct": 8.9
+  },
+  {
+   "id": "rolex:126500",
+   "ref": "126500",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 16900,
+   "market": 31644,
+   "risk_score": 48,
+   "trend_1y_pct": 3.2
+  },
+  {
+   "id": "rolex:124270",
+   "ref": "124270",
+   "brand": "Rolex",
+   "model": "Explorer",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 7900,
+   "market": 7935,
+   "risk_score": 43,
+   "trend_1y_pct": 9.4
+  },
+  {
+   "id": "rolex:126613LN",
+   "ref": "126613LN",
+   "brand": "Rolex",
+   "model": "Submariner Date",
+   "material": "Gold/Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 19450,
+   "market": 15214,
+   "risk_score": 61,
+   "trend_1y_pct": -2.8
+  },
+  {
+   "id": "rolex:136660",
+   "ref": "136660",
+   "brand": "Rolex",
+   "model": "Deepsea Sea-Dweller",
+   "material": "Steel",
+   "size_mm": 44,
+   "dial": "Blue",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "3900M",
+   "retail": 15550,
+   "market": 13582,
+   "risk_score": 64,
+   "trend_1y_pct": -4.1
+  },
+  {
+   "id": "rolex:224270",
+   "ref": "224270",
+   "brand": "Rolex",
+   "model": "Explorer",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 8350,
+   "market": 8546,
+   "risk_score": 46,
+   "trend_1y_pct": 6.5
+  },
+  {
+   "id": "rolex:124060",
+   "ref": "124060",
+   "brand": "Rolex",
+   "model": "Submariner",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 10050,
+   "market": 12120,
+   "risk_score": 43,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "rolex:126621",
+   "ref": "126621",
+   "brand": "Rolex",
+   "model": "Yacht-Master 40 Rolesor Everose",
+   "material": "Gold/Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 19750,
+   "market": 15281,
+   "risk_score": 54,
+   "trend_1y_pct": -1
+  },
+  {
+   "id": "rolex:278274",
+   "ref": "278274",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Steel",
+   "size_mm": 31,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Grey",
+    "Green",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 9350,
+   "market": 12336,
+   "risk_score": 26,
+   "trend_1y_pct": 8.4
+  },
+  {
+   "id": "rolex:336934",
+   "ref": "336934",
+   "brand": "Rolex",
+   "model": "Sky-Dweller",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 17750,
+   "market": 22223,
+   "risk_score": 60,
+   "trend_1y_pct": -4
+  },
+  {
+   "id": "rolex:124273",
+   "ref": "124273",
+   "brand": "Rolex",
+   "model": "Explorer",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 14600,
+   "market": 10333,
+   "risk_score": 52,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "rolex:126715",
+   "ref": "126715",
+   "brand": "Rolex",
+   "model": "GMT-Master II",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 53100,
+   "market": 38269,
+   "risk_score": 56,
+   "trend_1y_pct": 2.7
+  },
+  {
+   "id": "rolex:126503",
+   "ref": "126503",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "Gold/Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 24550,
+   "market": 24953,
+   "risk_score": 54,
+   "trend_1y_pct": 0.2
+  },
+  {
+   "id": "rolex:278273",
+   "ref": "278273",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "Grey",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 13200,
+   "market": 16733,
+   "risk_score": 31,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "rolex:126600",
+   "ref": "126600",
+   "brand": "Rolex",
+   "model": "Sea-Dweller",
+   "material": "Steel",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "1220M",
+   "retail": 14550,
+   "market": 11835,
+   "risk_score": 52,
+   "trend_1y_pct": 2.4
+  },
+  {
+   "id": "rolex:126231",
+   "ref": "126231",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 15450,
+   "market": 15811,
+   "risk_score": 41,
+   "trend_1y_pct": 0.1
+  },
+  {
+   "id": "rolex:126505",
+   "ref": "126505",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Pink",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 59100,
+   "market": 54946,
+   "risk_score": 42,
+   "trend_1y_pct": 5.9
+  },
+  {
+   "id": "rolex:277200",
+   "ref": "277200",
+   "brand": "Rolex",
+   "model": "Oyster Perpetual 31",
+   "material": "Steel",
+   "size_mm": 31,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Yellow",
+    "Green",
+    "Blue",
+    "Pink",
+    "Orange"
+   ],
+   "water_resistance": "100M",
+   "retail": 6300,
+   "market": 8601,
+   "risk_score": 34,
+   "trend_1y_pct": 7
+  },
+  {
+   "id": "rolex:126710BLRO",
+   "ref": "126710BLRO",
+   "brand": "Rolex",
+   "model": "GMT-Master II (Pepsi)",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 11800,
+   "market": 22269,
+   "risk_score": 22,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "rolex:126233",
+   "ref": "126233",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White",
+    "Green",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 15150,
+   "market": 15125,
+   "risk_score": 39,
+   "trend_1y_pct": 2.7
+  },
+  {
+   "id": "rolex:226659",
+   "ref": "226659",
+   "brand": "Rolex",
+   "model": "Yacht-Master 42",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 40000,
+   "market": 27460,
+   "risk_score": 46,
+   "trend_1y_pct": 5.9
+  },
+  {
+   "id": "rolex:126718",
+   "ref": "126718",
+   "brand": "Rolex",
+   "model": "GMT-Master II",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 50800,
+   "market": 44269,
+   "risk_score": 53,
+   "trend_1y_pct": 3.9
+  },
+  {
+   "id": "rolex:226627",
+   "ref": "226627",
+   "brand": "Rolex",
+   "model": "Yacht-Master 42 Titanium",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 16050,
+   "market": 22889,
+   "risk_score": 72,
+   "trend_1y_pct": -7.7
+  },
+  {
+   "id": "rolex:124200",
+   "ref": "124200",
+   "brand": "Rolex",
+   "model": "Oyster Perpetual 34",
+   "material": "Steel",
+   "size_mm": 34,
+   "dial": "Pink",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 6400,
+   "market": 7333,
+   "risk_score": 45,
+   "trend_1y_pct": -1.8
+  },
+  {
+   "id": "rolex:228238",
+   "ref": "228238",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Champagne",
+    "White",
+    "Green",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 50400,
+   "market": 50870,
+   "risk_score": 27,
+   "trend_1y_pct": 9.4
+  },
+  {
+   "id": "rolex:126000",
+   "ref": "126000",
+   "brand": "Rolex",
+   "model": "Oyster Perpetual 36",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Yellow",
+    "Green",
+    "Blue",
+    "Pink",
+    "Orange"
+   ],
+   "water_resistance": "100M",
+   "retail": 6750,
+   "market": 10105,
+   "risk_score": 28,
+   "trend_1y_pct": 16.4
+  },
+  {
+   "id": "rolex:126603",
+   "ref": "126603",
+   "brand": "Rolex",
+   "model": "Sea-Dweller",
+   "material": "Gold/Steel",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "1220M",
+   "retail": 22450,
+   "market": 15257,
+   "risk_score": 56,
+   "trend_1y_pct": -0.5
+  },
+  {
+   "id": "rolex:126618LB",
+   "ref": "126618LB",
+   "brand": "Rolex",
+   "model": "Submariner Date",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "300M",
+   "retail": 50900,
+   "market": 37446,
+   "risk_score": 60,
+   "trend_1y_pct": -0.5
+  },
+  {
+   "id": "rolex:226658",
+   "ref": "226658",
+   "brand": "Rolex",
+   "model": "Yacht-Master 42",
+   "material": "Yellow Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 38100,
+   "market": 31823,
+   "risk_score": 44,
+   "trend_1y_pct": 5.8
+  },
+  {
+   "id": "rolex:336235",
+   "ref": "336235",
+   "brand": "Rolex",
+   "model": "Sky-Dweller",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Brown",
+   "dial_options": [
+    "Grey",
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 53450,
+   "market": 41374,
+   "risk_score": 46,
+   "trend_1y_pct": 5.3
+  },
+  {
+   "id": "rolex:278271",
+   "ref": "278271",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Brown",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Pink",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 13650,
+   "market": 16382,
+   "risk_score": 27,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "rolex:126619LB",
+   "ref": "126619LB",
+   "brand": "Rolex",
+   "model": "Submariner Date",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 52100,
+   "market": 34387,
+   "risk_score": 60,
+   "trend_1y_pct": 0.8
+  },
+  {
+   "id": "rolex:228239",
+   "ref": "228239",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 54200,
+   "market": 45193,
+   "risk_score": 33,
+   "trend_1y_pct": 8.5
+  },
+  {
+   "id": "rolex:278240",
+   "ref": "278240",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Steel",
+   "size_mm": 31,
+   "dial": "Pink",
+   "dial_options": [
+    "Grey",
+    "Green",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 7700,
+   "market": 8421,
+   "risk_score": 36,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "rolex:126710BLNR",
+   "ref": "126710BLNR",
+   "brand": "Rolex",
+   "model": "GMT-Master II (Batgirl)",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 11800,
+   "market": 17070,
+   "risk_score": 41,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "rolex:126509",
+   "ref": "126509",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 59100,
+   "market": 51742,
+   "risk_score": 44,
+   "trend_1y_pct": 9.2
+  },
+  {
+   "id": "rolex:268622",
+   "ref": "268622",
+   "brand": "Rolex",
+   "model": "Yacht-Master 37",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 12500,
+   "market": 11645,
+   "risk_score": 54,
+   "trend_1y_pct": -1.4
+  },
+  {
+   "id": "rolex:126655",
+   "ref": "126655",
+   "brand": "Rolex",
+   "model": "Yacht-Master 40",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 37700,
+   "market": 26555,
+   "risk_score": 60,
+   "trend_1y_pct": -3.3
+  },
+  {
+   "id": "rolex:278381RBR",
+   "ref": "278381RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Pink",
+    "Brown",
+    "Purple",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 21800,
+   "market": 22337,
+   "risk_score": 43,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "rolex:279174",
+   "ref": "279174",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Steel",
+   "size_mm": 28,
+   "dial": "Pink",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 9150,
+   "market": 10603,
+   "risk_score": 34,
+   "trend_1y_pct": 4.1
+  },
+  {
+   "id": "rolex:276200",
+   "ref": "276200",
+   "brand": "Rolex",
+   "model": "Oyster Perpetual 28",
+   "material": "Steel",
+   "size_mm": 28,
+   "dial": "Pink",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 6200,
+   "market": 7083,
+   "risk_score": 32,
+   "trend_1y_pct": 6.5
+  },
+  {
+   "id": "rolex:127234",
+   "ref": "127234",
+   "brand": "Rolex",
+   "model": "Land-Dweller",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Silver/White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 15350,
+   "market": 17740,
+   "risk_score": 77,
+   "trend_1y_pct": -28.7
+  },
+  {
+   "id": "rolex:279171",
+   "ref": "279171",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Gold/Steel",
+   "size_mm": 28,
+   "dial": "Brown",
+   "dial_options": [
+    "White",
+    "Green",
+    "Pink",
+    "Brown",
+    "Purple"
+   ],
+   "water_resistance": "100M",
+   "retail": 12650,
+   "market": 14349,
+   "risk_score": 35,
+   "trend_1y_pct": 2.7
+  },
+  {
+   "id": "rolex:336935",
+   "ref": "336935",
+   "brand": "Rolex",
+   "model": "Sky-Dweller",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Grey",
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 63700,
+   "market": 56768,
+   "risk_score": 70,
+   "trend_1y_pct": -7
+  },
+  {
+   "id": "rolex:126234",
+   "ref": "126234",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Blue",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 9900,
+   "market": 12222,
+   "risk_score": 38,
+   "trend_1y_pct": 2.1
+  },
+  {
+   "id": "rolex:279173",
+   "ref": "279173",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Gold/Steel",
+   "size_mm": 28,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 12350,
+   "market": 13759,
+   "risk_score": 35,
+   "trend_1y_pct": 8.4
+  },
+  {
+   "id": "rolex:126301",
+   "ref": "126301",
+   "brand": "Rolex",
+   "model": "Datejust 41",
+   "material": "Gold/Steel",
+   "size_mm": 41,
+   "dial": "Brown",
+   "dial_options": [
+    "Grey",
+    "Pink",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 17450,
+   "market": 13950,
+   "risk_score": 51,
+   "trend_1y_pct": 5
+  },
+  {
+   "id": "rolex:126519",
+   "ref": "126519",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "White",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "100M",
+   "retail": 44800,
+   "market": 49702,
+   "risk_score": 30,
+   "trend_1y_pct": 8.7
+  },
+  {
+   "id": "rolex:336933",
+   "ref": "336933",
+   "brand": "Rolex",
+   "model": "Sky-Dweller",
+   "material": "Gold/Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 24050,
+   "market": 21510,
+   "risk_score": 49,
+   "trend_1y_pct": 0.7
+  },
+  {
+   "id": "rolex:126284RBR",
+   "ref": "126284RBR",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Green",
+    "Blue",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 18050,
+   "market": 18294,
+   "risk_score": 55,
+   "trend_1y_pct": -1.2
+  },
+  {
+   "id": "rolex:279160",
+   "ref": "279160",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Steel",
+   "size_mm": 28,
+   "dial": "White",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 7600,
+   "market": 7196,
+   "risk_score": 39,
+   "trend_1y_pct": 14.8
+  },
+  {
+   "id": "rolex:126719BLRO",
+   "ref": "126719BLRO",
+   "brand": "Rolex",
+   "model": "GMT-Master II",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 50700,
+   "market": 52345,
+   "risk_score": 33,
+   "trend_1y_pct": 10
+  },
+  {
+   "id": "rolex:126506",
+   "ref": "126506",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "White",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 84600,
+   "market": 115814,
+   "risk_score": 52,
+   "trend_1y_pct": 1.8
+  },
+  {
+   "id": "rolex:126333",
+   "ref": "126333",
+   "brand": "Rolex",
+   "model": "Datejust 41",
+   "material": "Gold/Steel",
+   "size_mm": 41,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Champagne",
+    "Grey",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 16900,
+   "market": 15062,
+   "risk_score": 46,
+   "trend_1y_pct": 1.6
+  },
+  {
+   "id": "rolex:126283RBR",
+   "ref": "126283RBR",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 23500,
+   "market": 21838,
+   "risk_score": 38,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "rolex:126281RBR",
+   "ref": "126281RBR",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "White",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 23900,
+   "market": 22440,
+   "risk_score": 24,
+   "trend_1y_pct": 11.6
+  },
+  {
+   "id": "rolex:268621",
+   "ref": "268621",
+   "brand": "Rolex",
+   "model": "Yacht-Master 37",
+   "material": "Gold/Steel",
+   "size_mm": 37,
+   "dial": "Brown",
+   "dial_options": [
+    "Black",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 17750,
+   "market": 14154,
+   "risk_score": 62,
+   "trend_1y_pct": -3.9
+  },
+  {
+   "id": "rolex:279381RBR",
+   "ref": "279381RBR",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Gold/Steel",
+   "size_mm": 28,
+   "dial": "Black",
+   "dial_options": [
+    "White",
+    "Green",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 20000,
+   "market": 20724,
+   "risk_score": 41,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "rolex:126610",
+   "ref": "126610",
+   "brand": "Rolex",
+   "model": "Submariner Date",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 11350,
+   "market": 13281,
+   "risk_score": 46,
+   "trend_1y_pct": 1.9
+  },
+  {
+   "id": "rolex:126508",
+   "ref": "126508",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Green",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 55200,
+   "market": 69558,
+   "risk_score": 20,
+   "trend_1y_pct": 21.2
+  },
+  {
+   "id": "rolex:52508",
+   "ref": "52508",
+   "brand": "Rolex",
+   "model": "1908",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 28850,
+   "market": 28954,
+   "risk_score": 33,
+   "trend_1y_pct": 13.9
+  },
+  {
+   "id": "rolex:278384RBR",
+   "ref": "278384RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Steel",
+   "size_mm": 31,
+   "dial": "Blue",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 17150,
+   "market": 19385,
+   "risk_score": 29,
+   "trend_1y_pct": 7.7
+  },
+  {
+   "id": "rolex:52506",
+   "ref": "52506",
+   "brand": "Rolex",
+   "model": "1908",
+   "material": "Platinum",
+   "size_mm": 39,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 33600,
+   "market": 36328,
+   "risk_score": 84,
+   "trend_1y_pct": -19.6
+  },
+  {
+   "id": "rolex:228396TBR",
+   "ref": "228396TBR",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Silver",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 121700,
+   "market": 109902,
+   "risk_score": 54,
+   "trend_1y_pct": -1.9
+  },
+  {
+   "id": "rolex:278278",
+   "ref": "278278",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Yellow Gold",
+   "size_mm": 31,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Champagne",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 39400,
+   "market": 39933,
+   "risk_score": 26,
+   "trend_1y_pct": 9.3
+  },
+  {
+   "id": "rolex:268655",
+   "ref": "268655",
+   "brand": "Rolex",
+   "model": "Yacht-Master 37",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 32500,
+   "market": 22956,
+   "risk_score": 48,
+   "trend_1y_pct": 3.6
+  },
+  {
+   "id": "rolex:126303",
+   "ref": "126303",
+   "brand": "Rolex",
+   "model": "Datejust 41",
+   "material": "Gold/Steel",
+   "size_mm": 41,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Champagne",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 16800,
+   "market": 12377,
+   "risk_score": 54,
+   "trend_1y_pct": 2.6
+  },
+  {
+   "id": "rolex:128235",
+   "ref": "128235",
+   "brand": "Rolex",
+   "model": "Day-Date 36",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Green",
+    "Pink",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 49600,
+   "market": 47365,
+   "risk_score": 37,
+   "trend_1y_pct": 5.1
+  },
+  {
+   "id": "rolex:127235",
+   "ref": "127235",
+   "brand": "Rolex",
+   "model": "Land-Dweller",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver/White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 49400,
+   "market": 47436,
+   "risk_score": 86,
+   "trend_1y_pct": -8.6
+  },
+  {
+   "id": "rolex:126729VTNR",
+   "ref": "126729VTNR",
+   "brand": "Rolex",
+   "model": "GMT-Master",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Green",
+   "dial_options": [
+    "Green"
+   ],
+   "water_resistance": "100M",
+   "retail": 54700,
+   "market": 46351,
+   "risk_score": 81,
+   "trend_1y_pct": -6.1
+  },
+  {
+   "id": "rolex:52509",
+   "ref": "52509",
+   "brand": "Rolex",
+   "model": "1908",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "White",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 30300,
+   "market": 22298,
+   "risk_score": 83,
+   "trend_1y_pct": -8.3
+  },
+  {
+   "id": "rolex:278241",
+   "ref": "278241",
+   "brand": "Rolex",
+   "model": "Datejust 31 Stainless Steel",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Black",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White",
+    "Pink",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 13550,
+   "market": 12508,
+   "risk_score": 49,
+   "trend_1y_pct": 0.6
+  },
+  {
+   "id": "rolex:127334",
+   "ref": "127334",
+   "brand": "Rolex",
+   "model": "Land-Dweller",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver/White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 16450,
+   "market": 22486,
+   "risk_score": 74,
+   "trend_1y_pct": -30.1
+  },
+  {
+   "id": "rolex:278288RBR",
+   "ref": "278288RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Yellow Gold",
+   "size_mm": 31,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Silver",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 54500,
+   "market": 47989,
+   "risk_score": 33,
+   "trend_1y_pct": 16.8
+  },
+  {
+   "id": "rolex:336239",
+   "ref": "336239",
+   "brand": "Rolex",
+   "model": "Sky-Dweller 42",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 53450,
+   "market": 37478,
+   "risk_score": 72,
+   "trend_1y_pct": -5.6
+  },
+  {
+   "id": "rolex:126067",
+   "ref": "126067",
+   "brand": "Rolex",
+   "model": "Deepsea Challenge RLX Titanium",
+   "material": "Titanium",
+   "size_mm": 50,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "1200M",
+   "retail": 29100,
+   "market": 36297,
+   "risk_score": 68,
+   "trend_1y_pct": -8.5
+  },
+  {
+   "id": "rolex:278341RBR",
+   "ref": "278341RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Black",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Pink",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 17400,
+   "market": 17395,
+   "risk_score": 33,
+   "trend_1y_pct": 10.3
+  },
+  {
+   "id": "rolex:126201",
+   "ref": "126201",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 15350,
+   "market": 12625,
+   "risk_score": 47,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "rolex:278344RBR",
+   "ref": "278344RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Green",
+   "dial_options": [
+    "Grey",
+    "Green",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 12950,
+   "market": 15918,
+   "risk_score": 30,
+   "trend_1y_pct": 9.6
+  },
+  {
+   "id": "rolex:228236",
+   "ref": "228236",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 68800,
+   "market": 76890,
+   "risk_score": 58,
+   "trend_1y_pct": 1.2
+  },
+  {
+   "id": "rolex:126518",
+   "ref": "126518",
+   "brand": "Rolex",
+   "model": "Cosmograph Daytona",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Champagne",
+    "Turquoise"
+   ],
+   "water_resistance": "100M",
+   "retail": 42700,
+   "market": 62845,
+   "risk_score": 36,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "rolex:278383RBR",
+   "ref": "278383RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "Grey",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 21450,
+   "market": 23991,
+   "risk_score": 34,
+   "trend_1y_pct": 6.9
+  },
+  {
+   "id": "rolex:279178",
+   "ref": "279178",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Yellow Gold",
+   "size_mm": 28,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "100M",
+   "retail": 34100,
+   "market": 26465,
+   "risk_score": 33,
+   "trend_1y_pct": 20.8
+  },
+  {
+   "id": "rolex:128238",
+   "ref": "128238",
+   "brand": "Rolex",
+   "model": "Day-Date 36",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Champagne",
+    "White",
+    "Green"
+   ],
+   "water_resistance": "100M",
+   "retail": 45900,
+   "market": 47763,
+   "risk_score": 37,
+   "trend_1y_pct": 6.2
+  },
+  {
+   "id": "rolex:279384RBR",
+   "ref": "279384RBR",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Steel",
+   "size_mm": 28,
+   "dial": "Pink",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White",
+    "Pink",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 16450,
+   "market": 16341,
+   "risk_score": 29,
+   "trend_1y_pct": 10.8
+  },
+  {
+   "id": "rolex:128239",
+   "ref": "128239",
+   "brand": "Rolex",
+   "model": "Day-Date 36",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Pink",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue",
+    "Pink",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 49600,
+   "market": 38737,
+   "risk_score": 58,
+   "trend_1y_pct": -1.7
+  },
+  {
+   "id": "rolex:126203",
+   "ref": "126203",
+   "brand": "Rolex",
+   "model": "Datejust 36",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White",
+    "Green",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 15050,
+   "market": 12586,
+   "risk_score": 37,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "rolex:228348RBR",
+   "ref": "228348RBR",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Black",
+    "Champagne",
+    "Green",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 73100,
+   "market": 62790,
+   "risk_score": 44,
+   "trend_1y_pct": 0.6
+  },
+  {
+   "id": "rolex:336238",
+   "ref": "336238",
+   "brand": "Rolex",
+   "model": "Sky-Dweller",
+   "material": "Yellow Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Champagne",
+    "White",
+    "Green"
+   ],
+   "water_resistance": "100M",
+   "retail": 51400,
+   "market": 42791,
+   "risk_score": 47,
+   "trend_1y_pct": -2.3
+  },
+  {
+   "id": "rolex:336938",
+   "ref": "336938",
+   "brand": "Rolex",
+   "model": "Sky-Dweller",
+   "material": "Yellow Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Champagne",
+    "White",
+    "Green"
+   ],
+   "water_resistance": "100M",
+   "retail": 60100,
+   "market": 54715,
+   "risk_score": 59,
+   "trend_1y_pct": -5.7
+  },
+  {
+   "id": "rolex:128345RBR",
+   "ref": "128345RBR",
+   "brand": "Rolex",
+   "model": "Day-Date 36",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "White",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 69000,
+   "market": 63035,
+   "risk_score": 64,
+   "trend_1y_pct": -8.5
+  },
+  {
+   "id": "rolex:128348RBR",
+   "ref": "128348RBR",
+   "brand": "Rolex",
+   "model": "Day-Date 36",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Champagne",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 65400,
+   "market": 62201,
+   "risk_score": 62,
+   "trend_1y_pct": -11
+  },
+  {
+   "id": "rolex:128236",
+   "ref": "128236",
+   "brand": "Rolex",
+   "model": "Day-Date 36",
+   "material": "Platinum",
+   "size_mm": 36,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 64100,
+   "market": 62792,
+   "risk_score": 54,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "rolex:127335",
+   "ref": "127335",
+   "brand": "Rolex",
+   "model": "Land-Dweller",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver/White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 54100,
+   "market": 57508,
+   "risk_score": 78,
+   "trend_1y_pct": -2.1
+  },
+  {
+   "id": "rolex:279135RBR",
+   "ref": "279135RBR",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Rose Gold",
+   "size_mm": 28,
+   "dial": "Brown",
+   "dial_options": [
+    "Green",
+    "Pink",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 50200,
+   "market": 34403,
+   "risk_score": 66,
+   "trend_1y_pct": 1.5
+  },
+  {
+   "id": "rolex:126618LN",
+   "ref": "126618LN",
+   "brand": "Rolex",
+   "model": "Submariner Date",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 50900,
+   "market": 37872,
+   "risk_score": 52,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "rolex:128396TBR",
+   "ref": "128396TBR",
+   "brand": "Rolex",
+   "model": "Day-Date",
+   "material": "Platinum",
+   "size_mm": 36,
+   "dial": "Light Blue",
+   "dial_options": [
+    "White",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "100M",
+   "retail": 98000,
+   "market": 86944,
+   "risk_score": 75,
+   "trend_1y_pct": -3.4
+  },
+  {
+   "id": "rolex:126589RBR",
+   "ref": "126589RBR",
+   "brand": "Rolex",
+   "model": "Daytona",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 80450,
+   "market": 73111,
+   "risk_score": 96,
+   "trend_1y_pct": -8.7
+  },
+  {
+   "id": "rolex:136668LB",
+   "ref": "136668LB",
+   "brand": "Rolex",
+   "model": "Sea-Dweller",
+   "material": "Yellow Gold",
+   "size_mm": 44,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "1200M",
+   "retail": 68100,
+   "market": 59682,
+   "risk_score": 74,
+   "trend_1y_pct": 0.9
+  },
+  {
+   "id": "rolex:126579RBR",
+   "ref": "126579RBR",
+   "brand": "Rolex",
+   "model": "Daytona",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 91650,
+   "market": 81029,
+   "risk_score": 92,
+   "trend_1y_pct": -2.8
+  },
+  {
+   "id": "rolex:228345RBR",
+   "ref": "228345RBR",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Green",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 76900,
+   "market": 63651,
+   "risk_score": 64,
+   "trend_1y_pct": -8.6
+  },
+  {
+   "id": "rolex:279175",
+   "ref": "279175",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Rose Gold",
+   "size_mm": 28,
+   "dial": "Black",
+   "dial_options": [
+    "Green",
+    "Pink",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 37300,
+   "market": 29986,
+   "risk_score": 25,
+   "trend_1y_pct": 18.7
+  },
+  {
+   "id": "rolex:278243",
+   "ref": "278243",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "Grey",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 13100,
+   "market": 14721,
+   "risk_score": 34,
+   "trend_1y_pct": 10.1
+  },
+  {
+   "id": "rolex:278275",
+   "ref": "278275",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Rose Gold",
+   "size_mm": 31,
+   "dial": "Light Blue",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Pink",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 42900,
+   "market": 37362,
+   "risk_score": 25,
+   "trend_1y_pct": 17
+  },
+  {
+   "id": "rolex:278285RBR",
+   "ref": "278285RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Rose Gold",
+   "size_mm": 31,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 58000,
+   "market": 45487,
+   "risk_score": 47,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "rolex:128349RBR",
+   "ref": "128349RBR",
+   "brand": "Rolex",
+   "model": "Day-Date 36",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Pink",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue",
+    "Pink",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 69000,
+   "market": 66659,
+   "risk_score": 54,
+   "trend_1y_pct": -2.6
+  },
+  {
+   "id": "rolex:228398TBR",
+   "ref": "228398TBR",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Champagne",
+    "Green"
+   ],
+   "water_resistance": "100M",
+   "retail": 112100,
+   "market": 98144,
+   "risk_score": 53,
+   "trend_1y_pct": 2.9
+  },
+  {
+   "id": "rolex:278289RBR",
+   "ref": "278289RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "White Gold",
+   "size_mm": 31,
+   "dial": "Pink",
+   "dial_options": [
+    "Grey",
+    "Blue",
+    "Pink",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 58000,
+   "market": 46918,
+   "risk_score": 37,
+   "trend_1y_pct": 30
+  },
+  {
+   "id": "rolex:279163",
+   "ref": "279163",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Gold/Steel",
+   "size_mm": 28,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 12200,
+   "market": 9605,
+   "risk_score": 51,
+   "trend_1y_pct": 4.8
+  },
+  {
+   "id": "rolex:279161",
+   "ref": "279161",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Gold/Steel",
+   "size_mm": 28,
+   "dial": "Black",
+   "dial_options": [
+    "White",
+    "Pink",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 12550,
+   "market": 10582,
+   "risk_score": 33,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "rolex:279138RBR",
+   "ref": "279138RBR",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Yellow Gold",
+   "size_mm": 28,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "100M",
+   "retail": 47000,
+   "market": 37669,
+   "risk_score": 29,
+   "trend_1y_pct": 17.2
+  },
+  {
+   "id": "rolex:278343RBR",
+   "ref": "278343RBR",
+   "brand": "Rolex",
+   "model": "Datejust 31",
+   "material": "Gold/Steel",
+   "size_mm": 31,
+   "dial": "Gold/Champagne",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "Grey",
+    "Green",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 17050,
+   "market": 16303,
+   "risk_score": 47,
+   "trend_1y_pct": 4.1
+  },
+  {
+   "id": "rolex:279383RBR",
+   "ref": "279383RBR",
+   "brand": "Rolex",
+   "model": "Lady Datejust",
+   "material": "Gold/Steel",
+   "size_mm": 28,
+   "dial": "Silver/White",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "Gold",
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 19500,
+   "market": 17107,
+   "risk_score": 43,
+   "trend_1y_pct": -0.7
+  },
+  {
+   "id": "rolex:228349RBR",
+   "ref": "228349RBR",
+   "brand": "Rolex",
+   "model": "Day-Date 40",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 76900,
+   "market": 60717,
+   "risk_score": 60,
+   "trend_1y_pct": -3.8
+  }
+ ]
+}
