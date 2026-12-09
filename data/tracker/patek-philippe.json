@@ -1,0 +1,9127 @@
+{
+ "brand": "Patek Philippe",
+ "slug": "patek-philippe",
+ "source": "WatchCharts",
+ "pull_date": "2026-12-07",
+ "rows": [
+  {
+   "id": "patek-philippe:5167A",
+   "ref": "5167A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 27257,
+   "market": 72912,
+   "risk_score": 22,
+   "trend_1y_pct": 14.5
+  },
+  {
+   "id": "patek-philippe:5168G",
+   "ref": "5168G",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 42.2,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "120M",
+   "retail": 57890,
+   "market": 95380,
+   "risk_score": 36,
+   "trend_1y_pct": 12.4
+  },
+  {
+   "id": "patek-philippe:5205G",
+   "ref": "5205G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 67267,
+   "market": 41505,
+   "risk_score": 54,
+   "trend_1y_pct": 1.2
+  },
+  {
+   "id": "patek-philippe:6007G",
+   "ref": "6007G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 44387,
+   "market": 27509,
+   "risk_score": 74,
+   "trend_1y_pct": -0.9
+  },
+  {
+   "id": "patek-philippe:5167R",
+   "ref": "5167R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 53514,
+   "market": 96513,
+   "risk_score": 31,
+   "trend_1y_pct": 12
+  },
+  {
+   "id": "patek-philippe:5396R",
+   "ref": "5396R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 65142,
+   "market": 43097,
+   "risk_score": 55,
+   "trend_1y_pct": -4.8
+  },
+  {
+   "id": "patek-philippe:5990/1A",
+   "ref": "5990/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "120M",
+   "retail": 76895,
+   "market": 120329,
+   "risk_score": 57,
+   "trend_1y_pct": -2.8
+  },
+  {
+   "id": "patek-philippe:5205R",
+   "ref": "5205R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Green"
+   ],
+   "water_resistance": "30M",
+   "retail": 67267,
+   "market": 46909,
+   "risk_score": 57,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "patek-philippe:5212A",
+   "ref": "5212A",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 43136,
+   "market": 32357,
+   "risk_score": 61,
+   "trend_1y_pct": 2.1
+  },
+  {
+   "id": "patek-philippe:5396G",
+   "ref": "5396G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 71768,
+   "market": 38578,
+   "risk_score": 32,
+   "trend_1y_pct": 14.7
+  },
+  {
+   "id": "patek-philippe:5524G",
+   "ref": "5524G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 67267,
+   "market": 33698,
+   "risk_score": 64,
+   "trend_1y_pct": -3.9
+  },
+  {
+   "id": "patek-philippe:7300/1200A",
+   "ref": "7300/1200A",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 32884,
+   "market": 23542,
+   "risk_score": 55,
+   "trend_1y_pct": 2.8
+  },
+  {
+   "id": "patek-philippe:5226G",
+   "ref": "5226G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 47262,
+   "market": 35624,
+   "risk_score": 69,
+   "trend_1y_pct": 0.1
+  },
+  {
+   "id": "patek-philippe:5726/1A",
+   "ref": "5726/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "120M",
+   "retail": 62766,
+   "market": 124408,
+   "risk_score": 40,
+   "trend_1y_pct": 5
+  },
+  {
+   "id": "patek-philippe:6119R",
+   "ref": "6119R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Silver (solid)"
+   ],
+   "water_resistance": "30M",
+   "retail": 37510,
+   "market": 29083,
+   "risk_score": 39,
+   "trend_1y_pct": 10.6
+  },
+  {
+   "id": "patek-philippe:5726A",
+   "ref": "5726A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "120M",
+   "retail": 57015,
+   "market": 82868,
+   "risk_score": 29,
+   "trend_1y_pct": 14.3
+  },
+  {
+   "id": "patek-philippe:6119G",
+   "ref": "6119G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 37510,
+   "market": 27962,
+   "risk_score": 45,
+   "trend_1y_pct": 9.6
+  },
+  {
+   "id": "patek-philippe:5164R",
+   "ref": "5164R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40.8,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "120M",
+   "retail": 71643,
+   "market": 125576,
+   "risk_score": 30,
+   "trend_1y_pct": 13.3
+  },
+  {
+   "id": "patek-philippe:5320G",
+   "ref": "5320G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White",
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": 114279,
+   "market": 59900,
+   "risk_score": 67,
+   "trend_1y_pct": -2.7
+  },
+  {
+   "id": "patek-philippe:5905/1A",
+   "ref": "5905/1A",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Green",
+   "dial_options": [
+    "Green"
+   ],
+   "water_resistance": "30M",
+   "retail": 71643,
+   "market": 47255,
+   "risk_score": 75,
+   "trend_1y_pct": -4.9
+  },
+  {
+   "id": "patek-philippe:5968G",
+   "ref": "5968G",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 42.2,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 88898,
+   "market": 124160,
+   "risk_score": 61,
+   "trend_1y_pct": 8.5
+  },
+  {
+   "id": "patek-philippe:5227G",
+   "ref": "5227G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 47262,
+   "market": 29858,
+   "risk_score": 47,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "patek-philippe:5172G",
+   "ref": "5172G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": 97150,
+   "market": 55989,
+   "risk_score": 62,
+   "trend_1y_pct": -0.4
+  },
+  {
+   "id": "patek-philippe:5267/200A",
+   "ref": "5267/200A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 38.8,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Green"
+   ],
+   "water_resistance": "120M",
+   "retail": 24632,
+   "market": 63315,
+   "risk_score": 28,
+   "trend_1y_pct": 19.5
+  },
+  {
+   "id": "patek-philippe:5905R",
+   "ref": "5905R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 88022,
+   "market": 63219,
+   "risk_score": 54,
+   "trend_1y_pct": -1.8
+  },
+  {
+   "id": "patek-philippe:5968A",
+   "ref": "5968A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42.2,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "120M",
+   "retail": 61766,
+   "market": 139112,
+   "risk_score": 53,
+   "trend_1y_pct": 8.1
+  },
+  {
+   "id": "patek-philippe:7118/1A",
+   "ref": "7118/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 35.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 35884,
+   "market": 70601,
+   "risk_score": 19,
+   "trend_1y_pct": 19.2
+  },
+  {
+   "id": "patek-philippe:5270P",
+   "ref": "5270P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": true,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 41,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": 248813,
+   "market": 150293,
+   "risk_score": 64,
+   "trend_1y_pct": -4.2
+  },
+  {
+   "id": "patek-philippe:5740/1G",
+   "ref": "5740/1G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 178045,
+   "market": 242256,
+   "risk_score": 42,
+   "trend_1y_pct": 10.5
+  },
+  {
+   "id": "patek-philippe:4910/1200A",
+   "ref": "4910/1200A",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 25,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 18005,
+   "market": 14394,
+   "risk_score": 36,
+   "trend_1y_pct": 7
+  },
+  {
+   "id": "patek-philippe:3445G",
+   "ref": "3445G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 17133,
+   "risk_score": 20,
+   "trend_1y_pct": 14.4
+  },
+  {
+   "id": "patek-philippe:3445J",
+   "ref": "3445J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 13122,
+   "risk_score": 65,
+   "trend_1y_pct": -6.2
+  },
+  {
+   "id": "patek-philippe:3700/1A",
+   "ref": "3700/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 127341,
+   "risk_score": 49,
+   "trend_1y_pct": 8.2
+  },
+  {
+   "id": "patek-philippe:3710/1A",
+   "ref": "3710/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 73552,
+   "risk_score": 62,
+   "trend_1y_pct": -0.9
+  },
+  {
+   "id": "patek-philippe:3712/1A",
+   "ref": "3712/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": null,
+   "market": 148252,
+   "risk_score": 48,
+   "trend_1y_pct": 7.9
+  },
+  {
+   "id": "patek-philippe:3738/100G",
+   "ref": "3738/100G",
+   "brand": "Patek Philippe",
+   "model": "Golden Ellipse",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Green"
+   ],
+   "water_resistance": "30M",
+   "retail": 40511,
+   "market": 22817,
+   "risk_score": 45,
+   "trend_1y_pct": 7.8
+  },
+  {
+   "id": "patek-philippe:3738/100J",
+   "ref": "3738/100J",
+   "brand": "Patek Philippe",
+   "model": "Golden Ellipse",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": null,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 19500,
+   "market": 25189,
+   "risk_score": 17,
+   "trend_1y_pct": 33.6
+  },
+  {
+   "id": "patek-philippe:3796G",
+   "ref": "3796G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 30.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 17664,
+   "risk_score": 23,
+   "trend_1y_pct": 21.6
+  },
+  {
+   "id": "patek-philippe:3796R",
+   "ref": "3796R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 19671,
+   "risk_score": 24,
+   "trend_1y_pct": 12.8
+  },
+  {
+   "id": "patek-philippe:3800/1A",
+   "ref": "3800/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 66130,
+   "risk_score": 14,
+   "trend_1y_pct": 21.2
+  },
+  {
+   "id": "patek-philippe:3800/1G",
+   "ref": "3800/1G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 65844,
+   "risk_score": 69,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:3800/1J",
+   "ref": "3800/1J",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Champagne",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 10000,
+   "market": 80916,
+   "risk_score": 17,
+   "trend_1y_pct": 25.4
+  },
+  {
+   "id": "patek-philippe:3802/200J",
+   "ref": "3802/200J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12692,
+   "risk_score": 48,
+   "trend_1y_pct": 1.6
+  },
+  {
+   "id": "patek-philippe:3842R",
+   "ref": "3842R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 29,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 11155,
+   "risk_score": 63,
+   "trend_1y_pct": 0.1
+  },
+  {
+   "id": "patek-philippe:3900/1A",
+   "ref": "3900/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 43111,
+   "risk_score": 17,
+   "trend_1y_pct": 49.8
+  },
+  {
+   "id": "patek-philippe:3919G",
+   "ref": "3919G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 12225,
+   "risk_score": 39,
+   "trend_1y_pct": 9.5
+  },
+  {
+   "id": "patek-philippe:3919J",
+   "ref": "3919J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 12955,
+   "risk_score": 31,
+   "trend_1y_pct": 5.6
+  },
+  {
+   "id": "patek-philippe:3919R",
+   "ref": "3919R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12609,
+   "risk_score": 28,
+   "trend_1y_pct": 10.3
+  },
+  {
+   "id": "patek-philippe:3940J",
+   "ref": "3940J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 87080,
+   "risk_score": 21,
+   "trend_1y_pct": 48.2
+  },
+  {
+   "id": "patek-philippe:3940P",
+   "ref": "3940P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 98710,
+   "risk_score": 29,
+   "trend_1y_pct": 7.7
+  },
+  {
+   "id": "patek-philippe:3940R",
+   "ref": "3940R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 70471,
+   "risk_score": 32,
+   "trend_1y_pct": 5.8
+  },
+  {
+   "id": "patek-philippe:3960J",
+   "ref": "3960J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 20074,
+   "risk_score": 40,
+   "trend_1y_pct": 3.7
+  },
+  {
+   "id": "patek-philippe:3970J",
+   "ref": "3970J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 112908,
+   "risk_score": 54,
+   "trend_1y_pct": 15
+  },
+  {
+   "id": "patek-philippe:3992J",
+   "ref": "3992J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 12484,
+   "risk_score": 77,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:3998J",
+   "ref": "3998J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16370,
+   "risk_score": 28,
+   "trend_1y_pct": 8.6
+  },
+  {
+   "id": "patek-philippe:4857G",
+   "ref": "4857G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 29,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 14169,
+   "risk_score": 68,
+   "trend_1y_pct": -5.7
+  },
+  {
+   "id": "patek-philippe:4858J",
+   "ref": "4858J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 29,
+   "dial": "Bronze",
+   "dial_options": [
+    "Bronze",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 14267,
+   "risk_score": 70,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:4897G",
+   "ref": "4897G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 32000,
+   "market": 16673,
+   "risk_score": 59,
+   "trend_1y_pct": 4.5
+  },
+  {
+   "id": "patek-philippe:4897R",
+   "ref": "4897R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 30900,
+   "market": 16123,
+   "risk_score": 70,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "patek-philippe:4899/901G",
+   "ref": "4899/901G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35.8,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 82007,
+   "risk_score": 46,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "patek-philippe:4908/11R",
+   "ref": "4908/11R",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 22,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 42100,
+   "market": 20057,
+   "risk_score": 32,
+   "trend_1y_pct": 23.3
+  },
+  {
+   "id": "patek-philippe:4908/200G",
+   "ref": "4908/200G",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 22,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "2.50M",
+   "retail": 52200,
+   "market": 16843,
+   "risk_score": 42,
+   "trend_1y_pct": 5
+  },
+  {
+   "id": "patek-philippe:4910/10A",
+   "ref": "4910/10A",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 25,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 13100,
+   "market": 11239,
+   "risk_score": 36,
+   "trend_1y_pct": 3.6
+  },
+  {
+   "id": "patek-philippe:4910/11R",
+   "ref": "4910/11R",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 25,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 45000,
+   "market": 23835,
+   "risk_score": 16,
+   "trend_1y_pct": 25.2
+  },
+  {
+   "id": "patek-philippe:4910/20G",
+   "ref": "4910/20G",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 25,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 17359,
+   "risk_score": 52,
+   "trend_1y_pct": 13.4
+  },
+  {
+   "id": "patek-philippe:4910/48G",
+   "ref": "4910/48G",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 59164,
+   "risk_score": 63,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:4920G",
+   "ref": "4920G",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 25,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 25000,
+   "market": 12262,
+   "risk_score": 49,
+   "trend_1y_pct": 8.7
+  },
+  {
+   "id": "patek-philippe:4920R",
+   "ref": "4920R",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 30,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 24100,
+   "market": 13900,
+   "risk_score": 27,
+   "trend_1y_pct": 20.6
+  },
+  {
+   "id": "patek-philippe:4934G",
+   "ref": "4934G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 24163,
+   "risk_score": 48,
+   "trend_1y_pct": -7.3
+  },
+  {
+   "id": "patek-philippe:4934R",
+   "ref": "4934R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 35,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23010,
+   "risk_score": 41,
+   "trend_1y_pct": 7.8
+  },
+  {
+   "id": "patek-philippe:4936G",
+   "ref": "4936G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 51300,
+   "market": 29280,
+   "risk_score": 47,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "patek-philippe:4936R",
+   "ref": "4936R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 38700,
+   "market": 29849,
+   "risk_score": 50,
+   "trend_1y_pct": 2.9
+  },
+  {
+   "id": "patek-philippe:4946G",
+   "ref": "4946G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 61141,
+   "market": 312660,
+   "risk_score": 90,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:4946R",
+   "ref": "4946R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 61141,
+   "market": 43142,
+   "risk_score": 92,
+   "trend_1y_pct": -14.2
+  },
+  {
+   "id": "patek-philippe:4947/1A",
+   "ref": "4947/1A",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 57890,
+   "market": 34932,
+   "risk_score": 58,
+   "trend_1y_pct": 6.5
+  },
+  {
+   "id": "patek-philippe:4947G",
+   "ref": "4947G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 61390,
+   "market": 42289,
+   "risk_score": 40,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "patek-philippe:4947R",
+   "ref": "4947R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 61390,
+   "market": 43963,
+   "risk_score": 40,
+   "trend_1y_pct": 2.9
+  },
+  {
+   "id": "patek-philippe:4948G",
+   "ref": "4948G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 97150,
+   "market": 57622,
+   "risk_score": 56,
+   "trend_1y_pct": 1.4
+  },
+  {
+   "id": "patek-philippe:4948R",
+   "ref": "4948R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 97150,
+   "market": 58780,
+   "risk_score": 65,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "patek-philippe:4958G",
+   "ref": "4958G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 31,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15385,
+   "risk_score": 65,
+   "trend_1y_pct": -12.6
+  },
+  {
+   "id": "patek-philippe:4960/1A",
+   "ref": "4960/1A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 30,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 24481,
+   "risk_score": 83,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:4960A",
+   "ref": "4960A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 26885,
+   "risk_score": 17,
+   "trend_1y_pct": 30.2
+  },
+  {
+   "id": "patek-philippe:4961A",
+   "ref": "4961A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 30,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": 9100,
+   "market": 29622,
+   "risk_score": 45,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "patek-philippe:4962/200R",
+   "ref": "4962/200R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 28.6,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 47262,
+   "market": 31580,
+   "risk_score": 50,
+   "trend_1y_pct": 27.6
+  },
+  {
+   "id": "patek-philippe:4968G",
+   "ref": "4968G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 59140,
+   "market": 25724,
+   "risk_score": 67,
+   "trend_1y_pct": -7.5
+  },
+  {
+   "id": "patek-philippe:4968R",
+   "ref": "4968R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 59140,
+   "market": 27575,
+   "risk_score": 61,
+   "trend_1y_pct": -3.2
+  },
+  {
+   "id": "patek-philippe:4972G",
+   "ref": "4972G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 27,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 39860,
+   "market": 20356,
+   "risk_score": 31,
+   "trend_1y_pct": 11.2
+  },
+  {
+   "id": "patek-philippe:4973G",
+   "ref": "4973G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 27.4,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 51200,
+   "market": 18160,
+   "risk_score": 74,
+   "trend_1y_pct": -16.7
+  },
+  {
+   "id": "patek-philippe:4978/400G",
+   "ref": "4978/400G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "30M",
+   "retail": 82800,
+   "market": 43732,
+   "risk_score": 65,
+   "trend_1y_pct": -17.2
+  },
+  {
+   "id": "patek-philippe:4981G",
+   "ref": "4981G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12935,
+   "risk_score": 71,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "patek-philippe:4981R",
+   "ref": "4981R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 11789,
+   "risk_score": 66,
+   "trend_1y_pct": -2.5
+  },
+  {
+   "id": "patek-philippe:4991G",
+   "ref": "4991G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12562,
+   "risk_score": 73,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "patek-philippe:4997/200G",
+   "ref": "4997/200G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 45012,
+   "market": 25778,
+   "risk_score": 61,
+   "trend_1y_pct": 5.1
+  },
+  {
+   "id": "patek-philippe:4997/200R",
+   "ref": "4997/200R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 35,
+   "dial": "Purple",
+   "dial_options": [
+    "Purple"
+   ],
+   "water_resistance": "30M",
+   "retail": 45012,
+   "market": 25451,
+   "risk_score": 84,
+   "trend_1y_pct": -0.6
+  },
+  {
+   "id": "patek-philippe:5000G",
+   "ref": "5000G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 19533,
+   "risk_score": 46,
+   "trend_1y_pct": -2.6
+  },
+  {
+   "id": "patek-philippe:5000J",
+   "ref": "5000J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 17983,
+   "risk_score": 26,
+   "trend_1y_pct": 7.8
+  },
+  {
+   "id": "patek-philippe:5000R",
+   "ref": "5000R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 23293,
+   "risk_score": 16,
+   "trend_1y_pct": 15.1
+  },
+  {
+   "id": "patek-philippe:5014G",
+   "ref": "5014G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 13145,
+   "risk_score": 22,
+   "trend_1y_pct": 18.5
+  },
+  {
+   "id": "patek-philippe:5014J",
+   "ref": "5014J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 12640,
+   "risk_score": 23,
+   "trend_1y_pct": 8.5
+  },
+  {
+   "id": "patek-philippe:5015J",
+   "ref": "5015J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 22320,
+   "risk_score": 40,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "patek-philippe:5022G",
+   "ref": "5022G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18842,
+   "risk_score": 12,
+   "trend_1y_pct": 22
+  },
+  {
+   "id": "patek-philippe:5022J",
+   "ref": "5022J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15437,
+   "risk_score": 11,
+   "trend_1y_pct": 17.3
+  },
+  {
+   "id": "patek-philippe:5022R",
+   "ref": "5022R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15201,
+   "risk_score": 47,
+   "trend_1y_pct": -2.8
+  },
+  {
+   "id": "patek-philippe:5024G",
+   "ref": "5024G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 30,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Pink"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 14781,
+   "risk_score": 40,
+   "trend_1y_pct": 5.8
+  },
+  {
+   "id": "patek-philippe:5024J",
+   "ref": "5024J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "2.50M",
+   "retail": 30500,
+   "market": 13057,
+   "risk_score": 56,
+   "trend_1y_pct": -0.7
+  },
+  {
+   "id": "patek-philippe:5026R",
+   "ref": "5026R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 22701,
+   "risk_score": 22,
+   "trend_1y_pct": 10.2
+  },
+  {
+   "id": "patek-philippe:5030J",
+   "ref": "5030J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 17490,
+   "risk_score": 46,
+   "trend_1y_pct": 1.3
+  },
+  {
+   "id": "patek-philippe:5034G",
+   "ref": "5034G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 34,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 15898,
+   "risk_score": 24,
+   "trend_1y_pct": 20.8
+  },
+  {
+   "id": "patek-philippe:5034J",
+   "ref": "5034J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 34,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 15931,
+   "risk_score": 23,
+   "trend_1y_pct": 15.3
+  },
+  {
+   "id": "patek-philippe:5034R",
+   "ref": "5034R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 34,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 26000,
+   "market": 12962,
+   "risk_score": 60,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5035G",
+   "ref": "5035G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "Pink"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 29083,
+   "risk_score": 21,
+   "trend_1y_pct": 16.2
+  },
+  {
+   "id": "patek-philippe:5035J",
+   "ref": "5035J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 22225,
+   "risk_score": 51,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "patek-philippe:5035P",
+   "ref": "5035P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 28895,
+   "risk_score": 40,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "patek-philippe:5035R",
+   "ref": "5035R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 25160,
+   "risk_score": 62,
+   "trend_1y_pct": -3
+  },
+  {
+   "id": "patek-philippe:5036/1G",
+   "ref": "5036/1G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 32964,
+   "risk_score": 38,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "patek-philippe:5036/1J",
+   "ref": "5036/1J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 35588,
+   "risk_score": 23,
+   "trend_1y_pct": 9.7
+  },
+  {
+   "id": "patek-philippe:5036/1R",
+   "ref": "5036/1R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 35900,
+   "market": 32147,
+   "risk_score": 48,
+   "trend_1y_pct": 4.1
+  },
+  {
+   "id": "patek-philippe:5036J",
+   "ref": "5036J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 30157,
+   "risk_score": 53,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5038G",
+   "ref": "5038G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 39701,
+   "risk_score": 61,
+   "trend_1y_pct": -1.5
+  },
+  {
+   "id": "patek-philippe:5039G",
+   "ref": "5039G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 44107,
+   "risk_score": 30,
+   "trend_1y_pct": 12.2
+  },
+  {
+   "id": "patek-philippe:5039J",
+   "ref": "5039J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 46845,
+   "risk_score": 21,
+   "trend_1y_pct": 20.7
+  },
+  {
+   "id": "patek-philippe:5040J",
+   "ref": "5040J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 41674,
+   "risk_score": 21,
+   "trend_1y_pct": 9.8
+  },
+  {
+   "id": "patek-philippe:5053J",
+   "ref": "5053J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 21692,
+   "risk_score": 39,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "patek-philippe:5053R",
+   "ref": "5053R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 22133,
+   "risk_score": 15,
+   "trend_1y_pct": 18
+  },
+  {
+   "id": "patek-philippe:5054G",
+   "ref": "5054G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 24090,
+   "risk_score": 53,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5054J",
+   "ref": "5054J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Yellow",
+   "dial_options": [
+    "Yellow",
+    "White"
+   ],
+   "water_resistance": "2.50M",
+   "retail": 24000,
+   "market": 27554,
+   "risk_score": 24,
+   "trend_1y_pct": 14.3
+  },
+  {
+   "id": "patek-philippe:5054R",
+   "ref": "5054R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 24868,
+   "risk_score": 41,
+   "trend_1y_pct": 7.3
+  },
+  {
+   "id": "patek-philippe:5055G",
+   "ref": "5055G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 24278,
+   "risk_score": 33,
+   "trend_1y_pct": 6.3
+  },
+  {
+   "id": "patek-philippe:5055R",
+   "ref": "5055R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23891,
+   "risk_score": 65,
+   "trend_1y_pct": -3.9
+  },
+  {
+   "id": "patek-philippe:5056P",
+   "ref": "5056P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 37,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 34601,
+   "risk_score": 34,
+   "trend_1y_pct": 5.6
+  },
+  {
+   "id": "patek-philippe:5059G",
+   "ref": "5059G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 37399,
+   "risk_score": 62,
+   "trend_1y_pct": -2.5
+  },
+  {
+   "id": "patek-philippe:5059J",
+   "ref": "5059J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 39137,
+   "risk_score": 22,
+   "trend_1y_pct": 15
+  },
+  {
+   "id": "patek-philippe:5059P",
+   "ref": "5059P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 40406,
+   "risk_score": 58,
+   "trend_1y_pct": -2.7
+  },
+  {
+   "id": "patek-philippe:5059R",
+   "ref": "5059R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 37149,
+   "risk_score": 42,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "patek-philippe:5060A",
+   "ref": "5060A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 35,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 44842,
+   "risk_score": 12,
+   "trend_1y_pct": 23.7
+  },
+  {
+   "id": "patek-philippe:5062/450R",
+   "ref": "5062/450R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.8,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Gold (solid)"
+   ],
+   "water_resistance": "30M",
+   "retail": 224730,
+   "market": 266305,
+   "risk_score": 31,
+   "trend_1y_pct": 9.6
+  },
+  {
+   "id": "patek-philippe:5064A",
+   "ref": "5064A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 34,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 6400,
+   "market": 33002,
+   "risk_score": 19,
+   "trend_1y_pct": 20.3
+  },
+  {
+   "id": "patek-philippe:5065/1A",
+   "ref": "5065/1A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 62787,
+   "risk_score": 17,
+   "trend_1y_pct": 35.6
+  },
+  {
+   "id": "patek-philippe:5065A",
+   "ref": "5065A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 63054,
+   "risk_score": 16,
+   "trend_1y_pct": 32.4
+  },
+  {
+   "id": "patek-philippe:5065J",
+   "ref": "5065J",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 73831,
+   "risk_score": 31,
+   "trend_1y_pct": 13.8
+  },
+  {
+   "id": "patek-philippe:5066/1A",
+   "ref": "5066/1A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 43703,
+   "risk_score": 12,
+   "trend_1y_pct": 23
+  },
+  {
+   "id": "patek-philippe:5066A",
+   "ref": "5066A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 47157,
+   "risk_score": 14,
+   "trend_1y_pct": 24.2
+  },
+  {
+   "id": "patek-philippe:5066J",
+   "ref": "5066J",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 56434,
+   "risk_score": 21,
+   "trend_1y_pct": 17
+  },
+  {
+   "id": "patek-philippe:5067A",
+   "ref": "5067A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 35,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 17400,
+   "market": 46078,
+   "risk_score": 10,
+   "trend_1y_pct": 23.1
+  },
+  {
+   "id": "patek-philippe:5068R",
+   "ref": "5068R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 35.6,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 47500,
+   "market": 68761,
+   "risk_score": 23,
+   "trend_1y_pct": 12.5
+  },
+  {
+   "id": "patek-philippe:5069G",
+   "ref": "5069G",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 90700,
+   "market": 105152,
+   "risk_score": 68,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5070G",
+   "ref": "5070G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": 143100,
+   "market": 61204,
+   "risk_score": 67,
+   "trend_1y_pct": -1.7
+  },
+  {
+   "id": "patek-philippe:5070J",
+   "ref": "5070J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "250M",
+   "retail": 131600,
+   "market": 64094,
+   "risk_score": 55,
+   "trend_1y_pct": -2.5
+  },
+  {
+   "id": "patek-philippe:5070P",
+   "ref": "5070P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 177400,
+   "market": 162180,
+   "risk_score": 55,
+   "trend_1y_pct": -1.5
+  },
+  {
+   "id": "patek-philippe:5070R",
+   "ref": "5070R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 143100,
+   "market": 68287,
+   "risk_score": 33,
+   "trend_1y_pct": 8.9
+  },
+  {
+   "id": "patek-philippe:5072R",
+   "ref": "5072R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 35.6,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "100M",
+   "retail": 123906,
+   "market": 175266,
+   "risk_score": 37,
+   "trend_1y_pct": 19.5
+  },
+  {
+   "id": "patek-philippe:5077/100R",
+   "ref": "5077/100R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink",
+    "Red"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 130600,
+   "risk_score": 52,
+   "trend_1y_pct": 18.4
+  },
+  {
+   "id": "patek-philippe:5077P",
+   "ref": "5077P",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Green",
+    "Blue",
+    "Red"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 133111,
+   "risk_score": 40,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "patek-philippe:5080/1A",
+   "ref": "5080/1A",
+   "brand": "Patek Philippe",
+   "model": "5080/1A",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Pink"
+   ],
+   "water_resistance": "60M",
+   "retail": null,
+   "market": 21739,
+   "risk_score": 68,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:5085/1A",
+   "ref": "5085/1A",
+   "brand": "Patek Philippe",
+   "model": "5085/1A",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 28009,
+   "risk_score": 24,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "patek-philippe:5087/1A",
+   "ref": "5087/1A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 35.2,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 16200,
+   "market": 36444,
+   "risk_score": 12,
+   "trend_1y_pct": 24.7
+  },
+  {
+   "id": "patek-philippe:5088/100P",
+   "ref": "5088/100P",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 120074,
+   "market": 74098,
+   "risk_score": 77,
+   "trend_1y_pct": 0.3
+  },
+  {
+   "id": "patek-philippe:5091/1A",
+   "ref": "5091/1A",
+   "brand": "Patek Philippe",
+   "model": "5091/1A",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 20221,
+   "risk_score": 62,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5096J",
+   "ref": "5096J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23598,
+   "risk_score": 83,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:5098P",
+   "ref": "5098P",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 32,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 54900,
+   "market": 21358,
+   "risk_score": 44,
+   "trend_1y_pct": 6.5
+  },
+  {
+   "id": "patek-philippe:5098R",
+   "ref": "5098R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 32,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 38700,
+   "market": 18987,
+   "risk_score": 40,
+   "trend_1y_pct": 10.7
+  },
+  {
+   "id": "patek-philippe:5100G",
+   "ref": "5100G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 34,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 37833,
+   "risk_score": 53,
+   "trend_1y_pct": -0.6
+  },
+  {
+   "id": "patek-philippe:5100J",
+   "ref": "5100J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 31691,
+   "risk_score": 21,
+   "trend_1y_pct": 14
+  },
+  {
+   "id": "patek-philippe:5100R",
+   "ref": "5100R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 34,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 36976,
+   "risk_score": 48,
+   "trend_1y_pct": 5.5
+  },
+  {
+   "id": "patek-philippe:5101P",
+   "ref": "5101P",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": null,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Gold",
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 147878,
+   "risk_score": 58,
+   "trend_1y_pct": -2.1
+  },
+  {
+   "id": "patek-philippe:5102G",
+   "ref": "5102G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 43,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 186169,
+   "risk_score": 63,
+   "trend_1y_pct": -2.4
+  },
+  {
+   "id": "patek-philippe:5107G",
+   "ref": "5107G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 15200,
+   "market": 23641,
+   "risk_score": 21,
+   "trend_1y_pct": 14.9
+  },
+  {
+   "id": "patek-philippe:5107J",
+   "ref": "5107J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 22486,
+   "risk_score": 47,
+   "trend_1y_pct": -0.3
+  },
+  {
+   "id": "patek-philippe:5107R",
+   "ref": "5107R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 21283,
+   "risk_score": 22,
+   "trend_1y_pct": 13.7
+  },
+  {
+   "id": "patek-philippe:5108G",
+   "ref": "5108G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 24802,
+   "risk_score": 46,
+   "trend_1y_pct": 10
+  },
+  {
+   "id": "patek-philippe:5109G",
+   "ref": "5109G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "2.50M",
+   "retail": 16300,
+   "market": 15777,
+   "risk_score": 19,
+   "trend_1y_pct": 18
+  },
+  {
+   "id": "patek-philippe:5109J",
+   "ref": "5109J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "Gold"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 14855,
+   "risk_score": 42,
+   "trend_1y_pct": 5.8
+  },
+  {
+   "id": "patek-philippe:5109R",
+   "ref": "5109R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 30,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Gold",
+    "Pink"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 17053,
+   "risk_score": 18,
+   "trend_1y_pct": 14.4
+  },
+  {
+   "id": "patek-philippe:5110G",
+   "ref": "5110G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 26000,
+   "market": 32523,
+   "risk_score": 29,
+   "trend_1y_pct": 10.5
+  },
+  {
+   "id": "patek-philippe:5110J",
+   "ref": "5110J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 24600,
+   "market": 35789,
+   "risk_score": 31,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "patek-philippe:5110P",
+   "ref": "5110P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 37,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 36300,
+   "market": 51350,
+   "risk_score": 13,
+   "trend_1y_pct": 21.5
+  },
+  {
+   "id": "patek-philippe:5110R",
+   "ref": "5110R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 20500,
+   "market": 36041,
+   "risk_score": 18,
+   "trend_1y_pct": 14
+  },
+  {
+   "id": "patek-philippe:5111G",
+   "ref": "5111G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 14561,
+   "risk_score": 45,
+   "trend_1y_pct": 5.6
+  },
+  {
+   "id": "patek-philippe:5111J",
+   "ref": "5111J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": 14400,
+   "market": 14569,
+   "risk_score": 50,
+   "trend_1y_pct": -2.3
+  },
+  {
+   "id": "patek-philippe:5111R",
+   "ref": "5111R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 18049,
+   "risk_score": 14,
+   "trend_1y_pct": 13.5
+  },
+  {
+   "id": "patek-philippe:5115G",
+   "ref": "5115G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 16441,
+   "risk_score": 52,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "patek-philippe:5115J",
+   "ref": "5115J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16050,
+   "risk_score": 47,
+   "trend_1y_pct": 1.2
+  },
+  {
+   "id": "patek-philippe:5116G",
+   "ref": "5116G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 27700,
+   "market": 17516,
+   "risk_score": 51,
+   "trend_1y_pct": 4.7
+  },
+  {
+   "id": "patek-philippe:5116R",
+   "ref": "5116R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 28000,
+   "market": 17742,
+   "risk_score": 51,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "patek-philippe:5117G",
+   "ref": "5117G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18686,
+   "risk_score": 46,
+   "trend_1y_pct": 4.8
+  },
+  {
+   "id": "patek-philippe:5117J",
+   "ref": "5117J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18213,
+   "risk_score": 42,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "patek-philippe:5117R",
+   "ref": "5117R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 19717,
+   "risk_score": 29,
+   "trend_1y_pct": 8
+  },
+  {
+   "id": "patek-philippe:5119G",
+   "ref": "5119G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 22500,
+   "market": 17315,
+   "risk_score": 21,
+   "trend_1y_pct": 13.5
+  },
+  {
+   "id": "patek-philippe:5119J",
+   "ref": "5119J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 22000,
+   "market": 17550,
+   "risk_score": 41,
+   "trend_1y_pct": 3.2
+  },
+  {
+   "id": "patek-philippe:5119R",
+   "ref": "5119R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 23200,
+   "market": 17980,
+   "risk_score": 28,
+   "trend_1y_pct": 13.4
+  },
+  {
+   "id": "patek-philippe:5120/1G",
+   "ref": "5120/1G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": null,
+   "retail": 52500,
+   "market": 24304,
+   "risk_score": 28,
+   "trend_1y_pct": 21.5
+  },
+  {
+   "id": "patek-philippe:5120/1J",
+   "ref": "5120/1J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 47200,
+   "market": 22946,
+   "risk_score": 21,
+   "trend_1y_pct": 15.8
+  },
+  {
+   "id": "patek-philippe:5120G",
+   "ref": "5120G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 27200,
+   "market": 16789,
+   "risk_score": 34,
+   "trend_1y_pct": 14.4
+  },
+  {
+   "id": "patek-philippe:5120J",
+   "ref": "5120J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "250M",
+   "retail": 18600,
+   "market": 16208,
+   "risk_score": 37,
+   "trend_1y_pct": 7
+  },
+  {
+   "id": "patek-philippe:5123R",
+   "ref": "5123R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 26900,
+   "market": 16036,
+   "risk_score": 56,
+   "trend_1y_pct": 1.4
+  },
+  {
+   "id": "patek-philippe:5124G",
+   "ref": "5124G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": 20200,
+   "market": 21895,
+   "risk_score": 26,
+   "trend_1y_pct": 12.1
+  },
+  {
+   "id": "patek-philippe:5124J",
+   "ref": "5124J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33.4,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 25500,
+   "market": 17627,
+   "risk_score": 44,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "patek-philippe:5125G",
+   "ref": "5125G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 61971,
+   "risk_score": 71,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:5127G",
+   "ref": "5127G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23778,
+   "risk_score": 20,
+   "trend_1y_pct": 12.3
+  },
+  {
+   "id": "patek-philippe:5127J",
+   "ref": "5127J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 22600,
+   "market": 22156,
+   "risk_score": 40,
+   "trend_1y_pct": 4.3
+  },
+  {
+   "id": "patek-philippe:5127R",
+   "ref": "5127R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 23440,
+   "risk_score": 12,
+   "trend_1y_pct": 16.3
+  },
+  {
+   "id": "patek-philippe:5130/1G",
+   "ref": "5130/1G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 71900,
+   "market": 47161,
+   "risk_score": 37,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "patek-philippe:5130/1R",
+   "ref": "5130/1R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 71900,
+   "market": 52353,
+   "risk_score": 26,
+   "trend_1y_pct": 7.9
+  },
+  {
+   "id": "patek-philippe:5130G",
+   "ref": "5130G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 41100,
+   "market": 37534,
+   "risk_score": 11,
+   "trend_1y_pct": 15.6
+  },
+  {
+   "id": "patek-philippe:5130J",
+   "ref": "5130J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 34466,
+   "risk_score": 34,
+   "trend_1y_pct": 5.6
+  },
+  {
+   "id": "patek-philippe:5130P",
+   "ref": "5130P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 65400,
+   "market": 45984,
+   "risk_score": 41,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "patek-philippe:5130R",
+   "ref": "5130R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 34329,
+   "risk_score": 42,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5131/1P",
+   "ref": "5131/1P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 127780,
+   "market": 133752,
+   "risk_score": 56,
+   "trend_1y_pct": -0.4
+  },
+  {
+   "id": "patek-philippe:5131G",
+   "ref": "5131G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 90773,
+   "risk_score": 58,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "patek-philippe:5131J",
+   "ref": "5131J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 90752,
+   "risk_score": 57,
+   "trend_1y_pct": -0.2
+  },
+  {
+   "id": "patek-philippe:5131R",
+   "ref": "5131R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 66675,
+   "market": 90473,
+   "risk_score": 55,
+   "trend_1y_pct": -4.8
+  },
+  {
+   "id": "patek-philippe:5134G",
+   "ref": "5134G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 22797,
+   "risk_score": 33,
+   "trend_1y_pct": 7.4
+  },
+  {
+   "id": "patek-philippe:5134J",
+   "ref": "5134J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23023,
+   "risk_score": 28,
+   "trend_1y_pct": 16.8
+  },
+  {
+   "id": "patek-philippe:5134P",
+   "ref": "5134P",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 27205,
+   "risk_score": 49,
+   "trend_1y_pct": -4.6
+  },
+  {
+   "id": "patek-philippe:5134R",
+   "ref": "5134R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23022,
+   "risk_score": 17,
+   "trend_1y_pct": 15.3
+  },
+  {
+   "id": "patek-philippe:5135G",
+   "ref": "5135G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 34300,
+   "market": 27253,
+   "risk_score": 39,
+   "trend_1y_pct": 8.6
+  },
+  {
+   "id": "patek-philippe:5135J",
+   "ref": "5135J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 51,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 27667,
+   "risk_score": 27,
+   "trend_1y_pct": 9
+  },
+  {
+   "id": "patek-philippe:5135P",
+   "ref": "5135P",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 33451,
+   "risk_score": 37,
+   "trend_1y_pct": 6.7
+  },
+  {
+   "id": "patek-philippe:5135R",
+   "ref": "5135R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 51,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 29058,
+   "risk_score": 30,
+   "trend_1y_pct": 17.4
+  },
+  {
+   "id": "patek-philippe:5136/1G",
+   "ref": "5136/1G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 57554,
+   "risk_score": 33,
+   "trend_1y_pct": 5.1
+  },
+  {
+   "id": "patek-philippe:5139G",
+   "ref": "5139G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 72500,
+   "market": 41232,
+   "risk_score": 67,
+   "trend_1y_pct": -6
+  },
+  {
+   "id": "patek-philippe:5140G",
+   "ref": "5140G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 67300,
+   "market": 46234,
+   "risk_score": 47,
+   "trend_1y_pct": 6.9
+  },
+  {
+   "id": "patek-philippe:5140J",
+   "ref": "5140J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 88700,
+   "market": 48993,
+   "risk_score": 39,
+   "trend_1y_pct": 3.2
+  },
+  {
+   "id": "patek-philippe:5140P",
+   "ref": "5140P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 69900,
+   "market": 63247,
+   "risk_score": 29,
+   "trend_1y_pct": 13.8
+  },
+  {
+   "id": "patek-philippe:5140R",
+   "ref": "5140R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 91200,
+   "market": 55740,
+   "risk_score": 22,
+   "trend_1y_pct": 18.6
+  },
+  {
+   "id": "patek-philippe:5146/1G",
+   "ref": "5146/1G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 51400,
+   "market": 37379,
+   "risk_score": 38,
+   "trend_1y_pct": 8.9
+  },
+  {
+   "id": "patek-philippe:5146/1J",
+   "ref": "5146/1J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 49700,
+   "market": 39853,
+   "risk_score": 63,
+   "trend_1y_pct": -0.2
+  },
+  {
+   "id": "patek-philippe:5146/1R",
+   "ref": "5146/1R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 70900,
+   "market": 41555,
+   "risk_score": 39,
+   "trend_1y_pct": 12.6
+  },
+  {
+   "id": "patek-philippe:5146G",
+   "ref": "5146G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 32700,
+   "market": 27939,
+   "risk_score": 64,
+   "trend_1y_pct": -6.4
+  },
+  {
+   "id": "patek-philippe:5146J",
+   "ref": "5146J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 31300,
+   "market": 29109,
+   "risk_score": 57,
+   "trend_1y_pct": -5.6
+  },
+  {
+   "id": "patek-philippe:5146P",
+   "ref": "5146P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 68800,
+   "market": 36386,
+   "risk_score": 52,
+   "trend_1y_pct": -1.1
+  },
+  {
+   "id": "patek-philippe:5146R",
+   "ref": "5146R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 32800,
+   "market": 33746,
+   "risk_score": 39,
+   "trend_1y_pct": 6.2
+  },
+  {
+   "id": "patek-philippe:5147G",
+   "ref": "5147G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 61510,
+   "market": 39656,
+   "risk_score": 40,
+   "trend_1y_pct": 11
+  },
+  {
+   "id": "patek-philippe:5153G",
+   "ref": "5153G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 37100,
+   "market": 26600,
+   "risk_score": 20,
+   "trend_1y_pct": 20.1
+  },
+  {
+   "id": "patek-philippe:5153J",
+   "ref": "5153J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 25600,
+   "market": 24478,
+   "risk_score": 35,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "patek-philippe:5153R",
+   "ref": "5153R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 26893,
+   "risk_score": 53,
+   "trend_1y_pct": 1.5
+  },
+  {
+   "id": "patek-philippe:5159G",
+   "ref": "5159G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 101500,
+   "market": 43581,
+   "risk_score": 48,
+   "trend_1y_pct": 10.8
+  },
+  {
+   "id": "patek-philippe:5159J",
+   "ref": "5159J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 99300,
+   "market": 40974,
+   "risk_score": 71,
+   "trend_1y_pct": -9.1
+  },
+  {
+   "id": "patek-philippe:5159R",
+   "ref": "5159R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 74800,
+   "market": 45234,
+   "risk_score": 68,
+   "trend_1y_pct": -2.4
+  },
+  {
+   "id": "patek-philippe:5160/500G",
+   "ref": "5160/500G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 201080,
+   "market": 126558,
+   "risk_score": 58,
+   "trend_1y_pct": -5.3
+  },
+  {
+   "id": "patek-philippe:5164A",
+   "ref": "5164A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40.8,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "120M",
+   "retail": 42580,
+   "market": 86251,
+   "risk_score": 41,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "patek-philippe:5164G",
+   "ref": "5164G",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40.8,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 71643,
+   "market": 144858,
+   "risk_score": 56,
+   "trend_1y_pct": 11.5
+  },
+  {
+   "id": "patek-philippe:5165A",
+   "ref": "5165A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 64899,
+   "risk_score": 10,
+   "trend_1y_pct": 21.2
+  },
+  {
+   "id": "patek-philippe:5167/1A",
+   "ref": "5167/1A",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 28280,
+   "market": 66784,
+   "risk_score": 27,
+   "trend_1y_pct": 9.9
+  },
+  {
+   "id": "patek-philippe:5170G",
+   "ref": "5170G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 87000,
+   "market": 53038,
+   "risk_score": 46,
+   "trend_1y_pct": 2.2
+  },
+  {
+   "id": "patek-philippe:5170J",
+   "ref": "5170J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 88400,
+   "market": 42095,
+   "risk_score": 53,
+   "trend_1y_pct": 6
+  },
+  {
+   "id": "patek-philippe:5170P",
+   "ref": "5170P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39.4,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 96341,
+   "risk_score": 52,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "patek-philippe:5170R",
+   "ref": "5170R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.4,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 59439,
+   "risk_score": 37,
+   "trend_1y_pct": 6.1
+  },
+  {
+   "id": "patek-philippe:5180/1G",
+   "ref": "5180/1G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 68540,
+   "risk_score": 36,
+   "trend_1y_pct": 7.6
+  },
+  {
+   "id": "patek-philippe:5180/1R",
+   "ref": "5180/1R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "30M",
+   "retail": 139487,
+   "market": 85691,
+   "risk_score": 51,
+   "trend_1y_pct": 10.4
+  },
+  {
+   "id": "patek-philippe:5196G",
+   "ref": "5196G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "2.50M",
+   "retail": 25550,
+   "market": 22032,
+   "risk_score": 38,
+   "trend_1y_pct": 17.9
+  },
+  {
+   "id": "patek-philippe:5196J",
+   "ref": "5196J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 25550,
+   "market": 22140,
+   "risk_score": 18,
+   "trend_1y_pct": 16.9
+  },
+  {
+   "id": "patek-philippe:5196P",
+   "ref": "5196P",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 42460,
+   "market": 33265,
+   "risk_score": 28,
+   "trend_1y_pct": 10.5
+  },
+  {
+   "id": "patek-philippe:5196R",
+   "ref": "5196R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 25550,
+   "market": 23368,
+   "risk_score": 14,
+   "trend_1y_pct": 16.7
+  },
+  {
+   "id": "patek-philippe:5200G",
+   "ref": "5200G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 32,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 59300,
+   "market": 33028,
+   "risk_score": 43,
+   "trend_1y_pct": 6.9
+  },
+  {
+   "id": "patek-philippe:5204/1R",
+   "ref": "5204/1R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40.2,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 348930,
+   "market": 201561,
+   "risk_score": 58,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "patek-philippe:5204G",
+   "ref": "5204G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Green",
+   "dial_options": [
+    "Green"
+   ],
+   "water_resistance": "30M",
+   "retail": 380971,
+   "market": 197448,
+   "risk_score": 90,
+   "trend_1y_pct": -4.4
+  },
+  {
+   "id": "patek-philippe:5204P",
+   "ref": "5204P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 328700,
+   "market": 239865,
+   "risk_score": 32,
+   "trend_1y_pct": 7.7
+  },
+  {
+   "id": "patek-philippe:5204R",
+   "ref": "5204R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 325270,
+   "market": 190010,
+   "risk_score": 49,
+   "trend_1y_pct": 5.5
+  },
+  {
+   "id": "patek-philippe:5213G",
+   "ref": "5213G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 584049,
+   "risk_score": 74,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5224R",
+   "ref": "5224R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 67267,
+   "market": 42231,
+   "risk_score": 72,
+   "trend_1y_pct": -3.9
+  },
+  {
+   "id": "patek-philippe:5227J",
+   "ref": "5227J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 47262,
+   "market": 32421,
+   "risk_score": 27,
+   "trend_1y_pct": 33.8
+  },
+  {
+   "id": "patek-philippe:5227R",
+   "ref": "5227R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 47262,
+   "market": 28659,
+   "risk_score": 52,
+   "trend_1y_pct": -1.5
+  },
+  {
+   "id": "patek-philippe:5230G",
+   "ref": "5230G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 53820,
+   "market": 34469,
+   "risk_score": 54,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "patek-philippe:5230P",
+   "ref": "5230P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 73330,
+   "market": 55657,
+   "risk_score": 49,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "patek-philippe:5230R",
+   "ref": "5230R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 53820,
+   "market": 39149,
+   "risk_score": 27,
+   "trend_1y_pct": 11.2
+  },
+  {
+   "id": "patek-philippe:5231G",
+   "ref": "5231G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 107402,
+   "market": 98143,
+   "risk_score": 69,
+   "trend_1y_pct": 2.8
+  },
+  {
+   "id": "patek-philippe:5231J",
+   "ref": "5231J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 81610,
+   "market": 97753,
+   "risk_score": 33,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "patek-philippe:5235/50R",
+   "ref": "5235/50R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 69393,
+   "market": 37913,
+   "risk_score": 59,
+   "trend_1y_pct": 1.8
+  },
+  {
+   "id": "patek-philippe:5235G",
+   "ref": "5235G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 53600,
+   "market": 35542,
+   "risk_score": 50,
+   "trend_1y_pct": 5.2
+  },
+  {
+   "id": "patek-philippe:5236P",
+   "ref": "5236P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 41.3,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": 156039,
+   "market": 86446,
+   "risk_score": 64,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "patek-philippe:5260/1455R",
+   "ref": "5260/1455R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.8,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": 3564163,
+   "market": 704124,
+   "risk_score": 86,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:5261R",
+   "ref": "5261R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39.9,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 72394,
+   "market": 167955,
+   "risk_score": 34,
+   "trend_1y_pct": 13.8
+  },
+  {
+   "id": "patek-philippe:5268/200R",
+   "ref": "5268/200R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.8,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "120M",
+   "retail": 63516,
+   "market": 111815,
+   "risk_score": 25,
+   "trend_1y_pct": 24.3
+  },
+  {
+   "id": "patek-philippe:5268/461G",
+   "ref": "5268/461G",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38.8,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 275373,
+   "market": 542706,
+   "risk_score": 77,
+   "trend_1y_pct": 8.3
+  },
+  {
+   "id": "patek-philippe:5269/200R",
+   "ref": "5269/200R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.8,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "60M",
+   "retail": 43170,
+   "market": 99511,
+   "risk_score": 17,
+   "trend_1y_pct": 37.6
+  },
+  {
+   "id": "patek-philippe:5269R",
+   "ref": "5269R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.8,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 40136,
+   "market": 70719,
+   "risk_score": 68,
+   "trend_1y_pct": 11.5
+  },
+  {
+   "id": "patek-philippe:5270/1R",
+   "ref": "5270/1R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 262941,
+   "market": 161670,
+   "risk_score": 51,
+   "trend_1y_pct": 4.3
+  },
+  {
+   "id": "patek-philippe:5270G",
+   "ref": "5270G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 183300,
+   "market": 112788,
+   "risk_score": 55,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "patek-philippe:5270J",
+   "ref": "5270J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 219680,
+   "market": 135557,
+   "risk_score": 53,
+   "trend_1y_pct": 7.4
+  },
+  {
+   "id": "patek-philippe:5270R",
+   "ref": "5270R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 176500,
+   "market": 134574,
+   "risk_score": 35,
+   "trend_1y_pct": 14.4
+  },
+  {
+   "id": "patek-philippe:5271P",
+   "ref": "5271P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 339335,
+   "market": 288801,
+   "risk_score": 38,
+   "trend_1y_pct": 7.6
+  },
+  {
+   "id": "patek-philippe:5296G",
+   "ref": "5296G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 29000,
+   "market": 22300,
+   "risk_score": 47,
+   "trend_1y_pct": 5.1
+  },
+  {
+   "id": "patek-philippe:5296R",
+   "ref": "5296R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 29000,
+   "market": 24417,
+   "risk_score": 41,
+   "trend_1y_pct": 1.6
+  },
+  {
+   "id": "patek-philippe:5297G",
+   "ref": "5297G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 43410,
+   "market": 26194,
+   "risk_score": 50,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "patek-philippe:5298P",
+   "ref": "5298P",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 94800,
+   "market": 51351,
+   "risk_score": 83,
+   "trend_1y_pct": -11.9
+  },
+  {
+   "id": "patek-philippe:5303R",
+   "ref": "5303R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": null,
+   "retail": 904926,
+   "market": 2704468,
+   "risk_score": 90,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:5304R",
+   "ref": "5304R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 43,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 2368264,
+   "risk_score": 74,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5316P",
+   "ref": "5316P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40.2,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": null,
+   "retail": 883800,
+   "market": 2311858,
+   "risk_score": 67,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:5326G",
+   "ref": "5326G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 92023,
+   "market": 64731,
+   "risk_score": 75,
+   "trend_1y_pct": -5.3
+  },
+  {
+   "id": "patek-philippe:5327G",
+   "ref": "5327G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 120656,
+   "market": 67023,
+   "risk_score": 58,
+   "trend_1y_pct": 4.7
+  },
+  {
+   "id": "patek-philippe:5327J",
+   "ref": "5327J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 99950,
+   "market": 55963,
+   "risk_score": 58,
+   "trend_1y_pct": -4.1
+  },
+  {
+   "id": "patek-philippe:5327R",
+   "ref": "5327R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 120656,
+   "market": 65056,
+   "risk_score": 58,
+   "trend_1y_pct": 3.9
+  },
+  {
+   "id": "patek-philippe:5328G",
+   "ref": "5328G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 78020,
+   "market": 62478,
+   "risk_score": 88,
+   "trend_1y_pct": -21.1
+  },
+  {
+   "id": "patek-philippe:5330G",
+   "ref": "5330G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Purple"
+   ],
+   "water_resistance": "30M",
+   "retail": 86647,
+   "market": 67747,
+   "risk_score": 62,
+   "trend_1y_pct": 10.2
+  },
+  {
+   "id": "patek-philippe:5370P",
+   "ref": "5370P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 297530,
+   "market": 177339,
+   "risk_score": 51,
+   "trend_1y_pct": 5.8
+  },
+  {
+   "id": "patek-philippe:5396/1G",
+   "ref": "5396/1G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 79700,
+   "market": 44269,
+   "risk_score": 40,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "patek-philippe:5396/1R",
+   "ref": "5396/1R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 79700,
+   "market": 44928,
+   "risk_score": 47,
+   "trend_1y_pct": 7.7
+  },
+  {
+   "id": "patek-philippe:5489G",
+   "ref": "5489G",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 14412,
+   "risk_score": 24,
+   "trend_1y_pct": 16
+  },
+  {
+   "id": "patek-philippe:5489R",
+   "ref": "5489R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15063,
+   "risk_score": 46,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "patek-philippe:5496P",
+   "ref": "5496P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 120100,
+   "market": 55172,
+   "risk_score": 58,
+   "trend_1y_pct": 4.6
+  },
+  {
+   "id": "patek-philippe:5496R",
+   "ref": "5496R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 91300,
+   "market": 44802,
+   "risk_score": 70,
+   "trend_1y_pct": -6.9
+  },
+  {
+   "id": "patek-philippe:5500J",
+   "ref": "5500J",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": null,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Gold"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 22492,
+   "risk_score": 16,
+   "trend_1y_pct": 17.9
+  },
+  {
+   "id": "patek-philippe:5500R",
+   "ref": "5500R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "250M",
+   "retail": null,
+   "market": 24157,
+   "risk_score": 76,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5520P",
+   "ref": "5520P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 42.2,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 282800,
+   "market": 128989,
+   "risk_score": 81,
+   "trend_1y_pct": -7.3
+  },
+  {
+   "id": "patek-philippe:5522A",
+   "ref": "5522A",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 21500,
+   "market": 38920,
+   "risk_score": 59,
+   "trend_1y_pct": 4.2
+  },
+  {
+   "id": "patek-philippe:5524R",
+   "ref": "5524R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "60M",
+   "retail": 67267,
+   "market": 36349,
+   "risk_score": 60,
+   "trend_1y_pct": 2.5
+  },
+  {
+   "id": "patek-philippe:5531R",
+   "ref": "5531R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40.2,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 632900,
+   "market": 2609468,
+   "risk_score": 74,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5575G",
+   "ref": "5575G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.8,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 96015,
+   "risk_score": 41,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "patek-philippe:5650G",
+   "ref": "5650G",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40.8,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 445071,
+   "risk_score": 45,
+   "trend_1y_pct": -0.9
+  },
+  {
+   "id": "patek-philippe:5711/112P",
+   "ref": "5711/112P",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 287947,
+   "market": 643976,
+   "risk_score": 47,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "patek-philippe:5711/1300A",
+   "ref": "5711/1300A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Green",
+   "dial_options": [
+    "Green"
+   ],
+   "water_resistance": "100M",
+   "retail": 94620,
+   "market": 447920,
+   "risk_score": 72,
+   "trend_1y_pct": -12.6
+  },
+  {
+   "id": "patek-philippe:5711/1A",
+   "ref": "5711/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "120M",
+   "retail": 34890,
+   "market": 116063,
+   "risk_score": 36,
+   "trend_1y_pct": 7.6
+  },
+  {
+   "id": "patek-philippe:5711/1P",
+   "ref": "5711/1P",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 115600,
+   "market": 394586,
+   "risk_score": 46,
+   "trend_1y_pct": 10.9
+  },
+  {
+   "id": "patek-philippe:5711/1R",
+   "ref": "5711/1R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "120M",
+   "retail": 59140,
+   "market": 193655,
+   "risk_score": 23,
+   "trend_1y_pct": 25.1
+  },
+  {
+   "id": "patek-philippe:5711G",
+   "ref": "5711G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 29000,
+   "market": 76155,
+   "risk_score": 37,
+   "trend_1y_pct": 10.2
+  },
+  {
+   "id": "patek-philippe:5711J",
+   "ref": "5711J",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 28100,
+   "market": 72705,
+   "risk_score": 26,
+   "trend_1y_pct": 18.6
+  },
+  {
+   "id": "patek-philippe:5711R",
+   "ref": "5711R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 87686,
+   "risk_score": 34,
+   "trend_1y_pct": 10.5
+  },
+  {
+   "id": "patek-philippe:5712/1A",
+   "ref": "5712/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 51850,
+   "market": 115269,
+   "risk_score": 30,
+   "trend_1y_pct": 12
+  },
+  {
+   "id": "patek-philippe:5712/1R",
+   "ref": "5712/1R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "60M",
+   "retail": 97650,
+   "market": 260950,
+   "risk_score": 15,
+   "trend_1y_pct": 40.2
+  },
+  {
+   "id": "patek-philippe:5712G",
+   "ref": "5712G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "60M",
+   "retail": 55590,
+   "market": 85248,
+   "risk_score": 25,
+   "trend_1y_pct": 12.2
+  },
+  {
+   "id": "patek-philippe:5712GR",
+   "ref": "5712GR",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "60M",
+   "retail": null,
+   "market": 91169,
+   "risk_score": 63,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:5712R",
+   "ref": "5712R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Brown"
+   ],
+   "water_resistance": "60M",
+   "retail": 55590,
+   "market": 112323,
+   "risk_score": 30,
+   "trend_1y_pct": 9.7
+  },
+  {
+   "id": "patek-philippe:5713/1G",
+   "ref": "5713/1G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 57200,
+   "market": 139426,
+   "risk_score": 66,
+   "trend_1y_pct": -0.2
+  },
+  {
+   "id": "patek-philippe:5719/10G",
+   "ref": "5719/10G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 588700,
+   "market": 435040,
+   "risk_score": 48,
+   "trend_1y_pct": -5.8
+  },
+  {
+   "id": "patek-philippe:5722G",
+   "ref": "5722G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 128000,
+   "market": 167848,
+   "risk_score": 56,
+   "trend_1y_pct": 2.4
+  },
+  {
+   "id": "patek-philippe:5723/1R",
+   "ref": "5723/1R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 202051,
+   "market": 403681,
+   "risk_score": 34,
+   "trend_1y_pct": 15.4
+  },
+  {
+   "id": "patek-philippe:5724G",
+   "ref": "5724G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 214700,
+   "market": 196365,
+   "risk_score": 52,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "patek-philippe:5724R",
+   "ref": "5724R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Brown"
+   ],
+   "water_resistance": "60M",
+   "retail": 214700,
+   "market": 228552,
+   "risk_score": 28,
+   "trend_1y_pct": 8.4
+  },
+  {
+   "id": "patek-philippe:5738/51G",
+   "ref": "5738/51G",
+   "brand": "Patek Philippe",
+   "model": "Golden Ellipse",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 34.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": 92691,
+   "market": 62063,
+   "risk_score": 81,
+   "trend_1y_pct": 1.6
+  },
+  {
+   "id": "patek-philippe:5738P",
+   "ref": "5738P",
+   "brand": "Patek Philippe",
+   "model": "Golden Ellipse",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 34.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 65767,
+   "market": 41061,
+   "risk_score": 56,
+   "trend_1y_pct": -1.5
+  },
+  {
+   "id": "patek-philippe:5738R",
+   "ref": "5738R",
+   "brand": "Patek Philippe",
+   "model": "Golden Ellipse",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 34.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 43011,
+   "market": 34865,
+   "risk_score": 45,
+   "trend_1y_pct": 6.2
+  },
+  {
+   "id": "patek-philippe:5800/1A",
+   "ref": "5800/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "120M",
+   "retail": 19300,
+   "market": 90997,
+   "risk_score": 18,
+   "trend_1y_pct": 21.7
+  },
+  {
+   "id": "patek-philippe:5811/1460G",
+   "ref": "5811/1460G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 721986,
+   "market": 564516,
+   "risk_score": 97,
+   "trend_1y_pct": -8
+  },
+  {
+   "id": "patek-philippe:5811/1G",
+   "ref": "5811/1G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 82021,
+   "market": 174865,
+   "risk_score": 35,
+   "trend_1y_pct": 10.3
+  },
+  {
+   "id": "patek-philippe:5821/1A",
+   "ref": "5821/1A",
+   "brand": "Patek Philippe",
+   "model": "Cubitus",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 45,
+   "dial": "Green",
+   "dial_options": [
+    "Green"
+   ],
+   "water_resistance": "30M",
+   "retail": 45512,
+   "market": 88190,
+   "risk_score": 71,
+   "trend_1y_pct": -1.1
+  },
+  {
+   "id": "patek-philippe:5821/1AR",
+   "ref": "5821/1AR",
+   "brand": "Patek Philippe",
+   "model": "Cubitus",
+   "featured": false,
+   "status": "current",
+   "material": "Gold/Steel",
+   "size_mm": 45,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 68643,
+   "market": 91216,
+   "risk_score": 79,
+   "trend_1y_pct": -3.1
+  },
+  {
+   "id": "patek-philippe:5822P",
+   "ref": "5822P",
+   "brand": "Patek Philippe",
+   "model": "Cubitus",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 45,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 97525,
+   "market": 158561,
+   "risk_score": 70,
+   "trend_1y_pct": 1.8
+  },
+  {
+   "id": "patek-philippe:5905P",
+   "ref": "5905P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 89890,
+   "market": 59611,
+   "risk_score": 64,
+   "trend_1y_pct": -4
+  },
+  {
+   "id": "patek-philippe:5924G",
+   "ref": "5924G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 88648,
+   "market": 56559,
+   "risk_score": 69,
+   "trend_1y_pct": 0.7
+  },
+  {
+   "id": "patek-philippe:5930G",
+   "ref": "5930G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 81610,
+   "market": 53099,
+   "risk_score": 58,
+   "trend_1y_pct": -1
+  },
+  {
+   "id": "patek-philippe:5930P",
+   "ref": "5930P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 39.5,
+   "dial": "Green",
+   "dial_options": [
+    "Green"
+   ],
+   "water_resistance": "30M",
+   "retail": 118280,
+   "market": 77816,
+   "risk_score": 81,
+   "trend_1y_pct": -7.5
+  },
+  {
+   "id": "patek-philippe:5935A",
+   "ref": "5935A",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": 71643,
+   "market": 51398,
+   "risk_score": 74,
+   "trend_1y_pct": -3.1
+  },
+  {
+   "id": "patek-philippe:5940G",
+   "ref": "5940G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 84700,
+   "market": 46745,
+   "risk_score": 58,
+   "trend_1y_pct": -1.2
+  },
+  {
+   "id": "patek-philippe:5940J",
+   "ref": "5940J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 91300,
+   "market": 42547,
+   "risk_score": 51,
+   "trend_1y_pct": 1.3
+  },
+  {
+   "id": "patek-philippe:5960/01G",
+   "ref": "5960/01G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 67620,
+   "market": 44025,
+   "risk_score": 57,
+   "trend_1y_pct": -0.4
+  },
+  {
+   "id": "patek-philippe:5960/1A",
+   "ref": "5960/1A",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 54800,
+   "market": 53237,
+   "risk_score": 44,
+   "trend_1y_pct": 5.7
+  },
+  {
+   "id": "patek-philippe:5960G",
+   "ref": "5960G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 45845,
+   "risk_score": 66,
+   "trend_1y_pct": -5.7
+  },
+  {
+   "id": "patek-philippe:5960P",
+   "ref": "5960P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 98900,
+   "market": 52787,
+   "risk_score": 42,
+   "trend_1y_pct": 3.9
+  },
+  {
+   "id": "patek-philippe:5960R",
+   "ref": "5960R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 82900,
+   "market": 45710,
+   "risk_score": 47,
+   "trend_1y_pct": 5
+  },
+  {
+   "id": "patek-philippe:5961P",
+   "ref": "5961P",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 40.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 193799,
+   "market": 133737,
+   "risk_score": 56,
+   "trend_1y_pct": -4.5
+  },
+  {
+   "id": "patek-philippe:5961R",
+   "ref": "5961R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 188173,
+   "market": 133958,
+   "risk_score": 55,
+   "trend_1y_pct": -4
+  },
+  {
+   "id": "patek-philippe:5968R",
+   "ref": "5968R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 88898,
+   "market": 150258,
+   "risk_score": 38,
+   "trend_1y_pct": 23.9
+  },
+  {
+   "id": "patek-philippe:5970G",
+   "ref": "5970G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "250M",
+   "retail": 91700,
+   "market": 208440,
+   "risk_score": 21,
+   "trend_1y_pct": 14.6
+  },
+  {
+   "id": "patek-philippe:5970J",
+   "ref": "5970J",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 187924,
+   "risk_score": 40,
+   "trend_1y_pct": 0.7
+  },
+  {
+   "id": "patek-philippe:5970P",
+   "ref": "5970P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": null,
+   "retail": 150800,
+   "market": 260451,
+   "risk_score": 36,
+   "trend_1y_pct": 2.7
+  },
+  {
+   "id": "patek-philippe:5970R",
+   "ref": "5970R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 91700,
+   "market": 209084,
+   "risk_score": 21,
+   "trend_1y_pct": 13.9
+  },
+  {
+   "id": "patek-philippe:5975G",
+   "ref": "5975G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 64966,
+   "risk_score": 51,
+   "trend_1y_pct": 0.8
+  },
+  {
+   "id": "patek-philippe:5975J",
+   "ref": "5975J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 54200,
+   "risk_score": 58,
+   "trend_1y_pct": -1.4
+  },
+  {
+   "id": "patek-philippe:5975R",
+   "ref": "5975R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 62467,
+   "risk_score": 53,
+   "trend_1y_pct": -1.8
+  },
+  {
+   "id": "patek-philippe:5976/1G",
+   "ref": "5976/1G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 44,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 98300,
+   "market": 361608,
+   "risk_score": 41,
+   "trend_1y_pct": 5.9
+  },
+  {
+   "id": "patek-philippe:5980/1400G",
+   "ref": "5980/1400G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": null,
+   "retail": 788066,
+   "market": 535701,
+   "risk_score": 71,
+   "trend_1y_pct": -3.9
+  },
+  {
+   "id": "patek-philippe:5980/1400R",
+   "ref": "5980/1400R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": null,
+   "retail": 788066,
+   "market": 575513,
+   "risk_score": 65,
+   "trend_1y_pct": -0.7
+  },
+  {
+   "id": "patek-philippe:5980/1A",
+   "ref": "5980/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "120M",
+   "retail": 53100,
+   "market": 98271,
+   "risk_score": 60,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "patek-philippe:5980/1AR",
+   "ref": "5980/1AR",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 40.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 78070,
+   "market": 112096,
+   "risk_score": 57,
+   "trend_1y_pct": 3.7
+  },
+  {
+   "id": "patek-philippe:5980/1R",
+   "ref": "5980/1R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "120M",
+   "retail": 108820,
+   "market": 211761,
+   "risk_score": 37,
+   "trend_1y_pct": 13.7
+  },
+  {
+   "id": "patek-philippe:5980/60G",
+   "ref": "5980/60G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 89773,
+   "market": 175528,
+   "risk_score": 74,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "patek-philippe:5980R",
+   "ref": "5980R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40.5,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "120M",
+   "retail": 76880,
+   "market": 115228,
+   "risk_score": 54,
+   "trend_1y_pct": 4.1
+  },
+  {
+   "id": "patek-philippe:5990/1R",
+   "ref": "5990/1R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 139410,
+   "market": 266594,
+   "risk_score": 51,
+   "trend_1y_pct": 13.3
+  },
+  {
+   "id": "patek-philippe:6000G",
+   "ref": "6000G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 30100,
+   "market": 23528,
+   "risk_score": 48,
+   "trend_1y_pct": -0.2
+  },
+  {
+   "id": "patek-philippe:6000R",
+   "ref": "6000R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 30100,
+   "market": 25095,
+   "risk_score": 29,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "patek-philippe:6006G",
+   "ref": "6006G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 29000,
+   "market": 26597,
+   "risk_score": 31,
+   "trend_1y_pct": 17.1
+  },
+  {
+   "id": "patek-philippe:6007A",
+   "ref": "6007A",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 43644,
+   "risk_score": 61,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "patek-philippe:6102P",
+   "ref": "6102P",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 44,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 393974,
+   "market": 314070,
+   "risk_score": 60,
+   "trend_1y_pct": -2.4
+  },
+  {
+   "id": "patek-philippe:6102R",
+   "ref": "6102R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 388598,
+   "market": 293442,
+   "risk_score": 59,
+   "trend_1y_pct": -5.4
+  },
+  {
+   "id": "patek-philippe:6104R",
+   "ref": "6104R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 532759,
+   "market": 502239,
+   "risk_score": 68,
+   "trend_1y_pct": 2.1
+  },
+  {
+   "id": "patek-philippe:6159G",
+   "ref": "6159G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Skeletonized"
+   ],
+   "water_resistance": "30M",
+   "retail": 130033,
+   "market": 115221,
+   "risk_score": 88,
+   "trend_1y_pct": -23.9
+  },
+  {
+   "id": "patek-philippe:6196P",
+   "ref": "6196P",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 38,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink"
+   ],
+   "water_resistance": "30M",
+   "retail": 52013,
+   "market": 50223,
+   "risk_score": 63,
+   "trend_1y_pct": 8.3
+  },
+  {
+   "id": "patek-philippe:6300/403G",
+   "ref": "6300/403G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 49.4,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": null,
+   "retail": 5631628,
+   "market": 973075,
+   "risk_score": 86,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:7008/1A",
+   "ref": "7008/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Blue",
+    "Mother of pearl"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 62397,
+   "risk_score": 77,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:7010/1G",
+   "ref": "7010/1G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 32,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": null,
+   "retail": 66142,
+   "market": 69107,
+   "risk_score": 28,
+   "trend_1y_pct": 45.4
+  },
+  {
+   "id": "patek-philippe:7010/1R",
+   "ref": "7010/1R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 32,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Gold",
+    "Purple"
+   ],
+   "water_resistance": "60M",
+   "retail": 66142,
+   "market": 115689,
+   "risk_score": 21,
+   "trend_1y_pct": 39
+  },
+  {
+   "id": "patek-philippe:7010G",
+   "ref": "7010G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 32,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 46637,
+   "market": 47443,
+   "risk_score": 25,
+   "trend_1y_pct": 26
+  },
+  {
+   "id": "patek-philippe:7010R",
+   "ref": "7010R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 32,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Gold",
+    "Purple"
+   ],
+   "water_resistance": "60M",
+   "retail": 46637,
+   "market": 72802,
+   "risk_score": 18,
+   "trend_1y_pct": 35.6
+  },
+  {
+   "id": "patek-philippe:7011/1G",
+   "ref": "7011/1G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 32,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 31700,
+   "market": 44653,
+   "risk_score": 6,
+   "trend_1y_pct": 27.8
+  },
+  {
+   "id": "patek-philippe:7018/1A",
+   "ref": "7018/1A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33.6,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": null,
+   "market": 79482,
+   "risk_score": 17,
+   "trend_1y_pct": 34.1
+  },
+  {
+   "id": "patek-philippe:7041R",
+   "ref": "7041R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 42386,
+   "market": 21340,
+   "risk_score": 57,
+   "trend_1y_pct": -0.2
+  },
+  {
+   "id": "patek-philippe:7071R",
+   "ref": "7071R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 35,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 35581,
+   "risk_score": 63,
+   "trend_1y_pct": 1
+  },
+  {
+   "id": "patek-philippe:7099R",
+   "ref": "7099R",
+   "brand": "Patek Philippe",
+   "model": "Gondolo",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 29.6,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Gold"
+   ],
+   "water_resistance": "30M",
+   "retail": 118280,
+   "market": 56557,
+   "risk_score": 76,
+   "trend_1y_pct": -17.7
+  },
+  {
+   "id": "patek-philippe:7118/1200A",
+   "ref": "7118/1200A",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 35.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 45762,
+   "market": 90034,
+   "risk_score": 38,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "patek-philippe:7118/1200R",
+   "ref": "7118/1200R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 35.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": "60M",
+   "retail": 76645,
+   "market": 156115,
+   "risk_score": 18,
+   "trend_1y_pct": 26.4
+  },
+  {
+   "id": "patek-philippe:7118/1300R",
+   "ref": "7118/1300R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 35.2,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold",
+    "Pink",
+    "Gold (solid)"
+   ],
+   "water_resistance": "60M",
+   "retail": 110153,
+   "market": 225036,
+   "risk_score": 28,
+   "trend_1y_pct": 38.5
+  },
+  {
+   "id": "patek-philippe:7118/1450G",
+   "ref": "7118/1450G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 35.2,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 500737,
+   "market": 321899,
+   "risk_score": 82,
+   "trend_1y_pct": 0.1
+  },
+  {
+   "id": "patek-philippe:7118/1450R",
+   "ref": "7118/1450R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 35.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Gold"
+   ],
+   "water_resistance": "30M",
+   "retail": 500737,
+   "market": 305370,
+   "risk_score": 78,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "patek-philippe:7118/1451G",
+   "ref": "7118/1451G",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 35.2,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 573115,
+   "market": 548695,
+   "risk_score": 67,
+   "trend_1y_pct": 37.9
+  },
+  {
+   "id": "patek-philippe:7118/1R",
+   "ref": "7118/1R",
+   "brand": "Patek Philippe",
+   "model": "Nautilus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 35.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Gold"
+   ],
+   "water_resistance": "60M",
+   "retail": 68268,
+   "market": 119089,
+   "risk_score": 22,
+   "trend_1y_pct": 27
+  },
+  {
+   "id": "patek-philippe:7119G",
+   "ref": "7119G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 31,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 16700,
+   "market": 12047,
+   "risk_score": 65,
+   "trend_1y_pct": 3.2
+  },
+  {
+   "id": "patek-philippe:7119J",
+   "ref": "7119J",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 31,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 15200,
+   "market": 12981,
+   "risk_score": 36,
+   "trend_1y_pct": 0.1
+  },
+  {
+   "id": "patek-philippe:7121J",
+   "ref": "7121J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 39030,
+   "market": 22500,
+   "risk_score": 50,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "patek-philippe:7122/200G",
+   "ref": "7122/200G",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16653,
+   "risk_score": 62,
+   "trend_1y_pct": 0.7
+  },
+  {
+   "id": "patek-philippe:7128/1G",
+   "ref": "7128/1G",
+   "brand": "Patek Philippe",
+   "model": "Cubitus",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 84522,
+   "market": 126484,
+   "risk_score": 84,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "patek-philippe:7128/1R",
+   "ref": "7128/1R",
+   "brand": "Patek Philippe",
+   "model": "Cubitus",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 84522,
+   "market": 167869,
+   "risk_score": 68,
+   "trend_1y_pct": 9
+  },
+  {
+   "id": "patek-philippe:7129J",
+   "ref": "7129J",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Red",
+   "dial_options": [
+    "Red"
+   ],
+   "water_resistance": "30M",
+   "retail": 57515,
+   "market": 694063,
+   "risk_score": 90,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "patek-philippe:7130G",
+   "ref": "7130G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 69393,
+   "market": 34701,
+   "risk_score": 76,
+   "trend_1y_pct": -13.6
+  },
+  {
+   "id": "patek-philippe:7130R",
+   "ref": "7130R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White",
+    "Green"
+   ],
+   "water_resistance": "30M",
+   "retail": 69393,
+   "market": 37674,
+   "risk_score": 68,
+   "trend_1y_pct": -5.4
+  },
+  {
+   "id": "patek-philippe:7134G",
+   "ref": "7134G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 33300,
+   "market": 21316,
+   "risk_score": 65,
+   "trend_1y_pct": -2.1
+  },
+  {
+   "id": "patek-philippe:7140G",
+   "ref": "7140G",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 35.1,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 123281,
+   "market": 55248,
+   "risk_score": 75,
+   "trend_1y_pct": -3.5
+  },
+  {
+   "id": "patek-philippe:7140R",
+   "ref": "7140R",
+   "brand": "Patek Philippe",
+   "model": "Grand Complications",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 35.1,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 123281,
+   "market": 55382,
+   "risk_score": 74,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "patek-philippe:7150/250R",
+   "ref": "7150/250R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 93440,
+   "market": 41249,
+   "risk_score": 69,
+   "trend_1y_pct": -0.8
+  },
+  {
+   "id": "patek-philippe:7200/200R",
+   "ref": "7200/200R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 34.6,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 46130,
+   "market": 23251,
+   "risk_score": 59,
+   "trend_1y_pct": -0.8
+  },
+  {
+   "id": "patek-philippe:7200R",
+   "ref": "7200R",
+   "brand": "Patek Philippe",
+   "model": "Calatrava",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 34.6,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 37635,
+   "market": 23448,
+   "risk_score": 54,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "patek-philippe:7234A",
+   "ref": "7234A",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": null,
+   "market": 40693,
+   "risk_score": 54,
+   "trend_1y_pct": -1.3
+  },
+  {
+   "id": "patek-philippe:7234G",
+   "ref": "7234G",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "60M",
+   "retail": 51450,
+   "market": 30033,
+   "risk_score": 64,
+   "trend_1y_pct": 0.2
+  },
+  {
+   "id": "patek-philippe:7234R",
+   "ref": "7234R",
+   "brand": "Patek Philippe",
+   "model": "Complications",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37.5,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 51450,
+   "market": 33469,
+   "risk_score": 33,
+   "trend_1y_pct": 11.4
+  },
+  {
+   "id": "patek-philippe:7300/1200R",
+   "ref": "7300/1200R",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Gold",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 59640,
+   "market": 44104,
+   "risk_score": 43,
+   "trend_1y_pct": 4.8
+  },
+  {
+   "id": "patek-philippe:7300/1201R",
+   "ref": "7300/1201R",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 60320,
+   "market": 42732,
+   "risk_score": 53,
+   "trend_1y_pct": 0.2
+  },
+  {
+   "id": "patek-philippe:7300/1450R",
+   "ref": "7300/1450R",
+   "brand": "Patek Philippe",
+   "model": "Twenty~4",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold"
+   ],
+   "water_resistance": "30M",
+   "retail": 433630,
+   "market": 222558,
+   "risk_score": 66,
+   "trend_1y_pct": -1.3
+  },
+  {
+   "id": "patek-philippe:7968/300R",
+   "ref": "7968/300R",
+   "brand": "Patek Philippe",
+   "model": "Aquanaut",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39.9,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 249813,
+   "market": 421975,
+   "risk_score": 57,
+   "trend_1y_pct": 19.1
+  }
+ ],
+ "unpriced": [
+  {
+   "id": "patek-philippe:2526J",
+   "ref": "2526J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3468J",
+   "ref": "3468J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3520J",
+   "ref": "3520J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3700/11J",
+   "ref": "3700/11J",
+   "model": "Nautilus",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3700/1J",
+   "ref": "3700/1J",
+   "model": "Nautilus",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3711/1G",
+   "ref": "3711/1G",
+   "model": "Nautilus",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3738/100R",
+   "ref": "3738/100R",
+   "model": "Golden Ellipse",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3800/1JA",
+   "ref": "3800/1JA",
+   "model": "Nautilus",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3802/200G",
+   "ref": "3802/200G",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3802R",
+   "ref": "3802R",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3848J",
+   "ref": "3848J",
+   "model": "Golden Ellipse",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3893J",
+   "ref": "3893J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3970G",
+   "ref": "3970G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3970P",
+   "ref": "3970P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3998/1J",
+   "ref": "3998/1J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:3998P",
+   "ref": "3998P",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4675G",
+   "ref": "4675G",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4675R",
+   "ref": "4675R",
+   "model": "4675R",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4820J",
+   "ref": "4820J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4824G",
+   "ref": "4824G",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4825J",
+   "ref": "4825J",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4830J",
+   "ref": "4830J",
+   "model": "Golden Ellipse",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4860J",
+   "ref": "4860J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4897/300G",
+   "ref": "4897/300G",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4907/1J",
+   "ref": "4907/1J",
+   "model": "Twenty~4",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4908/30R",
+   "ref": "4908/30R",
+   "model": "Twenty~4",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4908/310G",
+   "ref": "4908/310G",
+   "model": "Twenty~4",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4910/1201R",
+   "ref": "4910/1201R",
+   "model": "Twenty~4",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:4910/40R",
+   "ref": "4910/40R",
+   "model": "Twenty~4",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4910A",
+   "ref": "4910A",
+   "model": "Twenty~4",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4910G",
+   "ref": "4910G",
+   "model": "Twenty~4",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4914G",
+   "ref": "4914G",
+   "model": "Twenty~4",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4936J",
+   "ref": "4936J",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4937G",
+   "ref": "4937G",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4937R",
+   "ref": "4937R",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4958/1G",
+   "ref": "4958/1G",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4972/1G",
+   "ref": "4972/1G",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:4980G",
+   "ref": "4980G",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5002P",
+   "ref": "5002P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5004G",
+   "ref": "5004G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5004J",
+   "ref": "5004J",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5004P",
+   "ref": "5004P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5004R",
+   "ref": "5004R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5015G",
+   "ref": "5015G",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5015P",
+   "ref": "5015P",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5015R",
+   "ref": "5015R",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5016P",
+   "ref": "5016P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5025/1J",
+   "ref": "5025/1J",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5026G",
+   "ref": "5026G",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5032J",
+   "ref": "5032J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5039R",
+   "ref": "5039R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5040G",
+   "ref": "5040G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5040P",
+   "ref": "5040P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5040R",
+   "ref": "5040R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5050G",
+   "ref": "5050G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5050J",
+   "ref": "5050J",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5050R",
+   "ref": "5050R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5054P",
+   "ref": "5054P",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5074P",
+   "ref": "5074P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5074R",
+   "ref": "5074R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5077/100G",
+   "ref": "5077/100G",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5078G",
+   "ref": "5078G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5078P",
+   "ref": "5078P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5081/1J",
+   "ref": "5081/1J",
+   "model": "5081/1J",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5081J",
+   "ref": "5081J",
+   "model": "5081J",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5100P",
+   "ref": "5100P",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5101G",
+   "ref": "5101G",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5101R",
+   "ref": "5101R",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5102J",
+   "ref": "5102J",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5107/1J",
+   "ref": "5107/1J",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5109P",
+   "ref": "5109P",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5111PR",
+   "ref": "5111PR",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5112G",
+   "ref": "5112G",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5125P",
+   "ref": "5125P",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5160G",
+   "ref": "5160G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5160R",
+   "ref": "5160R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5167/300R",
+   "ref": "5167/300R",
+   "model": "Aquanaut",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5178G",
+   "ref": "5178G",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5207G",
+   "ref": "5207G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5207P",
+   "ref": "5207P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5208P",
+   "ref": "5208P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5208R",
+   "ref": "5208R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5216R",
+   "ref": "5216R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5271/11P",
+   "ref": "5271/11P",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5271/12P",
+   "ref": "5271/12P",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5271/13P",
+   "ref": "5271/13P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5275P",
+   "ref": "5275P",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5304/301R",
+   "ref": "5304/301R",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5308G",
+   "ref": "5308G",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5316/50P",
+   "ref": "5316/50P",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5350R",
+   "ref": "5350R",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5372P",
+   "ref": "5372P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5373P",
+   "ref": "5373P",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5374/300P",
+   "ref": "5374/300P",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5374P",
+   "ref": "5374P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5450P",
+   "ref": "5450P",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5500G",
+   "ref": "5500G",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5520RG",
+   "ref": "5520RG",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5531G",
+   "ref": "5531G",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5550P",
+   "ref": "5550P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5565A",
+   "ref": "5565A",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5610/1P",
+   "ref": "5610/1P",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5711/110P",
+   "ref": "5711/110P",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5711/111P",
+   "ref": "5711/111P",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5711/113P",
+   "ref": "5711/113P",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5719/10R",
+   "ref": "5719/10R",
+   "model": "Nautilus",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5719/1G",
+   "ref": "5719/1G",
+   "model": "Nautilus",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5738/1R",
+   "ref": "5738/1R",
+   "model": "Golden Ellipse",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5738G",
+   "ref": "5738G",
+   "model": "Golden Ellipse",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5810/1G",
+   "ref": "5810/1G",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5810G",
+   "ref": "5810G",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5840P",
+   "ref": "5840P",
+   "model": "Cubitus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:5940R",
+   "ref": "5940R",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5951P",
+   "ref": "5951P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5959P",
+   "ref": "5959P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5971P",
+   "ref": "5971P",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5975P",
+   "ref": "5975P",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:5990/1400G",
+   "ref": "5990/1400G",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:6002G",
+   "ref": "6002G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:6002R",
+   "ref": "6002R",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:6104G",
+   "ref": "6104G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:6104P",
+   "ref": "6104P",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:6105G",
+   "ref": "6105G",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:6300/400G",
+   "ref": "6300/400G",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:6300/401G",
+   "ref": "6300/401G",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:6300A",
+   "ref": "6300A",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:6300G",
+   "ref": "6300G",
+   "model": "Grand Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:6300GR",
+   "ref": "6300GR",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:6301P",
+   "ref": "6301P",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:7011/1R",
+   "ref": "7011/1R",
+   "model": "Nautilus",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:7040/250G",
+   "ref": "7040/250G",
+   "model": "Grand Complications",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:7042/100G",
+   "ref": "7042/100G",
+   "model": "Gondolo",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:7042/100R",
+   "ref": "7042/100R",
+   "model": "Gondolo",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:7071G",
+   "ref": "7071G",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:7099G",
+   "ref": "7099G",
+   "model": "Gondolo",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:7118/1452G",
+   "ref": "7118/1452G",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:7118/1453G",
+   "ref": "7118/1453G",
+   "model": "Nautilus",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:7120G",
+   "ref": "7120G",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:7120R",
+   "ref": "7120R",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:7122/200R",
+   "ref": "7122/200R",
+   "model": "Calatrava",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:7175R",
+   "ref": "7175R",
+   "model": "Complications",
+   "status": "discontinued"
+  },
+  {
+   "id": "patek-philippe:7200/50G",
+   "ref": "7200/50G",
+   "model": "Calatrava",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:7340/1R",
+   "ref": "7340/1R",
+   "model": "Twenty~4",
+   "status": "current"
+  },
+  {
+   "id": "patek-philippe:980R",
+   "ref": "980R",
+   "model": "Pocket Watches",
+   "status": "current"
+  }
+ ]
+}

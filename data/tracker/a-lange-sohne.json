@@ -1,0 +1,3213 @@
+{
+ "brand": "A. Lange & Söhne",
+ "slug": "a-lange-sohne",
+ "source": "WatchCharts",
+ "pull_date": "2026-12-07",
+ "rows": [
+  {
+   "id": "a-lange-sohne:205.086",
+   "ref": "205.086",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 30600,
+   "market": 25207,
+   "risk_score": 31,
+   "trend_1y_pct": 12
+  },
+  {
+   "id": "a-lange-sohne:405.035",
+   "ref": "405.035",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 126800,
+   "market": 78200,
+   "risk_score": 51,
+   "trend_1y_pct": 7
+  },
+  {
+   "id": "a-lange-sohne:363.179",
+   "ref": "363.179",
+   "brand": "A. Lange & Söhne",
+   "model": "Odysseus",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 41200,
+   "market": 62358,
+   "risk_score": 31,
+   "trend_1y_pct": 16.7
+  },
+  {
+   "id": "a-lange-sohne:234.032",
+   "ref": "234.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 38300,
+   "market": 28482,
+   "risk_score": 27,
+   "trend_1y_pct": 17.4
+  },
+  {
+   "id": "a-lange-sohne:363.068",
+   "ref": "363.068",
+   "brand": "A. Lange & Söhne",
+   "model": "Odysseus",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40.5,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "120M",
+   "retail": 58000,
+   "market": 51192,
+   "risk_score": 40,
+   "trend_1y_pct": 19.6
+  },
+  {
+   "id": "a-lange-sohne:238.026",
+   "ref": "238.026",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 58600,
+   "market": 34683,
+   "risk_score": 39,
+   "trend_1y_pct": 11.7
+  },
+  {
+   "id": "a-lange-sohne:232.032",
+   "ref": "232.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Richard Lange",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 42600,
+   "market": 19192,
+   "risk_score": 61,
+   "trend_1y_pct": 0.7
+  },
+  {
+   "id": "a-lange-sohne:192.029",
+   "ref": "192.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 57600,
+   "market": 41150,
+   "risk_score": 43,
+   "trend_1y_pct": 8.1
+  },
+  {
+   "id": "a-lange-sohne:405.031",
+   "ref": "405.031",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 109600,
+   "market": 76183,
+   "risk_score": 25,
+   "trend_1y_pct": 16.1
+  },
+  {
+   "id": "a-lange-sohne:414.026",
+   "ref": "414.026",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 82200,
+   "market": 57636,
+   "risk_score": 45,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "a-lange-sohne:191.032",
+   "ref": "191.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 49500,
+   "market": 35398,
+   "risk_score": 27,
+   "trend_1y_pct": 18.1
+  },
+  {
+   "id": "a-lange-sohne:235.032",
+   "ref": "235.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 34500,
+   "market": 21300,
+   "risk_score": 41,
+   "trend_1y_pct": 16.8
+  },
+  {
+   "id": "a-lange-sohne:201.027",
+   "ref": "201.027",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 26100,
+   "market": 18042,
+   "risk_score": 30,
+   "trend_1y_pct": 24.2
+  },
+  {
+   "id": "a-lange-sohne:384.026",
+   "ref": "384.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 40200,
+   "market": 25806,
+   "risk_score": 56,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "a-lange-sohne:139.032",
+   "ref": "139.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 66700,
+   "market": 36345,
+   "risk_score": 55,
+   "trend_1y_pct": 10.4
+  },
+  {
+   "id": "a-lange-sohne:182.086",
+   "ref": "182.086",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 36.8,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 57600,
+   "market": 48714,
+   "risk_score": 54,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "a-lange-sohne:234.026",
+   "ref": "234.026",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 38300,
+   "market": 25960,
+   "risk_score": 43,
+   "trend_1y_pct": 12.7
+  },
+  {
+   "id": "a-lange-sohne:201.033",
+   "ref": "201.033",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 26100,
+   "market": 16372,
+   "risk_score": 54,
+   "trend_1y_pct": 7.8
+  },
+  {
+   "id": "a-lange-sohne:136.029",
+   "ref": "136.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41.9,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 63000,
+   "market": 45232,
+   "risk_score": 61,
+   "trend_1y_pct": 9.6
+  },
+  {
+   "id": "a-lange-sohne:191.039",
+   "ref": "191.039",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 49500,
+   "market": 36878,
+   "risk_score": 36,
+   "trend_1y_pct": 25.4
+  },
+  {
+   "id": "a-lange-sohne:235.026",
+   "ref": "235.026",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 34500,
+   "market": 23228,
+   "risk_score": 33,
+   "trend_1y_pct": 24.9
+  },
+  {
+   "id": "a-lange-sohne:232.026",
+   "ref": "232.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Richard Lange",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 42600,
+   "market": 24443,
+   "risk_score": 69,
+   "trend_1y_pct": -0.9
+  },
+  {
+   "id": "a-lange-sohne:384.032",
+   "ref": "384.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 40200,
+   "market": 24873,
+   "risk_score": 49,
+   "trend_1y_pct": 8.1
+  },
+  {
+   "id": "a-lange-sohne:148.038",
+   "ref": "148.038",
+   "brand": "A. Lange & Söhne",
+   "model": "Zeitwerk",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 44.2,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 132000,
+   "market": 88010,
+   "risk_score": 55,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "a-lange-sohne:414.028",
+   "ref": "414.028",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 82200,
+   "market": 54167,
+   "risk_score": 42,
+   "trend_1y_pct": 9.6
+  },
+  {
+   "id": "a-lange-sohne:238.032",
+   "ref": "238.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 58600,
+   "market": 39107,
+   "risk_score": 34,
+   "trend_1y_pct": 15.4
+  },
+  {
+   "id": "a-lange-sohne:384.031",
+   "ref": "384.031",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 40200,
+   "market": 28651,
+   "risk_score": 49,
+   "trend_1y_pct": 11.2
+  },
+  {
+   "id": "a-lange-sohne:139.025",
+   "ref": "139.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 74000,
+   "market": 37669,
+   "risk_score": 57,
+   "trend_1y_pct": 10.8
+  },
+  {
+   "id": "a-lange-sohne:192.032",
+   "ref": "192.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 60900,
+   "market": 38604,
+   "risk_score": 42,
+   "trend_1y_pct": 12
+  },
+  {
+   "id": "a-lange-sohne:414.031",
+   "ref": "414.031",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 82200,
+   "market": 52938,
+   "risk_score": 50,
+   "trend_1y_pct": 6.9
+  },
+  {
+   "id": "a-lange-sohne:101.021",
+   "ref": "101.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 27910,
+   "risk_score": 17,
+   "trend_1y_pct": 13.4
+  },
+  {
+   "id": "a-lange-sohne:101.022",
+   "ref": "101.022",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 25738,
+   "risk_score": 21,
+   "trend_1y_pct": 14.5
+  },
+  {
+   "id": "a-lange-sohne:101.025",
+   "ref": "101.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 46300,
+   "market": 32270,
+   "risk_score": 32,
+   "trend_1y_pct": 9.1
+  },
+  {
+   "id": "a-lange-sohne:101.027",
+   "ref": "101.027",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 38080,
+   "risk_score": 23,
+   "trend_1y_pct": 7.9
+  },
+  {
+   "id": "a-lange-sohne:101.029",
+   "ref": "101.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 31199,
+   "risk_score": 40,
+   "trend_1y_pct": 3.2
+  },
+  {
+   "id": "a-lange-sohne:101.030",
+   "ref": "101.030",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 33230,
+   "risk_score": 26,
+   "trend_1y_pct": 11.6
+  },
+  {
+   "id": "a-lange-sohne:101.031",
+   "ref": "101.031",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 30152,
+   "risk_score": 15,
+   "trend_1y_pct": 17.4
+  },
+  {
+   "id": "a-lange-sohne:101.032",
+   "ref": "101.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 29569,
+   "risk_score": 15,
+   "trend_1y_pct": 18.9
+  },
+  {
+   "id": "a-lange-sohne:101.033",
+   "ref": "101.033",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 27866,
+   "risk_score": 32,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "a-lange-sohne:101.035",
+   "ref": "101.035",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 46488,
+   "risk_score": 24,
+   "trend_1y_pct": 10
+  },
+  {
+   "id": "a-lange-sohne:101.039",
+   "ref": "101.039",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 27464,
+   "risk_score": 44,
+   "trend_1y_pct": 7.5
+  },
+  {
+   "id": "a-lange-sohne:103.021",
+   "ref": "103.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Arkade",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 22,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Silver (solid)"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 13747,
+   "risk_score": 24,
+   "trend_1y_pct": 15.8
+  },
+  {
+   "id": "a-lange-sohne:105.021",
+   "ref": "105.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16106,
+   "risk_score": 76,
+   "trend_1y_pct": -2.8
+  },
+  {
+   "id": "a-lange-sohne:105.022",
+   "ref": "105.022",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15159,
+   "risk_score": 28,
+   "trend_1y_pct": 11
+  },
+  {
+   "id": "a-lange-sohne:105.027",
+   "ref": "105.027",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 34,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23229,
+   "risk_score": 30,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "a-lange-sohne:107.031",
+   "ref": "107.031",
+   "brand": "A. Lange & Söhne",
+   "model": "Cabaret",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 24240,
+   "risk_score": 9,
+   "trend_1y_pct": 31
+  },
+  {
+   "id": "a-lange-sohne:107.032",
+   "ref": "107.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Cabaret",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18648,
+   "risk_score": 30,
+   "trend_1y_pct": 10.2
+  },
+  {
+   "id": "a-lange-sohne:109.021",
+   "ref": "109.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 30346,
+   "risk_score": 33,
+   "trend_1y_pct": 5.5
+  },
+  {
+   "id": "a-lange-sohne:109.025",
+   "ref": "109.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 35758,
+   "risk_score": 35,
+   "trend_1y_pct": 9.8
+  },
+  {
+   "id": "a-lange-sohne:109.032",
+   "ref": "109.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 31742,
+   "risk_score": 34,
+   "trend_1y_pct": 15
+  },
+  {
+   "id": "a-lange-sohne:110.029",
+   "ref": "110.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 28977,
+   "risk_score": 49,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "a-lange-sohne:110.030",
+   "ref": "110.030",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 38516,
+   "risk_score": 78,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "a-lange-sohne:111.025",
+   "ref": "111.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 44400,
+   "risk_score": 44,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "a-lange-sohne:115.025",
+   "ref": "115.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 31819,
+   "risk_score": 59,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "a-lange-sohne:115.028",
+   "ref": "115.028",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 30174,
+   "risk_score": 35,
+   "trend_1y_pct": 7.9
+  },
+  {
+   "id": "a-lange-sohne:115.029",
+   "ref": "115.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": 28600,
+   "market": 25112,
+   "risk_score": 45,
+   "trend_1y_pct": -0.7
+  },
+  {
+   "id": "a-lange-sohne:115.031",
+   "ref": "115.031",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40.9,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 31700,
+   "market": 27559,
+   "risk_score": 29,
+   "trend_1y_pct": 15
+  },
+  {
+   "id": "a-lange-sohne:115.032",
+   "ref": "115.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 25600,
+   "risk_score": 34,
+   "trend_1y_pct": 10.6
+  },
+  {
+   "id": "a-lange-sohne:116.021",
+   "ref": "116.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 31202,
+   "risk_score": 44,
+   "trend_1y_pct": 4.4
+  },
+  {
+   "id": "a-lange-sohne:116.025",
+   "ref": "116.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 62300,
+   "market": 36650,
+   "risk_score": 39,
+   "trend_1y_pct": 9.9
+  },
+  {
+   "id": "a-lange-sohne:116.032",
+   "ref": "116.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 54300,
+   "market": 34205,
+   "risk_score": 34,
+   "trend_1y_pct": 11
+  },
+  {
+   "id": "a-lange-sohne:116.039",
+   "ref": "116.039",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 54300,
+   "market": 34103,
+   "risk_score": 45,
+   "trend_1y_pct": 4.5
+  },
+  {
+   "id": "a-lange-sohne:117.025",
+   "ref": "117.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 65700,
+   "market": 33109,
+   "risk_score": 66,
+   "trend_1y_pct": -5
+  },
+  {
+   "id": "a-lange-sohne:117.028",
+   "ref": "117.028",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40.9,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 45800,
+   "market": 28867,
+   "risk_score": 35,
+   "trend_1y_pct": 11
+  },
+  {
+   "id": "a-lange-sohne:117.032",
+   "ref": "117.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 45800,
+   "market": 27701,
+   "risk_score": 32,
+   "trend_1y_pct": 15.3
+  },
+  {
+   "id": "a-lange-sohne:136.032",
+   "ref": "136.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 63000,
+   "market": 41789,
+   "risk_score": 79,
+   "trend_1y_pct": 1.9
+  },
+  {
+   "id": "a-lange-sohne:137.033",
+   "ref": "137.033",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 53100,
+   "market": 35608,
+   "risk_score": 60,
+   "trend_1y_pct": 8.3
+  },
+  {
+   "id": "a-lange-sohne:140.029",
+   "ref": "140.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Zeitwerk",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41.9,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 89200,
+   "market": 62671,
+   "risk_score": 39,
+   "trend_1y_pct": 6
+  },
+  {
+   "id": "a-lange-sohne:140.032",
+   "ref": "140.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Zeitwerk",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 89200,
+   "market": 60549,
+   "risk_score": 22,
+   "trend_1y_pct": 11.6
+  },
+  {
+   "id": "a-lange-sohne:145.029",
+   "ref": "145.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Zeitwerk",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 44.2,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 141300,
+   "market": 95885,
+   "risk_score": 39,
+   "trend_1y_pct": 7.6
+  },
+  {
+   "id": "a-lange-sohne:180.032",
+   "ref": "180.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Richard Lange",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 45.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 247800,
+   "market": 138732,
+   "risk_score": 75,
+   "trend_1y_pct": -0.6
+  },
+  {
+   "id": "a-lange-sohne:191.028",
+   "ref": "191.028",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 50000,
+   "market": 41579,
+   "risk_score": 44,
+   "trend_1y_pct": -4.9
+  },
+  {
+   "id": "a-lange-sohne:206.021",
+   "ref": "206.021",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 9800,
+   "market": 15349,
+   "risk_score": 39,
+   "trend_1y_pct": 2.7
+  },
+  {
+   "id": "a-lange-sohne:206.025",
+   "ref": "206.025",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 18300,
+   "market": 20036,
+   "risk_score": 24,
+   "trend_1y_pct": 16.6
+  },
+  {
+   "id": "a-lange-sohne:206.027",
+   "ref": "206.027",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 20111,
+   "risk_score": 74,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "a-lange-sohne:206.032",
+   "ref": "206.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 16473,
+   "risk_score": 24,
+   "trend_1y_pct": 11.2
+  },
+  {
+   "id": "a-lange-sohne:211.026",
+   "ref": "211.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 24500,
+   "market": 14959,
+   "risk_score": 30,
+   "trend_1y_pct": 15
+  },
+  {
+   "id": "a-lange-sohne:211.032",
+   "ref": "211.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 24500,
+   "market": 15261,
+   "risk_score": 31,
+   "trend_1y_pct": 15.4
+  },
+  {
+   "id": "a-lange-sohne:215.026",
+   "ref": "215.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15261,
+   "risk_score": 24,
+   "trend_1y_pct": 15.5
+  },
+  {
+   "id": "a-lange-sohne:215.032",
+   "ref": "215.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Silver (solid)"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 17554,
+   "risk_score": 83,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "a-lange-sohne:216.026",
+   "ref": "216.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 14663,
+   "risk_score": 60,
+   "trend_1y_pct": -5.8
+  },
+  {
+   "id": "a-lange-sohne:216.032",
+   "ref": "216.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16049,
+   "risk_score": 33,
+   "trend_1y_pct": 8.4
+  },
+  {
+   "id": "a-lange-sohne:219.026",
+   "ref": "219.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 23000,
+   "market": 14976,
+   "risk_score": 25,
+   "trend_1y_pct": 7.5
+  },
+  {
+   "id": "a-lange-sohne:219.032",
+   "ref": "219.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 23000,
+   "market": 16022,
+   "risk_score": 41,
+   "trend_1y_pct": 2.4
+  },
+  {
+   "id": "a-lange-sohne:219.043",
+   "ref": "219.043",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 35,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 25400,
+   "market": 17409,
+   "risk_score": 25,
+   "trend_1y_pct": 12.6
+  },
+  {
+   "id": "a-lange-sohne:221.021",
+   "ref": "221.021",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 21473,
+   "risk_score": 35,
+   "trend_1y_pct": 6.9
+  },
+  {
+   "id": "a-lange-sohne:221.025",
+   "ref": "221.025",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 26709,
+   "risk_score": 18,
+   "trend_1y_pct": 34.5
+  },
+  {
+   "id": "a-lange-sohne:221.032",
+   "ref": "221.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18580,
+   "risk_score": 57,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "a-lange-sohne:232.021",
+   "ref": "232.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Richard Lange",
+   "featured": false,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 40.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 45200,
+   "market": 20436,
+   "risk_score": 47,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "a-lange-sohne:232.025",
+   "ref": "232.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Richard Lange",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 25666,
+   "risk_score": 60,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "a-lange-sohne:233.026",
+   "ref": "233.026",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18066,
+   "risk_score": 44,
+   "trend_1y_pct": 10
+  },
+  {
+   "id": "a-lange-sohne:233.032",
+   "ref": "233.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18924,
+   "risk_score": 29,
+   "trend_1y_pct": 8.5
+  },
+  {
+   "id": "a-lange-sohne:234.021",
+   "ref": "234.021",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 24802,
+   "risk_score": 21,
+   "trend_1y_pct": 20.3
+  },
+  {
+   "id": "a-lange-sohne:236.050",
+   "ref": "236.050",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 46510,
+   "risk_score": 17,
+   "trend_1y_pct": 30.2
+  },
+  {
+   "id": "a-lange-sohne:301.021",
+   "ref": "301.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15433,
+   "risk_score": 33,
+   "trend_1y_pct": 17
+  },
+  {
+   "id": "a-lange-sohne:301.027",
+   "ref": "301.027",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 17863,
+   "risk_score": 51,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "a-lange-sohne:307.032",
+   "ref": "307.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16809,
+   "risk_score": 32,
+   "trend_1y_pct": 17.2
+  },
+  {
+   "id": "a-lange-sohne:308.021",
+   "ref": "308.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 19220,
+   "risk_score": 53,
+   "trend_1y_pct": -4.7
+  },
+  {
+   "id": "a-lange-sohne:308.025",
+   "ref": "308.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Silver (solid)"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 25862,
+   "risk_score": 52,
+   "trend_1y_pct": -1
+  },
+  {
+   "id": "a-lange-sohne:310.021",
+   "ref": "310.021",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 46898,
+   "risk_score": 34,
+   "trend_1y_pct": 12.3
+  },
+  {
+   "id": "a-lange-sohne:310.025",
+   "ref": "310.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 60588,
+   "risk_score": 10,
+   "trend_1y_pct": 20.5
+  },
+  {
+   "id": "a-lange-sohne:310.026",
+   "ref": "310.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 57940,
+   "risk_score": 61,
+   "trend_1y_pct": 1.4
+  },
+  {
+   "id": "a-lange-sohne:315.026",
+   "ref": "315.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18772,
+   "risk_score": 36,
+   "trend_1y_pct": 10.2
+  },
+  {
+   "id": "a-lange-sohne:320.025",
+   "ref": "320.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 37256,
+   "risk_score": 63,
+   "trend_1y_pct": -0.6
+  },
+  {
+   "id": "a-lange-sohne:320.032",
+   "ref": "320.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Lange 1",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 30785,
+   "risk_score": 24,
+   "trend_1y_pct": 25.4
+  },
+  {
+   "id": "a-lange-sohne:330.025",
+   "ref": "330.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 64400,
+   "market": 49301,
+   "risk_score": 40,
+   "trend_1y_pct": 5.3
+  },
+  {
+   "id": "a-lange-sohne:330.026",
+   "ref": "330.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 57300,
+   "market": 38939,
+   "risk_score": 33,
+   "trend_1y_pct": 10.8
+  },
+  {
+   "id": "a-lange-sohne:330.032",
+   "ref": "330.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 57300,
+   "market": 37733,
+   "risk_score": 36,
+   "trend_1y_pct": 13.1
+  },
+  {
+   "id": "a-lange-sohne:363.038",
+   "ref": "363.038",
+   "brand": "A. Lange & Söhne",
+   "model": "Odysseus",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40.5,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 43600,
+   "market": 43043,
+   "risk_score": 65,
+   "trend_1y_pct": -0.8
+  },
+  {
+   "id": "a-lange-sohne:380.026",
+   "ref": "380.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 27600,
+   "market": 17562,
+   "risk_score": 39,
+   "trend_1y_pct": 11.5
+  },
+  {
+   "id": "a-lange-sohne:380.027",
+   "ref": "380.027",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 30700,
+   "market": 17171,
+   "risk_score": 58,
+   "trend_1y_pct": -5.2
+  },
+  {
+   "id": "a-lange-sohne:380.028",
+   "ref": "380.028",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 27000,
+   "market": 20978,
+   "risk_score": 48,
+   "trend_1y_pct": 3.1
+  },
+  {
+   "id": "a-lange-sohne:380.032",
+   "ref": "380.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16546,
+   "risk_score": 59,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "a-lange-sohne:381.029",
+   "ref": "381.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 38.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 35200,
+   "market": 23538,
+   "risk_score": 46,
+   "trend_1y_pct": 12.2
+  },
+  {
+   "id": "a-lange-sohne:381.031",
+   "ref": "381.031",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 35200,
+   "market": 22383,
+   "risk_score": 77,
+   "trend_1y_pct": -6.9
+  },
+  {
+   "id": "a-lange-sohne:384.029",
+   "ref": "384.029",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 40200,
+   "market": 24893,
+   "risk_score": 69,
+   "trend_1y_pct": 3.4
+  },
+  {
+   "id": "a-lange-sohne:385.026",
+   "ref": "385.026",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 25800,
+   "market": 18247,
+   "risk_score": 64,
+   "trend_1y_pct": -6.3
+  },
+  {
+   "id": "a-lange-sohne:385.032",
+   "ref": "385.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18337,
+   "risk_score": 50,
+   "trend_1y_pct": 4.8
+  },
+  {
+   "id": "a-lange-sohne:401.026",
+   "ref": "401.026",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 44587,
+   "risk_score": 48,
+   "trend_1y_pct": -6.3
+  },
+  {
+   "id": "a-lange-sohne:401.031",
+   "ref": "401.031",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 51592,
+   "risk_score": 36,
+   "trend_1y_pct": -4.5
+  },
+  {
+   "id": "a-lange-sohne:402.026",
+   "ref": "402.026",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 40366,
+   "risk_score": 46,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "a-lange-sohne:402.032",
+   "ref": "402.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 40243,
+   "risk_score": 25,
+   "trend_1y_pct": 12.5
+  },
+  {
+   "id": "a-lange-sohne:403.032",
+   "ref": "403.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 60098,
+   "risk_score": 18,
+   "trend_1y_pct": 10
+  },
+  {
+   "id": "a-lange-sohne:403.035",
+   "ref": "403.035",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 77711,
+   "risk_score": 29,
+   "trend_1y_pct": 16.3
+  },
+  {
+   "id": "a-lange-sohne:404.035",
+   "ref": "404.035",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 73848,
+   "risk_score": 50,
+   "trend_1y_pct": 4.7
+  },
+  {
+   "id": "a-lange-sohne:410.025",
+   "ref": "410.025",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 81121,
+   "risk_score": 36,
+   "trend_1y_pct": 11.6
+  },
+  {
+   "id": "a-lange-sohne:410.032",
+   "ref": "410.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Saxonia",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 85718,
+   "risk_score": 36,
+   "trend_1y_pct": 14.1
+  },
+  {
+   "id": "a-lange-sohne:414.032",
+   "ref": "414.032",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 82200,
+   "market": 47143,
+   "risk_score": 69,
+   "trend_1y_pct": 0.2
+  },
+  {
+   "id": "a-lange-sohne:421.025",
+   "ref": "421.025",
+   "brand": "A. Lange & Söhne",
+   "model": "1815",
+   "featured": false,
+   "status": "current",
+   "material": "Platinum",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 253500,
+   "market": 133829,
+   "risk_score": 81,
+   "trend_1y_pct": -4.1
+  },
+  {
+   "id": "a-lange-sohne:760.032",
+   "ref": "760.032",
+   "brand": "A. Lange & Söhne",
+   "model": "Richard Lange",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.9,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 247400,
+   "market": 115601,
+   "risk_score": 55,
+   "trend_1y_pct": -0.3
+  }
+ ],
+ "unpriced": [
+  {
+   "id": "a-lange-sohne:101.005",
+   "ref": "101.005",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:102.002",
+   "ref": "102.002",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:105.025",
+   "ref": "105.025",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:106.021",
+   "ref": "106.021",
+   "model": "Arkade",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:107.021",
+   "ref": "107.021",
+   "model": "Cabaret",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:107.027",
+   "ref": "107.027",
+   "model": "Cabaret",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:111.021",
+   "ref": "111.021",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:111.032",
+   "ref": "111.032",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:112.049",
+   "ref": "112.049",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:115.021",
+   "ref": "115.021",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:115.022",
+   "ref": "115.022",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:115.026",
+   "ref": "115.026",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:115.046",
+   "ref": "115.046",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:116.033",
+   "ref": "116.033",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:117.021",
+   "ref": "117.021",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:117.035",
+   "ref": "117.035",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:118.032",
+   "ref": "118.032",
+   "model": "Cabaret",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:119.026",
+   "ref": "119.026",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:130.025",
+   "ref": "130.025",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:130.032",
+   "ref": "130.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:136.021",
+   "ref": "136.021",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:137.038",
+   "ref": "137.038",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:139.021",
+   "ref": "139.021",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:139.035",
+   "ref": "139.035",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:140.025",
+   "ref": "140.025",
+   "model": "Zeitwerk",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:140.035",
+   "ref": "140.035",
+   "model": "Zeitwerk",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:142.025",
+   "ref": "142.025",
+   "model": "Saxonia",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:142.031",
+   "ref": "142.031",
+   "model": "Zeitwerk",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:142.055",
+   "ref": "142.055",
+   "model": "Zeitwerk",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:145.025",
+   "ref": "145.025",
+   "model": "Zeitwerk",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:145.032",
+   "ref": "145.032",
+   "model": "Zeitwerk",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:147.025",
+   "ref": "147.025",
+   "model": "Zeitwerk",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:151.021",
+   "ref": "151.021",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:160.029",
+   "ref": "160.029",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:180.026",
+   "ref": "180.026",
+   "model": "Richard Lange",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:181.038",
+   "ref": "181.038",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:181.062",
+   "ref": "181.062",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:182.030",
+   "ref": "182.030",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:182.830",
+   "ref": "182.830",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:191.021",
+   "ref": "191.021",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:191.025",
+   "ref": "191.025",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:191.062",
+   "ref": "191.062",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:191.066",
+   "ref": "191.066",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:192.025",
+   "ref": "192.025",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:206.029",
+   "ref": "206.029",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:211.027",
+   "ref": "211.027",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:211.033",
+   "ref": "211.033",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:212.050",
+   "ref": "212.050",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:215.021",
+   "ref": "215.021",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:215.029",
+   "ref": "215.029",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:216.027",
+   "ref": "216.027",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:216.033",
+   "ref": "216.033",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:219.028",
+   "ref": "219.028",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:219.047",
+   "ref": "219.047",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:220.037",
+   "ref": "220.037",
+   "model": "1815",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:231.031",
+   "ref": "231.031",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:231.035",
+   "ref": "231.035",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:233.021",
+   "ref": "233.021",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:233.025",
+   "ref": "233.025",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:235.021",
+   "ref": "235.021",
+   "model": "235.021",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:236.049",
+   "ref": "236.049",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:250.032",
+   "ref": "250.032",
+   "model": "Richard Lange",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:252.025",
+   "ref": "252.025",
+   "model": "Richard Lange",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:252.029",
+   "ref": "252.029",
+   "model": "Richard Lange",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:252.032",
+   "ref": "252.032",
+   "model": "Richard Lange",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:260.028",
+   "ref": "260.028",
+   "model": "Richard Lange",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:260.032",
+   "ref": "260.032",
+   "model": "Richard Lange",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:297.032",
+   "ref": "297.032",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:301.025",
+   "ref": "301.025",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:302.025",
+   "ref": "302.025",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:303.025",
+   "ref": "303.025",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:303.032",
+   "ref": "303.032",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:307.026",
+   "ref": "307.026",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:307.033",
+   "ref": "307.033",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:308.027",
+   "ref": "308.027",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:308.031",
+   "ref": "308.031",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:308.032",
+   "ref": "308.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:309.021",
+   "ref": "309.021",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:309.025",
+   "ref": "309.025",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:309.031",
+   "ref": "309.031",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:310.032",
+   "ref": "310.032",
+   "model": "Saxonia",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:310.050",
+   "ref": "310.050",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:315.032",
+   "ref": "315.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:345.056",
+   "ref": "345.056",
+   "model": "Lange 1",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:363.117",
+   "ref": "363.117",
+   "model": "Odysseus",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:380.033",
+   "ref": "380.033",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:380.042",
+   "ref": "380.042",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:380.044",
+   "ref": "380.044",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:381.026",
+   "ref": "381.026",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:381.032",
+   "ref": "381.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:386.032",
+   "ref": "386.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:403.031",
+   "ref": "403.031",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:404.032",
+   "ref": "404.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:405.034",
+   "ref": "405.034",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:410.030",
+   "ref": "410.030",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:421.032",
+   "ref": "421.032",
+   "model": "1815",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:424.037",
+   "ref": "424.037",
+   "model": "424.037",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:424.038",
+   "ref": "424.038",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:425.025",
+   "ref": "425.025",
+   "model": "1815",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:606.079",
+   "ref": "606.079",
+   "model": "Richard Lange",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:704.025",
+   "ref": "704.025",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:704.032",
+   "ref": "704.032",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:722.050",
+   "ref": "722.050",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:730.025",
+   "ref": "730.025",
+   "model": "1815",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:730.032",
+   "ref": "730.032",
+   "model": "1815",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:730.079",
+   "ref": "730.079",
+   "model": "1815",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:740.036",
+   "ref": "740.036",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:740.056",
+   "ref": "740.056",
+   "model": "Saxonia",
+   "status": "current"
+  },
+  {
+   "id": "a-lange-sohne:813.043",
+   "ref": "813.043",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:813.047",
+   "ref": "813.047",
+   "model": "Lange 1",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:835.030",
+   "ref": "835.030",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:840.032",
+   "ref": "840.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:842.032",
+   "ref": "842.032",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:878.029",
+   "ref": "878.029",
+   "model": "Saxonia",
+   "status": "discontinued"
+  },
+  {
+   "id": "a-lange-sohne:878.038",
+   "ref": "878.038",
+   "model": "Saxonia",
+   "status": "discontinued"
+  }
+ ]
+}

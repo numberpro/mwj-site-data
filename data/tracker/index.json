@@ -5,6 +5,30 @@
    "name": "Rolex",
    "file": "rolex.json",
    "pull_date": "2026-12-07"
+  },
+  {
+   "slug": "patek-philippe",
+   "name": "Patek Philippe",
+   "file": "patek-philippe.json",
+   "pull_date": "2026-12-07"
+  },
+  {
+   "slug": "audemars-piguet",
+   "name": "Audemars Piguet",
+   "file": "audemars-piguet.json",
+   "pull_date": "2026-12-07"
+  },
+  {
+   "slug": "vacheron-constantin",
+   "name": "Vacheron Constantin",
+   "file": "vacheron-constantin.json",
+   "pull_date": "2026-12-07"
+  },
+  {
+   "slug": "a-lange-sohne",
+   "name": "A. Lange & Söhne",
+   "file": "a-lange-sohne.json",
+   "pull_date": "2026-12-07"
   }
  ]
 }

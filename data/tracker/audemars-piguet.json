@@ -1,0 +1,8780 @@
+{
+ "brand": "Audemars Piguet",
+ "slug": "audemars-piguet",
+ "source": "WatchCharts",
+ "pull_date": "2026-12-07",
+ "rows": [
+  {
+   "id": "audemars-piguet:15510ST",
+   "ref": "15510ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 31900,
+   "market": 45937,
+   "risk_score": 50,
+   "trend_1y_pct": 3.4
+  },
+  {
+   "id": "audemars-piguet:26240ST",
+   "ref": "26240ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 44400,
+   "market": 53907,
+   "risk_score": 48,
+   "trend_1y_pct": 6.3
+  },
+  {
+   "id": "audemars-piguet:15720ST",
+   "ref": "15720ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "300M",
+   "retail": 32900,
+   "market": 23991,
+   "risk_score": 61,
+   "trend_1y_pct": -1
+  },
+  {
+   "id": "audemars-piguet:26420SO",
+   "ref": "26420SO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 47300,
+   "market": 31059,
+   "risk_score": 59,
+   "trend_1y_pct": 1.8
+  },
+  {
+   "id": "audemars-piguet:26240OR",
+   "ref": "26240OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 63800,
+   "market": 86193,
+   "risk_score": 57,
+   "trend_1y_pct": 3.7
+  },
+  {
+   "id": "audemars-piguet:15210OR",
+   "ref": "15210OR",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Blue",
+    "Purple"
+   ],
+   "water_resistance": "30M",
+   "retail": 39100,
+   "market": 20527,
+   "risk_score": 62,
+   "trend_1y_pct": -3.2
+  },
+  {
+   "id": "audemars-piguet:15550ST",
+   "ref": "15550ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 30400,
+   "market": 45806,
+   "risk_score": 48,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "audemars-piguet:15210ST",
+   "ref": "15210ST",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 28800,
+   "market": 17064,
+   "risk_score": 73,
+   "trend_1y_pct": -8.6
+  },
+  {
+   "id": "audemars-piguet:15510OR",
+   "ref": "15510OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 52100,
+   "market": 60560,
+   "risk_score": 66,
+   "trend_1y_pct": -9.6
+  },
+  {
+   "id": "audemars-piguet:26393OR",
+   "ref": "26393OR",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue",
+    "Purple"
+   ],
+   "water_resistance": "30M",
+   "retail": 54800,
+   "market": 31947,
+   "risk_score": 41,
+   "trend_1y_pct": 8.8
+  },
+  {
+   "id": "audemars-piguet:26238ST",
+   "ref": "26238ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 42500,
+   "market": 38630,
+   "risk_score": 62,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "audemars-piguet:26420CE",
+   "ref": "26420CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 64400,
+   "market": 45945,
+   "risk_score": 72,
+   "trend_1y_pct": -7
+  },
+  {
+   "id": "audemars-piguet:15210BC",
+   "ref": "15210BC",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue",
+    "Red",
+    "Bordeaux"
+   ],
+   "water_resistance": "30M",
+   "retail": 76700,
+   "market": 19922,
+   "risk_score": 70,
+   "trend_1y_pct": -2.5
+  },
+  {
+   "id": "audemars-piguet:26393ST",
+   "ref": "26393ST",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 39700,
+   "market": 23198,
+   "risk_score": 77,
+   "trend_1y_pct": -4.1
+  },
+  {
+   "id": "audemars-piguet:26238TI",
+   "ref": "26238TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Green"
+   ],
+   "water_resistance": "100M",
+   "retail": 42500,
+   "market": 35749,
+   "risk_score": 58,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "audemars-piguet:16202ST",
+   "ref": "16202ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 40100,
+   "market": 81021,
+   "risk_score": 28,
+   "trend_1y_pct": 19.6
+  },
+  {
+   "id": "audemars-piguet:26715ST",
+   "ref": "26715ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 41500,
+   "market": 48077,
+   "risk_score": 47,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "audemars-piguet:15551ST",
+   "ref": "15551ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 37400,
+   "market": 52531,
+   "risk_score": 41,
+   "trend_1y_pct": 12
+  },
+  {
+   "id": "audemars-piguet:15407ST",
+   "ref": "15407ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 86800,
+   "market": 149678,
+   "risk_score": 47,
+   "trend_1y_pct": 5.2
+  },
+  {
+   "id": "audemars-piguet:67651ST",
+   "ref": "67651ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 26100,
+   "market": 32193,
+   "risk_score": 26,
+   "trend_1y_pct": 12.8
+  },
+  {
+   "id": "audemars-piguet:77410OR",
+   "ref": "77410OR",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Blue",
+    "Purple"
+   ],
+   "water_resistance": "30M",
+   "retail": 37700,
+   "market": 24476,
+   "risk_score": 71,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "audemars-piguet:26240CE",
+   "ref": "26240CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": 88900,
+   "market": 110942,
+   "risk_score": 61,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "audemars-piguet:26420RO",
+   "ref": "26420RO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 71900,
+   "market": 43897,
+   "risk_score": 53,
+   "trend_1y_pct": 5.6
+  },
+  {
+   "id": "audemars-piguet:26420IO",
+   "ref": "26420IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Titanium",
+   "size_mm": 43,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 46600,
+   "market": 32693,
+   "risk_score": 70,
+   "trend_1y_pct": -0.7
+  },
+  {
+   "id": "audemars-piguet:67651OR",
+   "ref": "67651OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 59300,
+   "market": 45536,
+   "risk_score": 28,
+   "trend_1y_pct": 21.5
+  },
+  {
+   "id": "audemars-piguet:26393NR",
+   "ref": "26393NR",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 54800,
+   "market": 31830,
+   "risk_score": 55,
+   "trend_1y_pct": 13.3
+  },
+  {
+   "id": "audemars-piguet:15551OR",
+   "ref": "15551OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 78200,
+   "market": 90223,
+   "risk_score": 38,
+   "trend_1y_pct": 12.5
+  },
+  {
+   "id": "audemars-piguet:26240BA",
+   "ref": "26240BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": true,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Yellow",
+   "dial_options": [
+    "Yellow",
+    "Gold",
+    "Gold (solid)"
+   ],
+   "water_resistance": "50M",
+   "retail": 93400,
+   "market": 116164,
+   "risk_score": 85,
+   "trend_1y_pct": -6
+  },
+  {
+   "id": "audemars-piguet:26238CE",
+   "ref": "26238CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 95900,
+   "market": 76218,
+   "risk_score": 83,
+   "trend_1y_pct": -8.3
+  },
+  {
+   "id": "audemars-piguet:26238OK",
+   "ref": "26238OK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 66200,
+   "market": 46430,
+   "risk_score": 80,
+   "trend_1y_pct": -12.9
+  },
+  {
+   "id": "audemars-piguet:14470SA",
+   "ref": "14470SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 30,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12232,
+   "risk_score": 31,
+   "trend_1y_pct": 7.8
+  },
+  {
+   "id": "audemars-piguet:14470ST",
+   "ref": "14470ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 30,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 12096,
+   "risk_score": 76,
+   "trend_1y_pct": 0.3
+  },
+  {
+   "id": "audemars-piguet:14486SA",
+   "ref": "14486SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 20059,
+   "risk_score": 44,
+   "trend_1y_pct": 1.8
+  },
+  {
+   "id": "audemars-piguet:14700SA",
+   "ref": "14700SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 18622,
+   "risk_score": 43,
+   "trend_1y_pct": 0.8
+  },
+  {
+   "id": "audemars-piguet:14700ST",
+   "ref": "14700ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 25270,
+   "risk_score": 76,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:14790BA",
+   "ref": "14790BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 46267,
+   "risk_score": 40,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "audemars-piguet:14790SA",
+   "ref": "14790SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 27074,
+   "risk_score": 21,
+   "trend_1y_pct": 48
+  },
+  {
+   "id": "audemars-piguet:14790ST",
+   "ref": "14790ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 12600,
+   "market": 31622,
+   "risk_score": 19,
+   "trend_1y_pct": 10.6
+  },
+  {
+   "id": "audemars-piguet:14800BA",
+   "ref": "14800BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 20911,
+   "risk_score": 14,
+   "trend_1y_pct": 16
+  },
+  {
+   "id": "audemars-piguet:14800SA",
+   "ref": "14800SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 13578,
+   "risk_score": 71,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "audemars-piguet:14800ST",
+   "ref": "14800ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 17672,
+   "risk_score": 23,
+   "trend_1y_pct": 12.8
+  },
+  {
+   "id": "audemars-piguet:14802ST",
+   "ref": "14802ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 81104,
+   "risk_score": 67,
+   "trend_1y_pct": -9.2
+  },
+  {
+   "id": "audemars-piguet:15000BA",
+   "ref": "15000BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Champagne",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 30519,
+   "risk_score": 55,
+   "trend_1y_pct": 3.1
+  },
+  {
+   "id": "audemars-piguet:15000SA",
+   "ref": "15000SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 33,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Gold"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 16253,
+   "risk_score": 62,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:15000ST",
+   "ref": "15000ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 25443,
+   "risk_score": 7,
+   "trend_1y_pct": 21.5
+  },
+  {
+   "id": "audemars-piguet:15016ST",
+   "ref": "15016ST",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 6426,
+   "risk_score": 30,
+   "trend_1y_pct": 8.7
+  },
+  {
+   "id": "audemars-piguet:15049ST",
+   "ref": "15049ST",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": 9500,
+   "market": 6299,
+   "risk_score": 42,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "audemars-piguet:15056BC",
+   "ref": "15056BC",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 8040,
+   "risk_score": 30,
+   "trend_1y_pct": 11
+  },
+  {
+   "id": "audemars-piguet:15056OR",
+   "ref": "15056OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 9167,
+   "risk_score": 17,
+   "trend_1y_pct": 19.3
+  },
+  {
+   "id": "audemars-piguet:15093OR",
+   "ref": "15093OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 7606,
+   "risk_score": 52,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "audemars-piguet:15120BC",
+   "ref": "15120BC",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 12848,
+   "risk_score": 17,
+   "trend_1y_pct": 24.6
+  },
+  {
+   "id": "audemars-piguet:15120OR",
+   "ref": "15120OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": 16200,
+   "market": 14159,
+   "risk_score": 24,
+   "trend_1y_pct": 19.4
+  },
+  {
+   "id": "audemars-piguet:15121OR",
+   "ref": "15121OR",
+   "brand": "Audemars Piguet",
+   "model": "15121OR",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 29,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 11000,
+   "risk_score": 50,
+   "trend_1y_pct": 2.9
+  },
+  {
+   "id": "audemars-piguet:15154BC",
+   "ref": "15154BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "20M",
+   "retail": 89800,
+   "market": 117700,
+   "risk_score": 60,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:15161SN",
+   "ref": "15161SN",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 10222,
+   "risk_score": 52,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:15180BC",
+   "ref": "15180BC",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": 31300,
+   "market": 10648,
+   "risk_score": 61,
+   "trend_1y_pct": -5.9
+  },
+  {
+   "id": "audemars-piguet:15180OR",
+   "ref": "15180OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": 28900,
+   "market": 12322,
+   "risk_score": 60,
+   "trend_1y_pct": 4.7
+  },
+  {
+   "id": "audemars-piguet:15190SP",
+   "ref": "15190SP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 23482,
+   "risk_score": 46,
+   "trend_1y_pct": 3.2
+  },
+  {
+   "id": "audemars-piguet:15202BA",
+   "ref": "15202BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Blue",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": 75300,
+   "market": 88818,
+   "risk_score": 52,
+   "trend_1y_pct": -0.4
+  },
+  {
+   "id": "audemars-piguet:15202BC",
+   "ref": "15202BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold",
+    "Pink"
+   ],
+   "water_resistance": "50M",
+   "retail": 75300,
+   "market": 132745,
+   "risk_score": 54,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "audemars-piguet:15202IP",
+   "ref": "15202IP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 45300,
+   "market": 106236,
+   "risk_score": 32,
+   "trend_1y_pct": 1.6
+  },
+  {
+   "id": "audemars-piguet:15202OR",
+   "ref": "15202OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 59600,
+   "market": 104985,
+   "risk_score": 33,
+   "trend_1y_pct": 20.5
+  },
+  {
+   "id": "audemars-piguet:15202ST",
+   "ref": "15202ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 20900,
+   "market": 71820,
+   "risk_score": 28,
+   "trend_1y_pct": 23.4
+  },
+  {
+   "id": "audemars-piguet:15206PT",
+   "ref": "15206PT",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 152955,
+   "risk_score": 63,
+   "trend_1y_pct": 0.1
+  },
+  {
+   "id": "audemars-piguet:15210CR",
+   "ref": "15210CR",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 35400,
+   "market": 18844,
+   "risk_score": 60,
+   "trend_1y_pct": -4.8
+  },
+  {
+   "id": "audemars-piguet:15210QT",
+   "ref": "15210QT",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 31500,
+   "market": 21205,
+   "risk_score": 75,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "audemars-piguet:15212NB",
+   "ref": "15212NB",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 65700,
+   "market": 60707,
+   "risk_score": 71,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "audemars-piguet:15300BA",
+   "ref": "15300BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 29500,
+   "market": 35366,
+   "risk_score": 45,
+   "trend_1y_pct": -7.7
+  },
+  {
+   "id": "audemars-piguet:15300OR",
+   "ref": "15300OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 32100,
+   "market": 35849,
+   "risk_score": 33,
+   "trend_1y_pct": 14.7
+  },
+  {
+   "id": "audemars-piguet:15300ST",
+   "ref": "15300ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 13600,
+   "market": 37379,
+   "risk_score": 24,
+   "trend_1y_pct": 17.6
+  },
+  {
+   "id": "audemars-piguet:15305OR",
+   "ref": "15305OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 47000,
+   "market": 122663,
+   "risk_score": 10,
+   "trend_1y_pct": 17.3
+  },
+  {
+   "id": "audemars-piguet:15305ST",
+   "ref": "15305ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 34100,
+   "market": 107748,
+   "risk_score": 29,
+   "trend_1y_pct": 18.2
+  },
+  {
+   "id": "audemars-piguet:15320BC",
+   "ref": "15320BC",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 45,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 30310,
+   "market": 15106,
+   "risk_score": 72,
+   "trend_1y_pct": 3.7
+  },
+  {
+   "id": "audemars-piguet:15320OR",
+   "ref": "15320OR",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 45,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Brown"
+   ],
+   "water_resistance": "20M",
+   "retail": 25200,
+   "market": 17049,
+   "risk_score": 18,
+   "trend_1y_pct": 14.7
+  },
+  {
+   "id": "audemars-piguet:15325BC",
+   "ref": "15325BC",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 45,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 15572,
+   "risk_score": 83,
+   "trend_1y_pct": -10.7
+  },
+  {
+   "id": "audemars-piguet:15326BC",
+   "ref": "15326BC",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 45,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 34099,
+   "risk_score": 43,
+   "trend_1y_pct": 4.6
+  },
+  {
+   "id": "audemars-piguet:15331OR",
+   "ref": "15331OR",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 45,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 23237,
+   "risk_score": 54,
+   "trend_1y_pct": -0.1
+  },
+  {
+   "id": "audemars-piguet:15337OR",
+   "ref": "15337OR",
+   "brand": "Audemars Piguet",
+   "model": "15337OR",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 25069,
+   "risk_score": 50,
+   "trend_1y_pct": 9.3
+  },
+  {
+   "id": "audemars-piguet:15340ST",
+   "ref": "15340ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": null,
+   "market": 21799,
+   "risk_score": 42,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:15350OR",
+   "ref": "15350OR",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 47,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "20M",
+   "retail": 32800,
+   "market": 18358,
+   "risk_score": 57,
+   "trend_1y_pct": 4.6
+  },
+  {
+   "id": "audemars-piguet:15350ST",
+   "ref": "15350ST",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 47,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "20M",
+   "retail": 25800,
+   "market": 14069,
+   "risk_score": 37,
+   "trend_1y_pct": 19.1
+  },
+  {
+   "id": "audemars-piguet:15400OR",
+   "ref": "15400OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 31700,
+   "market": 44768,
+   "risk_score": 72,
+   "trend_1y_pct": -1.5
+  },
+  {
+   "id": "audemars-piguet:15400SR",
+   "ref": "15400SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 37706,
+   "risk_score": 45,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "audemars-piguet:15400ST",
+   "ref": "15400ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 19700,
+   "market": 34646,
+   "risk_score": 58,
+   "trend_1y_pct": -2.1
+  },
+  {
+   "id": "audemars-piguet:15403IP",
+   "ref": "15403IP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 43131,
+   "risk_score": 55,
+   "trend_1y_pct": -5.3
+  },
+  {
+   "id": "audemars-piguet:15407BC",
+   "ref": "15407BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 105400,
+   "market": 214645,
+   "risk_score": 42,
+   "trend_1y_pct": -3.2
+  },
+  {
+   "id": "audemars-piguet:15407OR",
+   "ref": "15407OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 101100,
+   "market": 222632,
+   "risk_score": 17,
+   "trend_1y_pct": 22
+  },
+  {
+   "id": "audemars-piguet:15410BC",
+   "ref": "15410BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 98589,
+   "risk_score": 49,
+   "trend_1y_pct": -7.8
+  },
+  {
+   "id": "audemars-piguet:15412BA",
+   "ref": "15412BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 388786,
+   "risk_score": 98,
+   "trend_1y_pct": -5
+  },
+  {
+   "id": "audemars-piguet:15412BC",
+   "ref": "15412BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 297839,
+   "risk_score": 36,
+   "trend_1y_pct": 14.3
+  },
+  {
+   "id": "audemars-piguet:15413BC",
+   "ref": "15413BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 251639,
+   "risk_score": 45,
+   "trend_1y_pct": -9.6
+  },
+  {
+   "id": "audemars-piguet:15413OR",
+   "ref": "15413OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 249199,
+   "risk_score": 49,
+   "trend_1y_pct": -8.5
+  },
+  {
+   "id": "audemars-piguet:15416CE",
+   "ref": "15416CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 101100,
+   "market": 270421,
+   "risk_score": 33,
+   "trend_1y_pct": 25.4
+  },
+  {
+   "id": "audemars-piguet:15450BA",
+   "ref": "15450BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 48800,
+   "market": 58742,
+   "risk_score": 39,
+   "trend_1y_pct": -0.3
+  },
+  {
+   "id": "audemars-piguet:15450OR",
+   "ref": "15450OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 48800,
+   "market": 43007,
+   "risk_score": 57,
+   "trend_1y_pct": -3.5
+  },
+  {
+   "id": "audemars-piguet:15450SR",
+   "ref": "15450SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 31600,
+   "market": 33811,
+   "risk_score": 42,
+   "trend_1y_pct": 4
+  },
+  {
+   "id": "audemars-piguet:15450ST",
+   "ref": "15450ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 25700,
+   "market": 36787,
+   "risk_score": 33,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "audemars-piguet:15451ST",
+   "ref": "15451ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 35400,
+   "market": 40440,
+   "risk_score": 37,
+   "trend_1y_pct": 6.3
+  },
+  {
+   "id": "audemars-piguet:15452BC",
+   "ref": "15452BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Purple"
+   ],
+   "water_resistance": "50M",
+   "retail": 84700,
+   "market": 75585,
+   "risk_score": 49,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "audemars-piguet:15452OR",
+   "ref": "15452OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 68400,
+   "market": 41353,
+   "risk_score": 68,
+   "trend_1y_pct": 0.5
+  },
+  {
+   "id": "audemars-piguet:15454BC",
+   "ref": "15454BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": 65700,
+   "market": 67154,
+   "risk_score": 39,
+   "trend_1y_pct": -3.1
+  },
+  {
+   "id": "audemars-piguet:15467OR",
+   "ref": "15467OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 90200,
+   "market": 125155,
+   "risk_score": 25,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "audemars-piguet:15468BC",
+   "ref": "15468BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 194251,
+   "risk_score": 68,
+   "trend_1y_pct": -4.4
+  },
+  {
+   "id": "audemars-piguet:15469BC",
+   "ref": "15469BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Skeletonized",
+   "dial_options": [
+    "Skeletonized"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 417220,
+   "risk_score": 100,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:15500OR",
+   "ref": "15500OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": 42200,
+   "market": 50066,
+   "risk_score": 79,
+   "trend_1y_pct": -6.6
+  },
+  {
+   "id": "audemars-piguet:15500ST",
+   "ref": "15500ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 27800,
+   "market": 39875,
+   "risk_score": 48,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "audemars-piguet:15503BC",
+   "ref": "15503BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 71531,
+   "risk_score": 57,
+   "trend_1y_pct": 8.6
+  },
+  {
+   "id": "audemars-piguet:15510BC",
+   "ref": "15510BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 65800,
+   "market": 101546,
+   "risk_score": 70,
+   "trend_1y_pct": 0.2
+  },
+  {
+   "id": "audemars-piguet:15550BA",
+   "ref": "15550BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": 75700,
+   "market": 94419,
+   "risk_score": 85,
+   "trend_1y_pct": -8.6
+  },
+  {
+   "id": "audemars-piguet:15550SR",
+   "ref": "15550SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Gold/Steel",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 36200,
+   "market": 45964,
+   "risk_score": 28,
+   "trend_1y_pct": 15.6
+  },
+  {
+   "id": "audemars-piguet:15551BC",
+   "ref": "15551BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue",
+    "Purple"
+   ],
+   "water_resistance": "50M",
+   "retail": 81200,
+   "market": 423694,
+   "risk_score": 90,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:15600TI",
+   "ref": "15600TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 43,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 34300,
+   "market": 45413,
+   "risk_score": 29,
+   "trend_1y_pct": 11.4
+  },
+  {
+   "id": "audemars-piguet:15605SK",
+   "ref": "15605SK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 43,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 30200,
+   "market": 32382,
+   "risk_score": 84,
+   "trend_1y_pct": -6.2
+  },
+  {
+   "id": "audemars-piguet:15701ST",
+   "ref": "15701ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 13900,
+   "market": 18975,
+   "risk_score": 37,
+   "trend_1y_pct": 6.7
+  },
+  {
+   "id": "audemars-piguet:15703ST",
+   "ref": "15703ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 20400,
+   "market": 17396,
+   "risk_score": 46,
+   "trend_1y_pct": 0.6
+  },
+  {
+   "id": "audemars-piguet:15706AU",
+   "ref": "15706AU",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 24600,
+   "market": 22093,
+   "risk_score": 50,
+   "trend_1y_pct": 0.2
+  },
+  {
+   "id": "audemars-piguet:15707CB",
+   "ref": "15707CB",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "300M",
+   "retail": null,
+   "market": 40146,
+   "risk_score": 64,
+   "trend_1y_pct": -21
+  },
+  {
+   "id": "audemars-piguet:15707CE",
+   "ref": "15707CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 23800,
+   "market": 27599,
+   "risk_score": 50,
+   "trend_1y_pct": 2.5
+  },
+  {
+   "id": "audemars-piguet:15709TR",
+   "ref": "15709TR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Tantalum",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "300M",
+   "retail": null,
+   "market": 35211,
+   "risk_score": 58,
+   "trend_1y_pct": -11.2
+  },
+  {
+   "id": "audemars-piguet:15710ST",
+   "ref": "15710ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "300M",
+   "retail": 27000,
+   "market": 18199,
+   "risk_score": 54,
+   "trend_1y_pct": -2.5
+  },
+  {
+   "id": "audemars-piguet:15711OI",
+   "ref": "15711OI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "300M",
+   "retail": 44300,
+   "market": 39185,
+   "risk_score": 41,
+   "trend_1y_pct": 5.5
+  },
+  {
+   "id": "audemars-piguet:15720CN",
+   "ref": "15720CN",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "300M",
+   "retail": 71700,
+   "market": 37507,
+   "risk_score": 49,
+   "trend_1y_pct": 6.5
+  },
+  {
+   "id": "audemars-piguet:16202BA",
+   "ref": "16202BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Yellow",
+   "dial_options": [
+    "Yellow",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": 96400,
+   "market": 127697,
+   "risk_score": 74,
+   "trend_1y_pct": 4.4
+  },
+  {
+   "id": "audemars-piguet:16202BC",
+   "ref": "16202BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 96400,
+   "market": 116994,
+   "risk_score": 72,
+   "trend_1y_pct": 8.1
+  },
+  {
+   "id": "audemars-piguet:16202OR",
+   "ref": "16202OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 80700,
+   "market": 121974,
+   "risk_score": 49,
+   "trend_1y_pct": 8.6
+  },
+  {
+   "id": "audemars-piguet:16204OR",
+   "ref": "16204OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 188408,
+   "risk_score": 75,
+   "trend_1y_pct": -3
+  },
+  {
+   "id": "audemars-piguet:25572BA",
+   "ref": "25572BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 37466,
+   "risk_score": 60,
+   "trend_1y_pct": -6
+  },
+  {
+   "id": "audemars-piguet:25572ST",
+   "ref": "25572ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 30492,
+   "risk_score": 21,
+   "trend_1y_pct": 14.2
+  },
+  {
+   "id": "audemars-piguet:25574BA",
+   "ref": "25574BA",
+   "brand": "Audemars Piguet",
+   "model": "Classique",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 5217,
+   "risk_score": 59,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:25589BA",
+   "ref": "25589BA",
+   "brand": "Audemars Piguet",
+   "model": "25589BA",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 10979,
+   "risk_score": 13,
+   "trend_1y_pct": 16
+  },
+  {
+   "id": "audemars-piguet:25594BA",
+   "ref": "25594BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 47342,
+   "risk_score": 17,
+   "trend_1y_pct": 22.1
+  },
+  {
+   "id": "audemars-piguet:25594SA",
+   "ref": "25594SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 28899,
+   "risk_score": 17,
+   "trend_1y_pct": 24.1
+  },
+  {
+   "id": "audemars-piguet:25594ST",
+   "ref": "25594ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 39010,
+   "risk_score": 16,
+   "trend_1y_pct": 21.3
+  },
+  {
+   "id": "audemars-piguet:25644BA",
+   "ref": "25644BA",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 12391,
+   "risk_score": 69,
+   "trend_1y_pct": -8.5
+  },
+  {
+   "id": "audemars-piguet:25654BA",
+   "ref": "25654BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 83850,
+   "risk_score": 62,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "audemars-piguet:25657BA",
+   "ref": "25657BA",
+   "brand": "Audemars Piguet",
+   "model": "Classique",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 21460,
+   "risk_score": 44,
+   "trend_1y_pct": -0.9
+  },
+  {
+   "id": "audemars-piguet:25721BA",
+   "ref": "25721BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 42,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 63001,
+   "risk_score": 49,
+   "trend_1y_pct": -3.6
+  },
+  {
+   "id": "audemars-piguet:25721ST",
+   "ref": "25721ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 19014,
+   "risk_score": 72,
+   "trend_1y_pct": -17.5
+  },
+  {
+   "id": "audemars-piguet:25721TI",
+   "ref": "25721TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 22926,
+   "risk_score": 26,
+   "trend_1y_pct": 8.2
+  },
+  {
+   "id": "audemars-piguet:25730SA",
+   "ref": "25730SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 25784,
+   "risk_score": 28,
+   "trend_1y_pct": 7.1
+  },
+  {
+   "id": "audemars-piguet:25730ST",
+   "ref": "25730ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 29673,
+   "risk_score": 21,
+   "trend_1y_pct": 16.7
+  },
+  {
+   "id": "audemars-piguet:25770SN",
+   "ref": "25770SN",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 23559,
+   "risk_score": 57,
+   "trend_1y_pct": -6.3
+  },
+  {
+   "id": "audemars-piguet:25770ST",
+   "ref": "25770ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Yellow",
+   "dial_options": [
+    "Yellow",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 15900,
+   "market": 17920,
+   "risk_score": 34,
+   "trend_1y_pct": 10.4
+  },
+  {
+   "id": "audemars-piguet:25778BC",
+   "ref": "25778BC",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Silver (solid)"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 8043,
+   "risk_score": 60,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:25807ST",
+   "ref": "25807ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 20889,
+   "risk_score": 33,
+   "trend_1y_pct": 2.9
+  },
+  {
+   "id": "audemars-piguet:25808ST",
+   "ref": "25808ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 12200,
+   "market": 17255,
+   "risk_score": 46,
+   "trend_1y_pct": -3.9
+  },
+  {
+   "id": "audemars-piguet:25820SP",
+   "ref": "25820SP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": 57600,
+   "market": 98701,
+   "risk_score": 27,
+   "trend_1y_pct": 10.6
+  },
+  {
+   "id": "audemars-piguet:25820ST",
+   "ref": "25820ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 50300,
+   "market": 127417,
+   "risk_score": 17,
+   "trend_1y_pct": 23.4
+  },
+  {
+   "id": "audemars-piguet:25822ST",
+   "ref": "25822ST",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 9082,
+   "risk_score": 39,
+   "trend_1y_pct": -0.3
+  },
+  {
+   "id": "audemars-piguet:25829ST",
+   "ref": "25829ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 178108,
+   "risk_score": 47,
+   "trend_1y_pct": -0.8
+  },
+  {
+   "id": "audemars-piguet:25854TI",
+   "ref": "25854TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 48561,
+   "risk_score": 27,
+   "trend_1y_pct": 7.3
+  },
+  {
+   "id": "audemars-piguet:25859ST",
+   "ref": "25859ST",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 11070,
+   "risk_score": 42,
+   "trend_1y_pct": -0.4
+  },
+  {
+   "id": "audemars-piguet:25860ST",
+   "ref": "25860ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 14600,
+   "market": 33407,
+   "risk_score": 49,
+   "trend_1y_pct": 3
+  },
+  {
+   "id": "audemars-piguet:25863TI",
+   "ref": "25863TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 48,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 24638,
+   "risk_score": 34,
+   "trend_1y_pct": 9.5
+  },
+  {
+   "id": "audemars-piguet:25897ST",
+   "ref": "25897ST",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 8074,
+   "risk_score": 42,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:25920ST",
+   "ref": "25920ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 30751,
+   "risk_score": 55,
+   "trend_1y_pct": 0.9
+  },
+  {
+   "id": "audemars-piguet:25925BC",
+   "ref": "25925BC",
+   "brand": "Audemars Piguet",
+   "model": "25925BC",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 29,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12774,
+   "risk_score": 33,
+   "trend_1y_pct": 5.2
+  },
+  {
+   "id": "audemars-piguet:25940OK",
+   "ref": "25940OK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 52100,
+   "market": 27145,
+   "risk_score": 36,
+   "trend_1y_pct": 8.3
+  },
+  {
+   "id": "audemars-piguet:25940SK",
+   "ref": "25940SK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 18600,
+   "market": 15822,
+   "risk_score": 64,
+   "trend_1y_pct": -7.8
+  },
+  {
+   "id": "audemars-piguet:25955BC",
+   "ref": "25955BC",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 10065,
+   "risk_score": 19,
+   "trend_1y_pct": 9
+  },
+  {
+   "id": "audemars-piguet:25955OR",
+   "ref": "25955OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 11904,
+   "risk_score": 39,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "audemars-piguet:25960BA",
+   "ref": "25960BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 56247,
+   "risk_score": 44,
+   "trend_1y_pct": -1.5
+  },
+  {
+   "id": "audemars-piguet:25960OR",
+   "ref": "25960OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 67463,
+   "risk_score": 19,
+   "trend_1y_pct": 15.5
+  },
+  {
+   "id": "audemars-piguet:25977OR",
+   "ref": "25977OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "20M",
+   "retail": 251500,
+   "market": 109459,
+   "risk_score": 67,
+   "trend_1y_pct": -7.6
+  },
+  {
+   "id": "audemars-piguet:25977ST",
+   "ref": "25977ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 216700,
+   "market": 94084,
+   "risk_score": 37,
+   "trend_1y_pct": 2
+  },
+  {
+   "id": "audemars-piguet:25979ST",
+   "ref": "25979ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 24123,
+   "risk_score": 21,
+   "trend_1y_pct": 10.6
+  },
+  {
+   "id": "audemars-piguet:25995IP",
+   "ref": "25995IP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 18906,
+   "risk_score": 53,
+   "trend_1y_pct": 1.8
+  },
+  {
+   "id": "audemars-piguet:26007BA",
+   "ref": "26007BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 42,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 37100,
+   "market": 35753,
+   "risk_score": 38,
+   "trend_1y_pct": 1.9
+  },
+  {
+   "id": "audemars-piguet:26020ST",
+   "ref": "26020ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 22800,
+   "market": 17488,
+   "risk_score": 52,
+   "trend_1y_pct": -1.6
+  },
+  {
+   "id": "audemars-piguet:26022BA",
+   "ref": "26022BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 31400,
+   "market": 29918,
+   "risk_score": 56,
+   "trend_1y_pct": -3.2
+  },
+  {
+   "id": "audemars-piguet:26022BC",
+   "ref": "26022BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 35414,
+   "risk_score": 48,
+   "trend_1y_pct": 2.5
+  },
+  {
+   "id": "audemars-piguet:26022OR",
+   "ref": "26022OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 37400,
+   "market": 37817,
+   "risk_score": 40,
+   "trend_1y_pct": -0.1
+  },
+  {
+   "id": "audemars-piguet:26030IO",
+   "ref": "26030IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 22600,
+   "market": 23533,
+   "risk_score": 58,
+   "trend_1y_pct": -5.3
+  },
+  {
+   "id": "audemars-piguet:26030RO",
+   "ref": "26030RO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 43900,
+   "market": 44891,
+   "risk_score": 49,
+   "trend_1y_pct": 4.2
+  },
+  {
+   "id": "audemars-piguet:26040ST",
+   "ref": "26040ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 24100,
+   "market": 17906,
+   "risk_score": 34,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "audemars-piguet:26048OK",
+   "ref": "26048OK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 35490,
+   "risk_score": 33,
+   "trend_1y_pct": 0.3
+  },
+  {
+   "id": "audemars-piguet:26048SK",
+   "ref": "26048SK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White",
+    "Purple"
+   ],
+   "water_resistance": "50M",
+   "retail": 22400,
+   "market": 21620,
+   "risk_score": 54,
+   "trend_1y_pct": -4.5
+  },
+  {
+   "id": "audemars-piguet:26062FS",
+   "ref": "26062FS",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 18286,
+   "risk_score": 58,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "audemars-piguet:26062OR",
+   "ref": "26062OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 64000,
+   "market": 31773,
+   "risk_score": 60,
+   "trend_1y_pct": 0.8
+  },
+  {
+   "id": "audemars-piguet:26067BC",
+   "ref": "26067BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 58097,
+   "risk_score": 57,
+   "trend_1y_pct": -4.3
+  },
+  {
+   "id": "audemars-piguet:26078IO",
+   "ref": "26078IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 23900,
+   "market": 29558,
+   "risk_score": 60,
+   "trend_1y_pct": -4.9
+  },
+  {
+   "id": "audemars-piguet:26078PO",
+   "ref": "26078PO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 44,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 69580,
+   "risk_score": 44,
+   "trend_1y_pct": -1.1
+  },
+  {
+   "id": "audemars-piguet:26078RO",
+   "ref": "26078RO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 54459,
+   "risk_score": 50,
+   "trend_1y_pct": -2.9
+  },
+  {
+   "id": "audemars-piguet:26082TK",
+   "ref": "26082TK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Tantalum",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 26260,
+   "risk_score": 53,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26091OR",
+   "ref": "26091OR",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 47,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Transparent"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 53229,
+   "risk_score": 0,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:26092OK",
+   "ref": "26092OK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown",
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 51995,
+   "risk_score": 57,
+   "trend_1y_pct": -11.2
+  },
+  {
+   "id": "audemars-piguet:26100BC",
+   "ref": "26100BC",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 21126,
+   "risk_score": 25,
+   "trend_1y_pct": 11.4
+  },
+  {
+   "id": "audemars-piguet:26100OR",
+   "ref": "26100OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 19574,
+   "risk_score": 24,
+   "trend_1y_pct": 21.6
+  },
+  {
+   "id": "audemars-piguet:26108ST",
+   "ref": "26108ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Red",
+   "dial_options": [
+    "Red"
+   ],
+   "water_resistance": "100M",
+   "retail": 38500,
+   "market": 23875,
+   "risk_score": 33,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "audemars-piguet:26115TI",
+   "ref": "26115TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 22621,
+   "risk_score": 71,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26120BA",
+   "ref": "26120BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 33439,
+   "risk_score": 49,
+   "trend_1y_pct": -6.5
+  },
+  {
+   "id": "audemars-piguet:26120OR",
+   "ref": "26120OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 34400,
+   "market": 36788,
+   "risk_score": 49,
+   "trend_1y_pct": 0.7
+  },
+  {
+   "id": "audemars-piguet:26120ST",
+   "ref": "26120ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 19100,
+   "market": 35696,
+   "risk_score": 26,
+   "trend_1y_pct": 18.3
+  },
+  {
+   "id": "audemars-piguet:26124ST",
+   "ref": "26124ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 22900,
+   "market": 37405,
+   "risk_score": 39,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "audemars-piguet:26133ST",
+   "ref": "26133ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 48,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 34300,
+   "market": 19510,
+   "risk_score": 45,
+   "trend_1y_pct": 2.4
+  },
+  {
+   "id": "audemars-piguet:26145OR",
+   "ref": "26145OR",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 47,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "20M",
+   "retail": 36000,
+   "market": 19791,
+   "risk_score": 46,
+   "trend_1y_pct": 2.7
+  },
+  {
+   "id": "audemars-piguet:26150ST",
+   "ref": "26150ST",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 10409,
+   "risk_score": 29,
+   "trend_1y_pct": 5.3
+  },
+  {
+   "id": "audemars-piguet:26158OR",
+   "ref": "26158OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 48,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 60900,
+   "market": 50376,
+   "risk_score": 54,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "audemars-piguet:26165IO",
+   "ref": "26165IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 42700,
+   "market": 23955,
+   "risk_score": 59,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "audemars-piguet:26168SR",
+   "ref": "26168SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 33915,
+   "risk_score": 46,
+   "trend_1y_pct": 1.9
+  },
+  {
+   "id": "audemars-piguet:26170OR",
+   "ref": "26170OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 61796,
+   "risk_score": 38,
+   "trend_1y_pct": 1.5
+  },
+  {
+   "id": "audemars-piguet:26170ST",
+   "ref": "26170ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 28000,
+   "market": 17822,
+   "risk_score": 62,
+   "trend_1y_pct": -4.6
+  },
+  {
+   "id": "audemars-piguet:26170TI",
+   "ref": "26170TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 20451,
+   "risk_score": 64,
+   "trend_1y_pct": -6.8
+  },
+  {
+   "id": "audemars-piguet:26172SO",
+   "ref": "26172SO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 39158,
+   "risk_score": 42,
+   "trend_1y_pct": 1.9
+  },
+  {
+   "id": "audemars-piguet:26175ST",
+   "ref": "26175ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 24900,
+   "market": 19831,
+   "risk_score": 59,
+   "trend_1y_pct": -6.8
+  },
+  {
+   "id": "audemars-piguet:26176FO",
+   "ref": "26176FO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 32900,
+   "market": 18905,
+   "risk_score": 56,
+   "trend_1y_pct": -3.1
+  },
+  {
+   "id": "audemars-piguet:26178OK",
+   "ref": "26178OK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 32614,
+   "risk_score": 47,
+   "trend_1y_pct": -6
+  },
+  {
+   "id": "audemars-piguet:26180OR",
+   "ref": "26180OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 37765,
+   "risk_score": 65,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26180ST",
+   "ref": "26180ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 25039,
+   "risk_score": 54,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26186SN",
+   "ref": "26186SN",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 19337,
+   "risk_score": 65,
+   "trend_1y_pct": -11.5
+  },
+  {
+   "id": "audemars-piguet:26187ST",
+   "ref": "26187ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 32203,
+   "risk_score": 37,
+   "trend_1y_pct": 0.2
+  },
+  {
+   "id": "audemars-piguet:26190OS",
+   "ref": "26190OS",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 42,
+   "dial": "Red",
+   "dial_options": [
+    "Red"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 29125,
+   "risk_score": 49,
+   "trend_1y_pct": 1.6
+  },
+  {
+   "id": "audemars-piguet:26192OR",
+   "ref": "26192OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": null,
+   "dial_options": [],
+   "water_resistance": null,
+   "retail": 50300,
+   "market": 53462,
+   "risk_score": 71,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26195ST",
+   "ref": "26195ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Red"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 21443,
+   "risk_score": 53,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "audemars-piguet:26197ST",
+   "ref": "26197ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 21986,
+   "risk_score": 71,
+   "trend_1y_pct": -15.4
+  },
+  {
+   "id": "audemars-piguet:26198TI",
+   "ref": "26198TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 24740,
+   "risk_score": 21,
+   "trend_1y_pct": 12.2
+  },
+  {
+   "id": "audemars-piguet:26200SN",
+   "ref": "26200SN",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 24436,
+   "risk_score": 55,
+   "trend_1y_pct": 2.6
+  },
+  {
+   "id": "audemars-piguet:26202AU",
+   "ref": "26202AU",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 33700,
+   "market": 26502,
+   "risk_score": 54,
+   "trend_1y_pct": -1.2
+  },
+  {
+   "id": "audemars-piguet:26205AU",
+   "ref": "26205AU",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 31983,
+   "risk_score": 58,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "audemars-piguet:26207IO",
+   "ref": "26207IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 27955,
+   "risk_score": 54,
+   "trend_1y_pct": -8.4
+  },
+  {
+   "id": "audemars-piguet:26210OI",
+   "ref": "26210OI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 60740,
+   "risk_score": 49,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "audemars-piguet:26217ST",
+   "ref": "26217ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 24025,
+   "risk_score": 46,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26221FT",
+   "ref": "26221FT",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Concept",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Transparent"
+   ],
+   "water_resistance": "50M",
+   "retail": 272800,
+   "market": 117538,
+   "risk_score": 77,
+   "trend_1y_pct": -24.8
+  },
+  {
+   "id": "audemars-piguet:26231OR",
+   "ref": "26231OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 57100,
+   "market": 52763,
+   "risk_score": 55,
+   "trend_1y_pct": -2.9
+  },
+  {
+   "id": "audemars-piguet:26231ST",
+   "ref": "26231ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue",
+    "Pink"
+   ],
+   "water_resistance": "50M",
+   "retail": 38900,
+   "market": 31934,
+   "risk_score": 64,
+   "trend_1y_pct": -6
+  },
+  {
+   "id": "audemars-piguet:26236BA",
+   "ref": "26236BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 114200,
+   "market": 333691,
+   "risk_score": 50,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:26237ST",
+   "ref": "26237ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 39300,
+   "market": 31356,
+   "risk_score": 40,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "audemars-piguet:26238OR",
+   "ref": "26238OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 107900,
+   "market": 80876,
+   "risk_score": 78,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "audemars-piguet:26239BC",
+   "ref": "26239BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 84700,
+   "market": 95259,
+   "risk_score": 53,
+   "trend_1y_pct": 10.9
+  },
+  {
+   "id": "audemars-piguet:26239OR",
+   "ref": "26239OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "50M",
+   "retail": 72300,
+   "market": 89351,
+   "risk_score": 48,
+   "trend_1y_pct": 10.7
+  },
+  {
+   "id": "audemars-piguet:26240BC",
+   "ref": "26240BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Blue",
+    "Purple"
+   ],
+   "water_resistance": "50M",
+   "retail": 84100,
+   "market": 135236,
+   "risk_score": 65,
+   "trend_1y_pct": -7.4
+  },
+  {
+   "id": "audemars-piguet:26265FO",
+   "ref": "26265FO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Concept",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "100M",
+   "retail": 383000,
+   "market": 122527,
+   "risk_score": 74,
+   "trend_1y_pct": -17.4
+  },
+  {
+   "id": "audemars-piguet:26267FS",
+   "ref": "26267FS",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 19941,
+   "risk_score": 50,
+   "trend_1y_pct": -4.3
+  },
+  {
+   "id": "audemars-piguet:26278IK",
+   "ref": "26278IK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 34500,
+   "market": 30398,
+   "risk_score": 53,
+   "trend_1y_pct": -0.4
+  },
+  {
+   "id": "audemars-piguet:26282SK",
+   "ref": "26282SK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": null,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 18956,
+   "risk_score": 73,
+   "trend_1y_pct": -1.2
+  },
+  {
+   "id": "audemars-piguet:26283ST",
+   "ref": "26283ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 19638,
+   "risk_score": 34,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "audemars-piguet:26284RO",
+   "ref": "26284RO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Red",
+   "dial_options": [
+    "Red"
+   ],
+   "water_resistance": "100M",
+   "retail": 74600,
+   "market": 54590,
+   "risk_score": 59,
+   "trend_1y_pct": -7.1
+  },
+  {
+   "id": "audemars-piguet:26288OF",
+   "ref": "26288OF",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 304700,
+   "market": 93409,
+   "risk_score": 67,
+   "trend_1y_pct": -12.3
+  },
+  {
+   "id": "audemars-piguet:26290IO",
+   "ref": "26290IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Red"
+   ],
+   "water_resistance": "100M",
+   "retail": 38800,
+   "market": 19889,
+   "risk_score": 57,
+   "trend_1y_pct": -2.6
+  },
+  {
+   "id": "audemars-piguet:26290PO",
+   "ref": "26290PO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 108100,
+   "market": 75992,
+   "risk_score": 52,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26290RO",
+   "ref": "26290RO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 64500,
+   "market": 34596,
+   "risk_score": 45,
+   "trend_1y_pct": 6.1
+  },
+  {
+   "id": "audemars-piguet:26298SK",
+   "ref": "26298SK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 22145,
+   "risk_score": 52,
+   "trend_1y_pct": -6.1
+  },
+  {
+   "id": "audemars-piguet:26300ST",
+   "ref": "26300ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "50M",
+   "retail": 21300,
+   "market": 36366,
+   "risk_score": 48,
+   "trend_1y_pct": 4.1
+  },
+  {
+   "id": "audemars-piguet:26315OR",
+   "ref": "26315OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 80000,
+   "market": 72004,
+   "risk_score": 25,
+   "trend_1y_pct": 13.3
+  },
+  {
+   "id": "audemars-piguet:26315ST",
+   "ref": "26315ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 34800,
+   "market": 46400,
+   "risk_score": 41,
+   "trend_1y_pct": 5.1
+  },
+  {
+   "id": "audemars-piguet:26317BC",
+   "ref": "26317BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 80000,
+   "market": 109143,
+   "risk_score": 72,
+   "trend_1y_pct": -9.1
+  },
+  {
+   "id": "audemars-piguet:26319OR",
+   "ref": "26319OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Purple",
+   "dial_options": [
+    "Purple"
+   ],
+   "water_resistance": "50M",
+   "retail": 109000,
+   "market": 191194,
+   "risk_score": 80,
+   "trend_1y_pct": -6.9
+  },
+  {
+   "id": "audemars-piguet:26320BA",
+   "ref": "26320BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 59500,
+   "market": 84616,
+   "risk_score": 54,
+   "trend_1y_pct": -12.8
+  },
+  {
+   "id": "audemars-piguet:26320OR",
+   "ref": "26320OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 41345,
+   "market": 54658,
+   "risk_score": 60,
+   "trend_1y_pct": -4.2
+  },
+  {
+   "id": "audemars-piguet:26320ST",
+   "ref": "26320ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 26800,
+   "market": 37366,
+   "risk_score": 60,
+   "trend_1y_pct": -1.7
+  },
+  {
+   "id": "audemars-piguet:26325OL",
+   "ref": "26325OL",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 44300,
+   "market": 45549,
+   "risk_score": 59,
+   "trend_1y_pct": -6.4
+  },
+  {
+   "id": "audemars-piguet:26325TS",
+   "ref": "26325TS",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 25100,
+   "market": 33911,
+   "risk_score": 59,
+   "trend_1y_pct": -4.4
+  },
+  {
+   "id": "audemars-piguet:26326ST",
+   "ref": "26326ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 42302,
+   "risk_score": 37,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "audemars-piguet:26327TI",
+   "ref": "26327TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 38389,
+   "risk_score": 50,
+   "trend_1y_pct": 1.7
+  },
+  {
+   "id": "audemars-piguet:26330OR",
+   "ref": "26330OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 35816,
+   "risk_score": 57,
+   "trend_1y_pct": -1
+  },
+  {
+   "id": "audemars-piguet:26330ST",
+   "ref": "26330ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 37410,
+   "risk_score": 41,
+   "trend_1y_pct": -12.3
+  },
+  {
+   "id": "audemars-piguet:26331BA",
+   "ref": "26331BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 90300,
+   "market": 116944,
+   "risk_score": 51,
+   "trend_1y_pct": -19.1
+  },
+  {
+   "id": "audemars-piguet:26331BC",
+   "ref": "26331BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue",
+    "Purple"
+   ],
+   "water_resistance": "50M",
+   "retail": 79300,
+   "market": 144363,
+   "risk_score": 41,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "audemars-piguet:26331IP",
+   "ref": "26331IP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 63228,
+   "risk_score": 25,
+   "trend_1y_pct": 6.3
+  },
+  {
+   "id": "audemars-piguet:26331OR",
+   "ref": "26331OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "50M",
+   "retail": 53500,
+   "market": 62647,
+   "risk_score": 68,
+   "trend_1y_pct": -12.8
+  },
+  {
+   "id": "audemars-piguet:26331ST",
+   "ref": "26331ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 36100,
+   "market": 43929,
+   "risk_score": 35,
+   "trend_1y_pct": 10.2
+  },
+  {
+   "id": "audemars-piguet:26363ST",
+   "ref": "26363ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 25097,
+   "risk_score": 71,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26377SK",
+   "ref": "26377SK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 78002,
+   "risk_score": 57,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26378IO",
+   "ref": "26378IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 48,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 23261,
+   "risk_score": 65,
+   "trend_1y_pct": -6.7
+  },
+  {
+   "id": "audemars-piguet:26380OR",
+   "ref": "26380OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 14898,
+   "risk_score": 25,
+   "trend_1y_pct": 14.7
+  },
+  {
+   "id": "audemars-piguet:26388PO",
+   "ref": "26388PO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 44,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue",
+    "Skeletonized"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 129321,
+   "risk_score": 50,
+   "trend_1y_pct": 5.1
+  },
+  {
+   "id": "audemars-piguet:26390OR",
+   "ref": "26390OR",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "20M",
+   "retail": 69400,
+   "market": 24034,
+   "risk_score": 62,
+   "trend_1y_pct": -0.1
+  },
+  {
+   "id": "audemars-piguet:26393BC",
+   "ref": "26393BC",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 49700,
+   "market": 23978,
+   "risk_score": 68,
+   "trend_1y_pct": -5.9
+  },
+  {
+   "id": "audemars-piguet:26393CR",
+   "ref": "26393CR",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 49700,
+   "market": 25864,
+   "risk_score": 43,
+   "trend_1y_pct": 12.8
+  },
+  {
+   "id": "audemars-piguet:26393NB",
+   "ref": "26393NB",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 49700,
+   "market": 26151,
+   "risk_score": 73,
+   "trend_1y_pct": -5.2
+  },
+  {
+   "id": "audemars-piguet:26393QT",
+   "ref": "26393QT",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 42500,
+   "market": 27659,
+   "risk_score": 62,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "audemars-piguet:26394BC",
+   "ref": "26394BC",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 109300,
+   "market": 63032,
+   "risk_score": 63,
+   "trend_1y_pct": -0.9
+  },
+  {
+   "id": "audemars-piguet:26394OR",
+   "ref": "26394OR",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 109300,
+   "market": 59530,
+   "risk_score": 57,
+   "trend_1y_pct": -0.7
+  },
+  {
+   "id": "audemars-piguet:26396BC",
+   "ref": "26396BC",
+   "brand": "Audemars Piguet",
+   "model": "CODE 11.59",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 78531,
+   "risk_score": 76,
+   "trend_1y_pct": -3.8
+  },
+  {
+   "id": "audemars-piguet:26400AU",
+   "ref": "26400AU",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 22057,
+   "risk_score": 54,
+   "trend_1y_pct": 2.6
+  },
+  {
+   "id": "audemars-piguet:26400IO",
+   "ref": "26400IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 43600,
+   "market": 22692,
+   "risk_score": 69,
+   "trend_1y_pct": -6.5
+  },
+  {
+   "id": "audemars-piguet:26400RO",
+   "ref": "26400RO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 47230,
+   "market": 29091,
+   "risk_score": 65,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "audemars-piguet:26400SO",
+   "ref": "26400SO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 44,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 42000,
+   "market": 22988,
+   "risk_score": 53,
+   "trend_1y_pct": 3.7
+  },
+  {
+   "id": "audemars-piguet:26401PO",
+   "ref": "26401PO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 44,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 77900,
+   "market": 38553,
+   "risk_score": 58,
+   "trend_1y_pct": 0.3
+  },
+  {
+   "id": "audemars-piguet:26401RO",
+   "ref": "26401RO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 65500,
+   "market": 30917,
+   "risk_score": 64,
+   "trend_1y_pct": -6.3
+  },
+  {
+   "id": "audemars-piguet:26402CB",
+   "ref": "26402CB",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 61674,
+   "risk_score": 53,
+   "trend_1y_pct": -5.1
+  },
+  {
+   "id": "audemars-piguet:26402CE",
+   "ref": "26402CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 43700,
+   "market": 26402,
+   "risk_score": 59,
+   "trend_1y_pct": -9.8
+  },
+  {
+   "id": "audemars-piguet:26403BC",
+   "ref": "26403BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 44,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": 1838200,
+   "market": 19146,
+   "risk_score": 53,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26405CE",
+   "ref": "26405CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Green",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 47400,
+   "market": 29124,
+   "risk_score": 64,
+   "trend_1y_pct": -4.9
+  },
+  {
+   "id": "audemars-piguet:26405CG",
+   "ref": "26405CG",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 47400,
+   "market": 29636,
+   "risk_score": 76,
+   "trend_1y_pct": -18.1
+  },
+  {
+   "id": "audemars-piguet:26405NR",
+   "ref": "26405NR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 58200,
+   "market": 41159,
+   "risk_score": 62,
+   "trend_1y_pct": -8
+  },
+  {
+   "id": "audemars-piguet:26406FR",
+   "ref": "26406FR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Carbon",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 46138,
+   "risk_score": 69,
+   "trend_1y_pct": -9.6
+  },
+  {
+   "id": "audemars-piguet:26407TI",
+   "ref": "26407TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 157538,
+   "risk_score": 71,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26408OR",
+   "ref": "26408OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 54743,
+   "risk_score": 50,
+   "trend_1y_pct": -0.5
+  },
+  {
+   "id": "audemars-piguet:26412PT",
+   "ref": "26412PT",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 68785,
+   "risk_score": 71,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26415CE",
+   "ref": "26415CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 44400,
+   "market": 36442,
+   "risk_score": 58,
+   "trend_1y_pct": -1.7
+  },
+  {
+   "id": "audemars-piguet:26417BC",
+   "ref": "26417BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 44,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 53592,
+   "risk_score": 53,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26417CN",
+   "ref": "26417CN",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 44,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 38198,
+   "risk_score": 67,
+   "trend_1y_pct": -2.6
+  },
+  {
+   "id": "audemars-piguet:26420CD",
+   "ref": "26420CD",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 43,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "100M",
+   "retail": 64400,
+   "market": 169369,
+   "risk_score": 90,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:26420OI",
+   "ref": "26420OI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 43,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 65800,
+   "market": 54761,
+   "risk_score": 69,
+   "trend_1y_pct": -3.4
+  },
+  {
+   "id": "audemars-piguet:26420ST",
+   "ref": "26420ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 43,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 45900,
+   "market": 35197,
+   "risk_score": 89,
+   "trend_1y_pct": -8.8
+  },
+  {
+   "id": "audemars-piguet:26420TI",
+   "ref": "26420TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 43,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 43700,
+   "market": 27416,
+   "risk_score": 70,
+   "trend_1y_pct": -5.7
+  },
+  {
+   "id": "audemars-piguet:26423BC",
+   "ref": "26423BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 43,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 693553,
+   "risk_score": 83,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:26425BC",
+   "ref": "26425BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 311211,
+   "risk_score": 68,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:26470BA",
+   "ref": "26470BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 84500,
+   "market": 78776,
+   "risk_score": 39,
+   "trend_1y_pct": -5.8
+  },
+  {
+   "id": "audemars-piguet:26470IO",
+   "ref": "26470IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 37500,
+   "market": 26934,
+   "risk_score": 46,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "audemars-piguet:26470OR",
+   "ref": "26470OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Gold"
+   ],
+   "water_resistance": "100M",
+   "retail": 93800,
+   "market": 33772,
+   "risk_score": 66,
+   "trend_1y_pct": -2.4
+  },
+  {
+   "id": "audemars-piguet:26470PT",
+   "ref": "26470PT",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 148500,
+   "market": 105957,
+   "risk_score": 48,
+   "trend_1y_pct": -3.6
+  },
+  {
+   "id": "audemars-piguet:26470SO",
+   "ref": "26470SO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "100M",
+   "retail": 37800,
+   "market": 24156,
+   "risk_score": 55,
+   "trend_1y_pct": 1.8
+  },
+  {
+   "id": "audemars-piguet:26470ST",
+   "ref": "26470ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue",
+    "Brown"
+   ],
+   "water_resistance": "100M",
+   "retail": 37100,
+   "market": 20203,
+   "risk_score": 52,
+   "trend_1y_pct": -0.5
+  },
+  {
+   "id": "audemars-piguet:26471SR",
+   "ref": "26471SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 43600,
+   "market": 34100,
+   "risk_score": 57,
+   "trend_1y_pct": -0.6
+  },
+  {
+   "id": "audemars-piguet:26473BC",
+   "ref": "26473BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": null,
+   "dial_options": [],
+   "water_resistance": "20M",
+   "retail": 1601000,
+   "market": 126847,
+   "risk_score": 53,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26474TI",
+   "ref": "26474TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 33474,
+   "risk_score": 52,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26480TI",
+   "ref": "26480TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": 36400,
+   "market": 25404,
+   "risk_score": 62,
+   "trend_1y_pct": -4.6
+  },
+  {
+   "id": "audemars-piguet:26510OR",
+   "ref": "26510OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 191000,
+   "market": 159432,
+   "risk_score": 41,
+   "trend_1y_pct": -2.3
+  },
+  {
+   "id": "audemars-piguet:26530ST",
+   "ref": "26530ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 166060,
+   "risk_score": 67,
+   "trend_1y_pct": -8.8
+  },
+  {
+   "id": "audemars-piguet:26560IO",
+   "ref": "26560IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Concept",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Transparent"
+   ],
+   "water_resistance": "100M",
+   "retail": 232700,
+   "market": 117194,
+   "risk_score": 67,
+   "trend_1y_pct": -4.4
+  },
+  {
+   "id": "audemars-piguet:26568IM",
+   "ref": "26568IM",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 32421,
+   "risk_score": 80,
+   "trend_1y_pct": -12.2
+  },
+  {
+   "id": "audemars-piguet:26568OM",
+   "ref": "26568OM",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 44,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "100M",
+   "retail": 65300,
+   "market": 61583,
+   "risk_score": 68,
+   "trend_1y_pct": -11.8
+  },
+  {
+   "id": "audemars-piguet:26574BA",
+   "ref": "26574BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 111900,
+   "market": 135788,
+   "risk_score": 60,
+   "trend_1y_pct": -16.8
+  },
+  {
+   "id": "audemars-piguet:26574BC",
+   "ref": "26574BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Blue",
+    "Purple",
+    "Bordeaux"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 242196,
+   "risk_score": 58,
+   "trend_1y_pct": -3.6
+  },
+  {
+   "id": "audemars-piguet:26574OR",
+   "ref": "26574OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 111900,
+   "market": 146073,
+   "risk_score": 31,
+   "trend_1y_pct": 4.6
+  },
+  {
+   "id": "audemars-piguet:26574ST",
+   "ref": "26574ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 109300,
+   "market": 110878,
+   "risk_score": 28,
+   "trend_1y_pct": 10.9
+  },
+  {
+   "id": "audemars-piguet:26579CB",
+   "ref": "26579CB",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 111900,
+   "market": 288327,
+   "risk_score": 18,
+   "trend_1y_pct": 10.3
+  },
+  {
+   "id": "audemars-piguet:26579CE",
+   "ref": "26579CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "20M",
+   "retail": 111900,
+   "market": 212618,
+   "risk_score": 30,
+   "trend_1y_pct": 7.4
+  },
+  {
+   "id": "audemars-piguet:26579CS",
+   "ref": "26579CS",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 488920,
+   "risk_score": 59,
+   "trend_1y_pct": 3.5
+  },
+  {
+   "id": "audemars-piguet:26580IO",
+   "ref": "26580IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Concept",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 123404,
+   "risk_score": 70,
+   "trend_1y_pct": -7
+  },
+  {
+   "id": "audemars-piguet:26582CB",
+   "ref": "26582CB",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 322710,
+   "risk_score": 83,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:26585CE",
+   "ref": "26585CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 307858,
+   "risk_score": 51,
+   "trend_1y_pct": 5
+  },
+  {
+   "id": "audemars-piguet:26585CM",
+   "ref": "26585CM",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Ceramic",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 476213,
+   "risk_score": 68,
+   "trend_1y_pct": 4.7
+  },
+  {
+   "id": "audemars-piguet:26586IP",
+   "ref": "26586IP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 165347,
+   "risk_score": 46,
+   "trend_1y_pct": 4.1
+  },
+  {
+   "id": "audemars-piguet:26589IO",
+   "ref": "26589IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Concept",
+   "featured": false,
+   "status": "current",
+   "material": "Titanium",
+   "size_mm": 44,
+   "dial": "Green",
+   "dial_options": [
+    "Green",
+    "Blue",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 124290,
+   "risk_score": 70,
+   "trend_1y_pct": 2.1
+  },
+  {
+   "id": "audemars-piguet:26595SR",
+   "ref": "26595SR",
+   "brand": "Audemars Piguet",
+   "model": "26595SR",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 40,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold"
+   ],
+   "water_resistance": "20M",
+   "retail": 72100,
+   "market": 29274,
+   "risk_score": 45,
+   "trend_1y_pct": 12.9
+  },
+  {
+   "id": "audemars-piguet:26605CE",
+   "ref": "26605CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 44,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 697541,
+   "risk_score": 100,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:26607BC",
+   "ref": "26607BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 233218,
+   "risk_score": 60,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:26615TI",
+   "ref": "26615TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 41,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink",
+    "Orange"
+   ],
+   "water_resistance": "20M",
+   "retail": 106000,
+   "market": 159661,
+   "risk_score": 58,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "audemars-piguet:26620IO",
+   "ref": "26620IO",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Concept",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 184445,
+   "risk_score": 78,
+   "trend_1y_pct": -13.6
+  },
+  {
+   "id": "audemars-piguet:26622CE",
+   "ref": "26622CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 232074,
+   "risk_score": 100,
+   "trend_1y_pct": -22.7
+  },
+  {
+   "id": "audemars-piguet:26650TI",
+   "ref": "26650TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Concept",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 43,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 149449,
+   "risk_score": 75,
+   "trend_1y_pct": -5.1
+  },
+  {
+   "id": "audemars-piguet:26670ST",
+   "ref": "26670ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 39,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 178920,
+   "risk_score": 99,
+   "trend_1y_pct": -8.5
+  },
+  {
+   "id": "audemars-piguet:26674ST",
+   "ref": "26674ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 124200,
+   "market": 157717,
+   "risk_score": 94,
+   "trend_1y_pct": -13.6
+  },
+  {
+   "id": "audemars-piguet:26703ST",
+   "ref": "26703ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Yellow",
+   "dial_options": [
+    "Yellow",
+    "Blue",
+    "Orange"
+   ],
+   "water_resistance": "300M",
+   "retail": null,
+   "market": 26586,
+   "risk_score": 25,
+   "trend_1y_pct": 8.2
+  },
+  {
+   "id": "audemars-piguet:26715OR",
+   "ref": "26715OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 84500,
+   "market": 84863,
+   "risk_score": 43,
+   "trend_1y_pct": 7.3
+  },
+  {
+   "id": "audemars-piguet:26730ST",
+   "ref": "26730ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Blue",
+    "Bordeaux"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 173518,
+   "risk_score": 55,
+   "trend_1y_pct": 15.4
+  },
+  {
+   "id": "audemars-piguet:56023SA",
+   "ref": "56023SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 36,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 14116,
+   "risk_score": 51,
+   "trend_1y_pct": -4.2
+  },
+  {
+   "id": "audemars-piguet:56023ST",
+   "ref": "56023ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 36,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 18712,
+   "risk_score": 22,
+   "trend_1y_pct": 13.1
+  },
+  {
+   "id": "audemars-piguet:56175BA",
+   "ref": "56175BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 31439,
+   "risk_score": 17,
+   "trend_1y_pct": 41.8
+  },
+  {
+   "id": "audemars-piguet:56175SA",
+   "ref": "56175SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 33,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 15518,
+   "risk_score": 17,
+   "trend_1y_pct": 42.5
+  },
+  {
+   "id": "audemars-piguet:56175ST",
+   "ref": "56175ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 19659,
+   "risk_score": 12,
+   "trend_1y_pct": 23.6
+  },
+  {
+   "id": "audemars-piguet:56175TT",
+   "ref": "56175TT",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Tantalum",
+   "size_mm": 33,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 18892,
+   "risk_score": 32,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "audemars-piguet:57175ST",
+   "ref": "57175ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 15666,
+   "risk_score": 66,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:66270BA",
+   "ref": "66270BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 25,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Grey",
+    "Gold"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 22161,
+   "risk_score": 9,
+   "trend_1y_pct": 37.7
+  },
+  {
+   "id": "audemars-piguet:66270SA",
+   "ref": "66270SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 25,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 13489,
+   "risk_score": 12,
+   "trend_1y_pct": 70.9
+  },
+  {
+   "id": "audemars-piguet:66270ST",
+   "ref": "66270ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 25,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "100M",
+   "retail": null,
+   "market": 10173,
+   "risk_score": 55,
+   "trend_1y_pct": 13.8
+  },
+  {
+   "id": "audemars-piguet:67075SA",
+   "ref": "67075SA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 26,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 7032,
+   "risk_score": 60,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:67150BA",
+   "ref": "67150BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 28,
+   "dial": "White",
+   "dial_options": [
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 11788,
+   "risk_score": 53,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:67150ST",
+   "ref": "67150ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 27,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 11744,
+   "risk_score": 18,
+   "trend_1y_pct": 27.7
+  },
+  {
+   "id": "audemars-piguet:67259ST",
+   "ref": "67259ST",
+   "brand": "Audemars Piguet",
+   "model": "67259ST",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 20,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Blue"
+   ],
+   "water_resistance": null,
+   "retail": null,
+   "market": 3948,
+   "risk_score": 47,
+   "trend_1y_pct": -0.6
+  },
+  {
+   "id": "audemars-piguet:67540OK",
+   "ref": "67540OK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 29283,
+   "risk_score": 33,
+   "trend_1y_pct": 2.8
+  },
+  {
+   "id": "audemars-piguet:67540SK",
+   "ref": "67540SK",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 21860,
+   "risk_score": 33,
+   "trend_1y_pct": 2.8
+  },
+  {
+   "id": "audemars-piguet:67543BC",
+   "ref": "67543BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 37,
+   "dial": null,
+   "dial_options": [],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 35173,
+   "risk_score": 71,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:67600ST",
+   "ref": "67600ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 12951,
+   "risk_score": 12,
+   "trend_1y_pct": 17.7
+  },
+  {
+   "id": "audemars-piguet:67601BA",
+   "ref": "67601BA",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "50M",
+   "retail": 44800,
+   "market": 23487,
+   "risk_score": 9,
+   "trend_1y_pct": 22.7
+  },
+  {
+   "id": "audemars-piguet:67601ST",
+   "ref": "67601ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 17227,
+   "risk_score": 17,
+   "trend_1y_pct": 11.2
+  },
+  {
+   "id": "audemars-piguet:67620ST",
+   "ref": "67620ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": 8400,
+   "market": 11317,
+   "risk_score": 38,
+   "trend_1y_pct": 3.6
+  },
+  {
+   "id": "audemars-piguet:67621OR",
+   "ref": "67621OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Brown"
+   ],
+   "water_resistance": "50M",
+   "retail": 26400,
+   "market": 30223,
+   "risk_score": 83,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "audemars-piguet:67621ST",
+   "ref": "67621ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 13700,
+   "market": 14759,
+   "risk_score": 30,
+   "trend_1y_pct": 9.8
+  },
+  {
+   "id": "audemars-piguet:67630OR",
+   "ref": "67630OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 23,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold",
+    "Pink"
+   ],
+   "water_resistance": "50M",
+   "retail": 41100,
+   "market": 84494,
+   "risk_score": 53,
+   "trend_1y_pct": 36.8
+  },
+  {
+   "id": "audemars-piguet:67650SR",
+   "ref": "67650SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 33,
+   "dial": "Gold",
+   "dial_options": [
+    "Gold",
+    "Pink"
+   ],
+   "water_resistance": "50M",
+   "retail": 22000,
+   "market": 33872,
+   "risk_score": 17,
+   "trend_1y_pct": 34.8
+  },
+  {
+   "id": "audemars-piguet:67650ST",
+   "ref": "67650ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": 19900,
+   "market": 24306,
+   "risk_score": 32,
+   "trend_1y_pct": 13.3
+  },
+  {
+   "id": "audemars-piguet:67651IP",
+   "ref": "67651IP",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 33,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 36000,
+   "market": 22865,
+   "risk_score": 76,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "audemars-piguet:67651SR",
+   "ref": "67651SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Gold/Steel",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 30400,
+   "market": 39430,
+   "risk_score": 30,
+   "trend_1y_pct": 19.8
+  },
+  {
+   "id": "audemars-piguet:67653BC",
+   "ref": "67653BC",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": 50200,
+   "market": 44555,
+   "risk_score": 36,
+   "trend_1y_pct": 4.3
+  },
+  {
+   "id": "audemars-piguet:67653OR",
+   "ref": "67653OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": 50200,
+   "market": 56868,
+   "risk_score": 37,
+   "trend_1y_pct": 3.3
+  },
+  {
+   "id": "audemars-piguet:77240BC",
+   "ref": "77240BC",
+   "brand": "Audemars Piguet",
+   "model": "Jules Audemars",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 33,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 9473,
+   "risk_score": 54,
+   "trend_1y_pct": 0.4
+  },
+  {
+   "id": "audemars-piguet:77244OR",
+   "ref": "77244OR",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": 71900,
+   "market": 32507,
+   "risk_score": 59,
+   "trend_1y_pct": -3.6
+  },
+  {
+   "id": "audemars-piguet:77247BC",
+   "ref": "77247BC",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": 52200,
+   "market": 15509,
+   "risk_score": 45,
+   "trend_1y_pct": 11.9
+  },
+  {
+   "id": "audemars-piguet:77247OR",
+   "ref": "77247OR",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 39.5,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "20M",
+   "retail": 63700,
+   "market": 15329,
+   "risk_score": 66,
+   "trend_1y_pct": -4.1
+  },
+  {
+   "id": "audemars-piguet:77266BC",
+   "ref": "77266BC",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "20M",
+   "retail": 40000,
+   "market": 22634,
+   "risk_score": 59,
+   "trend_1y_pct": -1.2
+  },
+  {
+   "id": "audemars-piguet:77301ST",
+   "ref": "77301ST",
+   "brand": "Audemars Piguet",
+   "model": "Millenary",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 39.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver"
+   ],
+   "water_resistance": "20M",
+   "retail": null,
+   "market": 8214,
+   "risk_score": 28,
+   "trend_1y_pct": 6.4
+  },
+  {
+   "id": "audemars-piguet:77321ST",
+   "ref": "77321ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 20400,
+   "market": 21527,
+   "risk_score": 18,
+   "trend_1y_pct": 12.2
+  },
+  {
+   "id": "audemars-piguet:77350CB",
+   "ref": "77350CB",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 62200,
+   "market": 72719,
+   "risk_score": 84,
+   "trend_1y_pct": 3.1
+  },
+  {
+   "id": "audemars-piguet:77350CE",
+   "ref": "77350CE",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Ceramic",
+   "size_mm": 34,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": 62200,
+   "market": 57345,
+   "risk_score": 76,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "audemars-piguet:77350SR",
+   "ref": "77350SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Gold/Steel",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 28700,
+   "market": 36874,
+   "risk_score": 17,
+   "trend_1y_pct": 20.1
+  },
+  {
+   "id": "audemars-piguet:77350ST",
+   "ref": "77350ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 25300,
+   "market": 30623,
+   "risk_score": 33,
+   "trend_1y_pct": 2.9
+  },
+  {
+   "id": "audemars-piguet:77351OR",
+   "ref": "77351OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 57900,
+   "market": 62999,
+   "risk_score": 33,
+   "trend_1y_pct": 5.9
+  },
+  {
+   "id": "audemars-piguet:77351ST",
+   "ref": "77351ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 34,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 30200,
+   "market": 40053,
+   "risk_score": 36,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "audemars-piguet:77450SR",
+   "ref": "77450SR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Gold/Steel",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 33300,
+   "market": 38059,
+   "risk_score": 53,
+   "trend_1y_pct": 8.5
+  },
+  {
+   "id": "audemars-piguet:77450ST",
+   "ref": "77450ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": 29200,
+   "market": 37306,
+   "risk_score": 35,
+   "trend_1y_pct": 28.1
+  },
+  {
+   "id": "audemars-piguet:77451OR",
+   "ref": "77451OR",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 34,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 72300,
+   "market": 80606,
+   "risk_score": 32,
+   "trend_1y_pct": 21.3
+  },
+  {
+   "id": "audemars-piguet:77451ST",
+   "ref": "77451ST",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 34,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 34700,
+   "market": 56844,
+   "risk_score": 28,
+   "trend_1y_pct": 28.2
+  },
+  {
+   "id": "audemars-piguet:77600TI",
+   "ref": "77600TI",
+   "brand": "Audemars Piguet",
+   "model": "Royal Oak Offshore",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 37,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 31600,
+   "market": 35447,
+   "risk_score": 53,
+   "trend_1y_pct": -0.4
+  }
+ ],
+ "unpriced": [
+  {
+   "id": "audemars-piguet:14700BA",
+   "ref": "14700BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:14802BA",
+   "ref": "14802BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:14918BA",
+   "ref": "14918BA",
+   "model": "14918BA",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15002ST",
+   "ref": "15002ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15091BC",
+   "ref": "15091BC",
+   "model": "15091BC",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15093BC",
+   "ref": "15093BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15103BC",
+   "ref": "15103BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15103OR",
+   "ref": "15103OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15159OR",
+   "ref": "15159OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15171BC",
+   "ref": "15171BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15171OR",
+   "ref": "15171OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15202PT",
+   "ref": "15202PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15204OR",
+   "ref": "15204OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15207OR",
+   "ref": "15207OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15310PT",
+   "ref": "15310PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15402OR",
+   "ref": "15402OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15407BA",
+   "ref": "15407BA",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:15409OR",
+   "ref": "15409OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15412OR",
+   "ref": "15412OR",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:15416CD",
+   "ref": "15416CD",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:15451BA",
+   "ref": "15451BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15453IP",
+   "ref": "15453IP",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15454OR",
+   "ref": "15454OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15466BC",
+   "ref": "15466BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15467BC",
+   "ref": "15467BC",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:15502OR",
+   "ref": "15502OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15512BC",
+   "ref": "15512BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:15513BA",
+   "ref": "15513BA",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:15552BC",
+   "ref": "15552BC",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:15553BA",
+   "ref": "15553BA",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:15600CE",
+   "ref": "15600CE",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:16202PT",
+   "ref": "16202PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:16202XT",
+   "ref": "16202XT",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:16204BA",
+   "ref": "16204BA",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:16204BC",
+   "ref": "16204BC",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:16204ST",
+   "ref": "16204ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25554BA",
+   "ref": "25554BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25770BA",
+   "ref": "25770BA",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25820BA",
+   "ref": "25820BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25829BA",
+   "ref": "25829BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25829OR",
+   "ref": "25829OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25829PT",
+   "ref": "25829PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25925OR",
+   "ref": "25925OR",
+   "model": "25925OR",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25960BC",
+   "ref": "25960BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25977BA",
+   "ref": "25977BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25978BC",
+   "ref": "25978BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25979OR",
+   "ref": "25979OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25980AI",
+   "ref": "25980AI",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:25986CK",
+   "ref": "25986CK",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26003BC",
+   "ref": "26003BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26003OR",
+   "ref": "26003OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26009BC",
+   "ref": "26009BC",
+   "model": "26009BC",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26010OR",
+   "ref": "26010OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26030PO",
+   "ref": "26030PO",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26035PT",
+   "ref": "26035PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26055PT",
+   "ref": "26055PT",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26061OR",
+   "ref": "26061OR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26062PT",
+   "ref": "26062PT",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26067BA",
+   "ref": "26067BA",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26067OR",
+   "ref": "26067OR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26068BC",
+   "ref": "26068BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26071IK",
+   "ref": "26071IK",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26076SK",
+   "ref": "26076SK",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26086ST",
+   "ref": "26086ST",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26090PT",
+   "ref": "26090PT",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26092CK",
+   "ref": "26092CK",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26094BC",
+   "ref": "26094BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26134BC",
+   "ref": "26134BC",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26142ST",
+   "ref": "26142ST",
+   "model": "Millenary",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26144ST",
+   "ref": "26144ST",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26151OR",
+   "ref": "26151OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26153OR",
+   "ref": "26153OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26153PT",
+   "ref": "26153PT",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26161OR",
+   "ref": "26161OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26182ST",
+   "ref": "26182ST",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26184ST",
+   "ref": "26184ST",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26208ST",
+   "ref": "26208ST",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26209TI",
+   "ref": "26209TI",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26215BC",
+   "ref": "26215BC",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26215OR",
+   "ref": "26215OR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26223OR",
+   "ref": "26223OR",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26223RO",
+   "ref": "26223RO",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26223TI",
+   "ref": "26223TI",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26227BC",
+   "ref": "26227BC",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26231BA",
+   "ref": "26231BA",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26234SR",
+   "ref": "26234SR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26236OR",
+   "ref": "26236OR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26238BA",
+   "ref": "26238BA",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26238BC",
+   "ref": "26238BC",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26238CD",
+   "ref": "26238CD",
+   "model": "Royal Oak Offshore",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26242OR",
+   "ref": "26242OR",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26252OR",
+   "ref": "26252OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26299OR",
+   "ref": "26299OR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26299SN",
+   "ref": "26299SN",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26322OR",
+   "ref": "26322OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26333OR",
+   "ref": "26333OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26343CE",
+   "ref": "26343CE",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26347TI",
+   "ref": "26347TI",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26380BC",
+   "ref": "26380BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26387IO",
+   "ref": "26387IO",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26395BC",
+   "ref": "26395BC",
+   "model": "CODE 11.59",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26398OR",
+   "ref": "26398OR",
+   "model": "CODE 11.59",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26407CE",
+   "ref": "26407CE",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26421OR",
+   "ref": "26421OR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26421ST",
+   "ref": "26421ST",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26424BC",
+   "ref": "26424BC",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26494BC",
+   "ref": "26494BC",
+   "model": "CODE 11.59",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26510PT",
+   "ref": "26510PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26512ST",
+   "ref": "26512ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26516PT",
+   "ref": "26516PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26522CE",
+   "ref": "26522CE",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26522ST",
+   "ref": "26522ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26522TI",
+   "ref": "26522TI",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26530OR",
+   "ref": "26530OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26530PT",
+   "ref": "26530PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26530TI",
+   "ref": "26530TI",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26534TI",
+   "ref": "26534TI",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26540OR",
+   "ref": "26540OR",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26557OR",
+   "ref": "26557OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26559OR",
+   "ref": "26559OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26561BC",
+   "ref": "26561BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26561OR",
+   "ref": "26561OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26568PM",
+   "ref": "26568PM",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26574TI",
+   "ref": "26574TI",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26584OR",
+   "ref": "26584OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26586BA",
+   "ref": "26586BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26586XT",
+   "ref": "26586XT",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26587TI",
+   "ref": "26587TI",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26591CE",
+   "ref": "26591CE",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26591TI",
+   "ref": "26591TI",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26597PT",
+   "ref": "26597PT",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26598BC",
+   "ref": "26598BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26600CR",
+   "ref": "26600CR",
+   "model": "CODE 11.59",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26603ST",
+   "ref": "26603ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26606ST",
+   "ref": "26606ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26609TI",
+   "ref": "26609TI",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26612TI",
+   "ref": "26612TI",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26613ST",
+   "ref": "26613ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26614OR",
+   "ref": "26614OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26622TI",
+   "ref": "26622TI",
+   "model": "Royal Oak Offshore",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26631IO",
+   "ref": "26631IO",
+   "model": "Royal Oak Concept",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26650FO",
+   "ref": "26650FO",
+   "model": "Royal Oak Concept",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26660ST",
+   "ref": "26660ST",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26674SG",
+   "ref": "26674SG",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26684OR",
+   "ref": "26684OR",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26715BC",
+   "ref": "26715BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26730BC",
+   "ref": "26730BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:26730OR",
+   "ref": "26730OR",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26730TI",
+   "ref": "26730TI",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26735SG",
+   "ref": "26735SG",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:26735ST",
+   "ref": "26735ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67602BC",
+   "ref": "67602BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67605BC",
+   "ref": "67605BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67610ST",
+   "ref": "67610ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67611ST",
+   "ref": "67611ST",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67630BA",
+   "ref": "67630BA",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:67630BC",
+   "ref": "67630BC",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:67650OR",
+   "ref": "67650OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67651BA",
+   "ref": "67651BA",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67652OR",
+   "ref": "67652OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67654BC",
+   "ref": "67654BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:67654OR",
+   "ref": "67654OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77228BC",
+   "ref": "77228BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77229BC",
+   "ref": "77229BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77230BC",
+   "ref": "77230BC",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77240OR",
+   "ref": "77240OR",
+   "model": "Jules Audemars",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77248BC",
+   "ref": "77248BC",
+   "model": "Millenary",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77266OR",
+   "ref": "77266OR",
+   "model": "Millenary",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77316BC",
+   "ref": "77316BC",
+   "model": "Millenary",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77321OR",
+   "ref": "77321OR",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77353BC",
+   "ref": "77353BC",
+   "model": "Royal Oak",
+   "status": "discontinued"
+  },
+  {
+   "id": "audemars-piguet:77450BA",
+   "ref": "77450BA",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:77450BC",
+   "ref": "77450BC",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:77450OR",
+   "ref": "77450OR",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:77451BC",
+   "ref": "77451BC",
+   "model": "Royal Oak",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:77605CB",
+   "ref": "77605CB",
+   "model": "Royal Oak Offshore",
+   "status": "current"
+  },
+  {
+   "id": "audemars-piguet:77605OK",
+   "ref": "77605OK",
+   "model": "Royal Oak Offshore",
+   "status": "current"
+  }
+ ]
+}

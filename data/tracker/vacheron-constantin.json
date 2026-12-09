@@ -1,0 +1,3721 @@
+{
+ "brand": "Vacheron Constantin",
+ "slug": "vacheron-constantin",
+ "source": "WatchCharts",
+ "pull_date": "2026-12-07",
+ "rows": [
+  {
+   "id": "vacheron-constantin:4520V/210A-B128",
+   "ref": "4520V/210A-B128",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 29200,
+   "market": 34466,
+   "risk_score": 50,
+   "trend_1y_pct": 13.5
+  },
+  {
+   "id": "vacheron-constantin:4600E/000A-B487",
+   "ref": "4600E/000A-B487",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 14300,
+   "market": 10818,
+   "risk_score": 52,
+   "trend_1y_pct": 1.5
+  },
+  {
+   "id": "vacheron-constantin:4600E/000A-B442",
+   "ref": "4600E/000A-B442",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 14300,
+   "market": 10675,
+   "risk_score": 39,
+   "trend_1y_pct": 14.7
+  },
+  {
+   "id": "vacheron-constantin:4200H/222A-B934",
+   "ref": "4200H/222A-B934",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 36500,
+   "market": 51856,
+   "risk_score": 70,
+   "trend_1y_pct": -3
+  },
+  {
+   "id": "vacheron-constantin:4600E/110A-B487",
+   "ref": "4600E/110A-B487",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 17700,
+   "market": 13664,
+   "risk_score": 34,
+   "trend_1y_pct": 10.3
+  },
+  {
+   "id": "vacheron-constantin:81180/000G-9117",
+   "ref": "81180/000G-9117",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 25400,
+   "market": 11479,
+   "risk_score": 62,
+   "trend_1y_pct": -5.1
+  },
+  {
+   "id": "vacheron-constantin:82172/000R-9382",
+   "ref": "82172/000R-9382",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 28400,
+   "market": 14473,
+   "risk_score": 42,
+   "trend_1y_pct": 11.1
+  },
+  {
+   "id": "vacheron-constantin:81180/000R-9159",
+   "ref": "81180/000R-9159",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 25400,
+   "market": 11920,
+   "risk_score": 54,
+   "trend_1y_pct": -2.1
+  },
+  {
+   "id": "vacheron-constantin:4520V/210A-B483",
+   "ref": "4520V/210A-B483",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 29200,
+   "market": 28609,
+   "risk_score": 48,
+   "trend_1y_pct": 15.8
+  },
+  {
+   "id": "vacheron-constantin:4600V/200A-B980",
+   "ref": "4600V/200A-B980",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 34.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 26600,
+   "market": 24049,
+   "risk_score": 67,
+   "trend_1y_pct": 6.3
+  },
+  {
+   "id": "vacheron-constantin:5520V/210A-B148",
+   "ref": "5520V/210A-B148",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 40500,
+   "market": 37830,
+   "risk_score": 60,
+   "trend_1y_pct": 14.7
+  },
+  {
+   "id": "vacheron-constantin:4200H/222J-B935",
+   "ref": "4200H/222J-B935",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": true,
+   "status": "current",
+   "material": "Yellow Gold",
+   "size_mm": 37,
+   "dial": "Champagne",
+   "dial_options": [
+    "Champagne",
+    "Yellow",
+    "Gold"
+   ],
+   "water_resistance": "50M",
+   "retail": 86500,
+   "market": 69417,
+   "risk_score": 65,
+   "trend_1y_pct": 1
+  },
+  {
+   "id": "vacheron-constantin:4600E/000R-B441",
+   "ref": "4600E/000R-B441",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 30200,
+   "market": 17207,
+   "risk_score": 46,
+   "trend_1y_pct": 0.6
+  },
+  {
+   "id": "vacheron-constantin:4400E/000A-B437",
+   "ref": "4400E/000A-B437",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 30200,
+   "market": 14746,
+   "risk_score": 51,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "vacheron-constantin:85180/000G-9230",
+   "ref": "85180/000G-9230",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 37800,
+   "market": 13860,
+   "risk_score": 51,
+   "trend_1y_pct": 3.8
+  },
+  {
+   "id": "vacheron-constantin:4000V/210A-B911",
+   "ref": "4000V/210A-B911",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 52500,
+   "market": 46561,
+   "risk_score": 53,
+   "trend_1y_pct": 8.8
+  },
+  {
+   "id": "vacheron-constantin:5520V/210A-B686",
+   "ref": "5520V/210A-B686",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": 40500,
+   "market": 34789,
+   "risk_score": 83,
+   "trend_1y_pct": -0.5
+  },
+  {
+   "id": "vacheron-constantin:7920V/210A-B334",
+   "ref": "7920V/210A-B334",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 35200,
+   "market": 40009,
+   "risk_score": 45,
+   "trend_1y_pct": 22
+  },
+  {
+   "id": "vacheron-constantin:87172/000R-9302",
+   "ref": "87172/000R-9302",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 33300,
+   "market": 14118,
+   "risk_score": 37,
+   "trend_1y_pct": 16
+  },
+  {
+   "id": "vacheron-constantin:4520V/210R-B967",
+   "ref": "4520V/210R-B967",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Green",
+   "dial_options": [
+    "Green"
+   ],
+   "water_resistance": "150M",
+   "retail": 71500,
+   "market": 61071,
+   "risk_score": 70,
+   "trend_1y_pct": 3.4
+  },
+  {
+   "id": "vacheron-constantin:85180/000R-9248",
+   "ref": "85180/000R-9248",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 37800,
+   "market": 14343,
+   "risk_score": 61,
+   "trend_1y_pct": -1.8
+  },
+  {
+   "id": "vacheron-constantin:7920V/210A-B546",
+   "ref": "7920V/210A-B546",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 35200,
+   "market": 32446,
+   "risk_score": 56,
+   "trend_1y_pct": 11.9
+  },
+  {
+   "id": "vacheron-constantin:6000V/110A-B544",
+   "ref": "6000V/110A-B544",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 129000,
+   "market": 82308,
+   "risk_score": 44,
+   "trend_1y_pct": 11.5
+  },
+  {
+   "id": "vacheron-constantin:4020T/000G-B655",
+   "ref": "4020T/000G-B655",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": true,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "30M",
+   "retail": 61500,
+   "market": 35860,
+   "risk_score": 63,
+   "trend_1y_pct": 13.4
+  },
+  {
+   "id": "vacheron-constantin:4000E/000R-B438",
+   "ref": "4000E/000R-B438",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 53000,
+   "market": 27882,
+   "risk_score": 63,
+   "trend_1y_pct": 0.9
+  },
+  {
+   "id": "vacheron-constantin:4010T/000R-B344",
+   "ref": "4010T/000R-B344",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 55000,
+   "market": 28206,
+   "risk_score": 70,
+   "trend_1y_pct": -10.7
+  },
+  {
+   "id": "vacheron-constantin:4600E/000R-B576",
+   "ref": "4600E/000R-B576",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 30200,
+   "market": 17120,
+   "risk_score": 62,
+   "trend_1y_pct": 4.5
+  },
+  {
+   "id": "vacheron-constantin:4520V/210R-B705",
+   "ref": "4520V/210R-B705",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 71500,
+   "market": 61691,
+   "risk_score": 73,
+   "trend_1y_pct": 6.5
+  },
+  {
+   "id": "vacheron-constantin:4000U/000R-B516",
+   "ref": "4000U/000R-B516",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 57500,
+   "market": 24812,
+   "risk_score": 70,
+   "trend_1y_pct": -2.3
+  },
+  {
+   "id": "vacheron-constantin:4400E/000R-B436",
+   "ref": "4400E/000R-B436",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": true,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 51500,
+   "market": 25542,
+   "risk_score": 68,
+   "trend_1y_pct": -3.6
+  },
+  {
+   "id": "vacheron-constantin:1100S/000G-B734",
+   "ref": "1100S/000G-B734",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 37200,
+   "market": 30713,
+   "risk_score": 21,
+   "trend_1y_pct": 26.5
+  },
+  {
+   "id": "vacheron-constantin:1100S/000R-B430",
+   "ref": "1100S/000R-B430",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 37200,
+   "market": 27035,
+   "risk_score": 27,
+   "trend_1y_pct": 15.5
+  },
+  {
+   "id": "vacheron-constantin:1110U/000G-B086",
+   "ref": "1110U/000G-B086",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 27000,
+   "market": 11831,
+   "risk_score": 62,
+   "trend_1y_pct": 5.5
+  },
+  {
+   "id": "vacheron-constantin:1110U/000R-B085",
+   "ref": "1110U/000R-B085",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 24500,
+   "market": 12438,
+   "risk_score": 60,
+   "trend_1y_pct": -1.4
+  },
+  {
+   "id": "vacheron-constantin:1205V/100A-B590",
+   "ref": "1205V/100A-B590",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 16500,
+   "market": 14755,
+   "risk_score": 21,
+   "trend_1y_pct": 11.2
+  },
+  {
+   "id": "vacheron-constantin:1205V/100A-B591",
+   "ref": "1205V/100A-B591",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 33,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "50M",
+   "retail": 16500,
+   "market": 13610,
+   "risk_score": 32,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "vacheron-constantin:2000V/120G-B122",
+   "ref": "2000V/120G-B122",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "50M",
+   "retail": 65600,
+   "market": 147250,
+   "risk_score": 77,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "vacheron-constantin:2300V/100A-B170",
+   "ref": "2300V/100A-B170",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 19400,
+   "market": 23490,
+   "risk_score": 38,
+   "trend_1y_pct": 3.6
+  },
+  {
+   "id": "vacheron-constantin:2305V/100A-B078",
+   "ref": "2305V/100A-B078",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink"
+   ],
+   "water_resistance": "150M",
+   "retail": 29600,
+   "market": 18292,
+   "risk_score": 60,
+   "trend_1y_pct": -6.2
+  },
+  {
+   "id": "vacheron-constantin:2305V/100A-B170",
+   "ref": "2305V/100A-B170",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 29600,
+   "market": 21830,
+   "risk_score": 39,
+   "trend_1y_pct": 10.2
+  },
+  {
+   "id": "vacheron-constantin:2305V/100R-B077",
+   "ref": "2305V/100R-B077",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Pink",
+   "dial_options": [
+    "Pink"
+   ],
+   "water_resistance": "150M",
+   "retail": 57500,
+   "market": 41219,
+   "risk_score": 54,
+   "trend_1y_pct": 3.4
+  },
+  {
+   "id": "vacheron-constantin:25155/000G-9584",
+   "ref": "25155/000G-9584",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 6417,
+   "risk_score": 28,
+   "trend_1y_pct": 15.6
+  },
+  {
+   "id": "vacheron-constantin:25155/000R-9585",
+   "ref": "25155/000R-9585",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 30,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 13000,
+   "market": 6807,
+   "risk_score": 60,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "vacheron-constantin:25530/000R-9742",
+   "ref": "25530/000R-9742",
+   "brand": "Vacheron Constantin",
+   "model": "Malte",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 28.4,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 10165,
+   "risk_score": 73,
+   "trend_1y_pct": -2.2
+  },
+  {
+   "id": "vacheron-constantin:25558/000R-B156",
+   "ref": "25558/000R-B156",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 30,
+   "dial": "Mother of pearl",
+   "dial_options": [
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 21100,
+   "market": 9225,
+   "risk_score": 70,
+   "trend_1y_pct": 3.7
+  },
+  {
+   "id": "vacheron-constantin:3110V/000A-B425",
+   "ref": "3110V/000A-B425",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": 21900,
+   "market": 17202,
+   "risk_score": 13,
+   "trend_1y_pct": 21.4
+  },
+  {
+   "id": "vacheron-constantin:3110V/000A-B426",
+   "ref": "3110V/000A-B426",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": 24100,
+   "market": 18702,
+   "risk_score": 20,
+   "trend_1y_pct": 27.7
+  },
+  {
+   "id": "vacheron-constantin:33155/000R-9588",
+   "ref": "33155/000R-9588",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 30500,
+   "market": 14379,
+   "risk_score": 74,
+   "trend_1y_pct": -5.8
+  },
+  {
+   "id": "vacheron-constantin:33222/000R-9704",
+   "ref": "33222/000R-9704",
+   "brand": "Vacheron Constantin",
+   "model": "Métiers d'Art",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Skeletonized",
+   "dial_options": [
+    "Skeletonized"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 49842,
+   "risk_score": 58,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "vacheron-constantin:4000E/000A-B439",
+   "ref": "4000E/000A-B439",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 30200,
+   "market": 16522,
+   "risk_score": 44,
+   "trend_1y_pct": 7.6
+  },
+  {
+   "id": "vacheron-constantin:4000E/000A-B548",
+   "ref": "4000E/000A-B548",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 30200,
+   "market": 16652,
+   "risk_score": 45,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "vacheron-constantin:4000E/000R-B065",
+   "ref": "4000E/000R-B065",
+   "brand": "Vacheron Constantin",
+   "model": "FiftySix",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Brown",
+   "dial_options": [
+    "Brown"
+   ],
+   "water_resistance": "30M",
+   "retail": 53000,
+   "market": 28946,
+   "risk_score": 62,
+   "trend_1y_pct": 7.5
+  },
+  {
+   "id": "vacheron-constantin:4000S/000R-B123",
+   "ref": "4000S/000R-B123",
+   "brand": "Vacheron Constantin",
+   "model": "Harmony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 37800,
+   "market": 24856,
+   "risk_score": 25,
+   "trend_1y_pct": 31.1
+  },
+  {
+   "id": "vacheron-constantin:4000U/000R-B110",
+   "ref": "4000U/000R-B110",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 57500,
+   "market": 20974,
+   "risk_score": 86,
+   "trend_1y_pct": -1
+  },
+  {
+   "id": "vacheron-constantin:4010T/000G-B740",
+   "ref": "4010T/000G-B740",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 55000,
+   "market": 25706,
+   "risk_score": 71,
+   "trend_1y_pct": 4.1
+  },
+  {
+   "id": "vacheron-constantin:4020T/000R-B654",
+   "ref": "4020T/000R-B654",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "30M",
+   "retail": 61500,
+   "market": 36534,
+   "risk_score": 63,
+   "trend_1y_pct": 9.3
+  },
+  {
+   "id": "vacheron-constantin:42005/000G-8900",
+   "ref": "42005/000G-8900",
+   "brand": "Vacheron Constantin",
+   "model": "Malte",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 22000,
+   "market": 13639,
+   "risk_score": 37,
+   "trend_1y_pct": 12.7
+  },
+  {
+   "id": "vacheron-constantin:42005/000J-8901",
+   "ref": "42005/000J-8901",
+   "brand": "Vacheron Constantin",
+   "model": "Malte",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15942,
+   "risk_score": 23,
+   "trend_1y_pct": 18
+  },
+  {
+   "id": "vacheron-constantin:42008/000G-8979",
+   "ref": "42008/000G-8979",
+   "brand": "Vacheron Constantin",
+   "model": "42008/000G-8979",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": null,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 11950,
+   "risk_score": 52,
+   "trend_1y_pct": 2.5
+  },
+  {
+   "id": "vacheron-constantin:42042/423A-8872",
+   "ref": "42042/423A-8872",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 11739,
+   "risk_score": 72,
+   "trend_1y_pct": null
+  },
+  {
+   "id": "vacheron-constantin:4300V/000R-B064",
+   "ref": "4300V/000R-B064",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": 112300,
+   "market": 59760,
+   "risk_score": 46,
+   "trend_1y_pct": 7.8
+  },
+  {
+   "id": "vacheron-constantin:4300V/000R-B509",
+   "ref": "4300V/000R-B509",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 93000,
+   "market": 79849,
+   "risk_score": 35,
+   "trend_1y_pct": 6.1
+  },
+  {
+   "id": "vacheron-constantin:4300V/120G-B945",
+   "ref": "4300V/120G-B945",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 41.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 111000,
+   "market": 88010,
+   "risk_score": 68,
+   "trend_1y_pct": 2.6
+  },
+  {
+   "id": "vacheron-constantin:4300V/120R-B064",
+   "ref": "4300V/120R-B064",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "50M",
+   "retail": 111000,
+   "market": 74632,
+   "risk_score": 41,
+   "trend_1y_pct": 6.7
+  },
+  {
+   "id": "vacheron-constantin:4300V/120R-B509",
+   "ref": "4300V/120R-B509",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": 111000,
+   "market": 99560,
+   "risk_score": 24,
+   "trend_1y_pct": 15.6
+  },
+  {
+   "id": "vacheron-constantin:4300V/120R-B547",
+   "ref": "4300V/120R-B547",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41.5,
+   "dial": "Transparent",
+   "dial_options": [
+    "Transparent",
+    "Skeletonized"
+   ],
+   "water_resistance": "50M",
+   "retail": 130000,
+   "market": 129572,
+   "risk_score": 77,
+   "trend_1y_pct": 0.1
+  },
+  {
+   "id": "vacheron-constantin:43043/000R-9592",
+   "ref": "43043/000R-9592",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 35.2,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 13144,
+   "risk_score": 59,
+   "trend_1y_pct": 8.2
+  },
+  {
+   "id": "vacheron-constantin:43075/000R-9737",
+   "ref": "43075/000R-9737",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 33800,
+   "market": 13890,
+   "risk_score": 54,
+   "trend_1y_pct": 7.2
+  },
+  {
+   "id": "vacheron-constantin:43175/000R-9687",
+   "ref": "43175/000R-9687",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 100000,
+   "market": 35199,
+   "risk_score": 81,
+   "trend_1y_pct": -7.5
+  },
+  {
+   "id": "vacheron-constantin:4500S/000A-B195",
+   "ref": "4500S/000A-B195",
+   "brand": "Vacheron Constantin",
+   "model": "Quai De L'ile",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12331,
+   "risk_score": 19,
+   "trend_1y_pct": 19.5
+  },
+  {
+   "id": "vacheron-constantin:4500S/000A-B196",
+   "ref": "4500S/000A-B196",
+   "brand": "Vacheron Constantin",
+   "model": "Quai De L'ile",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 17700,
+   "market": 12364,
+   "risk_score": 20,
+   "trend_1y_pct": 26.5
+  },
+  {
+   "id": "vacheron-constantin:4500S/000A-B364",
+   "ref": "4500S/000A-B364",
+   "brand": "Vacheron Constantin",
+   "model": "Quai De L'ile",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 12747,
+   "risk_score": 42,
+   "trend_1y_pct": 4.4
+  },
+  {
+   "id": "vacheron-constantin:4500V/000R-B127",
+   "ref": "4500V/000R-B127",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": 40400,
+   "market": 36604,
+   "risk_score": 42,
+   "trend_1y_pct": 5.2
+  },
+  {
+   "id": "vacheron-constantin:4500V/110A-B126",
+   "ref": "4500V/110A-B126",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": 25000,
+   "market": 22213,
+   "risk_score": 25,
+   "trend_1y_pct": 15.1
+  },
+  {
+   "id": "vacheron-constantin:4500V/110A-B128",
+   "ref": "4500V/110A-B128",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 25000,
+   "market": 28826,
+   "risk_score": 40,
+   "trend_1y_pct": 11.3
+  },
+  {
+   "id": "vacheron-constantin:4500V/110A-B146",
+   "ref": "4500V/110A-B146",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Bronze",
+   "dial_options": [
+    "Bronze",
+    "Brown"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 31335,
+   "risk_score": 37,
+   "trend_1y_pct": 1.3
+  },
+  {
+   "id": "vacheron-constantin:4500V/110A-B483",
+   "ref": "4500V/110A-B483",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 25000,
+   "market": 24478,
+   "risk_score": 45,
+   "trend_1y_pct": 13.4
+  },
+  {
+   "id": "vacheron-constantin:4500V/110R-B705",
+   "ref": "4500V/110R-B705",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 60500,
+   "market": 57481,
+   "risk_score": 42,
+   "trend_1y_pct": 6.9
+  },
+  {
+   "id": "vacheron-constantin:47040/000a-9008",
+   "ref": "47040/000a-9008",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 18722,
+   "risk_score": 21,
+   "trend_1y_pct": 12.6
+  },
+  {
+   "id": "vacheron-constantin:47040/000R-9666",
+   "ref": "47040/000R-9666",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 26585,
+   "risk_score": 7,
+   "trend_1y_pct": 29.7
+  },
+  {
+   "id": "vacheron-constantin:47040/B01A-9093",
+   "ref": "47040/B01A-9093",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": 12700,
+   "market": 15405,
+   "risk_score": 25,
+   "trend_1y_pct": 13.8
+  },
+  {
+   "id": "vacheron-constantin:47040/B01A-9094",
+   "ref": "47040/B01A-9094",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 12700,
+   "market": 15976,
+   "risk_score": 12,
+   "trend_1y_pct": 17.7
+  },
+  {
+   "id": "vacheron-constantin:47112/000P-8915",
+   "ref": "47112/000P-8915",
+   "brand": "Vacheron Constantin",
+   "model": "Malte",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 39,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 44771,
+   "risk_score": 67,
+   "trend_1y_pct": -2
+  },
+  {
+   "id": "vacheron-constantin:47192/000G-9504",
+   "ref": "47192/000G-9504",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 21263,
+   "risk_score": 69,
+   "trend_1y_pct": -2.8
+  },
+  {
+   "id": "vacheron-constantin:47192/000R-9352",
+   "ref": "47192/000R-9352",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 23163,
+   "risk_score": 44,
+   "trend_1y_pct": 5
+  },
+  {
+   "id": "vacheron-constantin:47200/000G-9019",
+   "ref": "47200/000G-9019",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 10160,
+   "risk_score": 41,
+   "trend_1y_pct": 4.2
+  },
+  {
+   "id": "vacheron-constantin:47200/000J-8444",
+   "ref": "47200/000J-8444",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 36,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 9701,
+   "risk_score": 40,
+   "trend_1y_pct": 5.4
+  },
+  {
+   "id": "vacheron-constantin:47245/000R-8775",
+   "ref": "47245/000R-8775",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 19300,
+   "market": 12992,
+   "risk_score": 46,
+   "trend_1y_pct": -0.1
+  },
+  {
+   "id": "vacheron-constantin:47300/000G-9064",
+   "ref": "47300/000G-9064",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35.7,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 16618,
+   "risk_score": 21,
+   "trend_1y_pct": 13.9
+  },
+  {
+   "id": "vacheron-constantin:47300/000J-9065",
+   "ref": "47300/000J-9065",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 35.7,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15190,
+   "risk_score": 42,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "vacheron-constantin:47450/000A-9039",
+   "ref": "47450/000A-9039",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 20824,
+   "risk_score": 43,
+   "trend_1y_pct": -2.5
+  },
+  {
+   "id": "vacheron-constantin:47450/000R-9404",
+   "ref": "47450/000R-9404",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 31751,
+   "risk_score": 40,
+   "trend_1y_pct": 3.5
+  },
+  {
+   "id": "vacheron-constantin:47450/000W-9511",
+   "ref": "47450/000W-9511",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 16962,
+   "risk_score": 37,
+   "trend_1y_pct": 7.4
+  },
+  {
+   "id": "vacheron-constantin:47450/B01A-9226",
+   "ref": "47450/B01A-9226",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": 18400,
+   "market": 16840,
+   "risk_score": 23,
+   "trend_1y_pct": 12.3
+  },
+  {
+   "id": "vacheron-constantin:47450/B01A-9227",
+   "ref": "47450/B01A-9227",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 17100,
+   "market": 18053,
+   "risk_score": 16,
+   "trend_1y_pct": 15.8
+  },
+  {
+   "id": "vacheron-constantin:49140/423A-8790",
+   "ref": "49140/423A-8790",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 14205,
+   "risk_score": 23,
+   "trend_1y_pct": 12
+  },
+  {
+   "id": "vacheron-constantin:49145/339A-9058",
+   "ref": "49145/339A-9058",
+   "brand": "Vacheron Constantin",
+   "model": "49145/339A-9058",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 37,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 8468,
+   "risk_score": 53,
+   "trend_1y_pct": -8.8
+  },
+  {
+   "id": "vacheron-constantin:49150/000A-9017",
+   "ref": "49150/000A-9017",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 16525,
+   "risk_score": 21,
+   "trend_1y_pct": 13.4
+  },
+  {
+   "id": "vacheron-constantin:49150/000A-9745",
+   "ref": "49150/000A-9745",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 20327,
+   "risk_score": 22,
+   "trend_1y_pct": 8.3
+  },
+  {
+   "id": "vacheron-constantin:49150/000R-9338",
+   "ref": "49150/000R-9338",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Brown"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 30505,
+   "risk_score": 42,
+   "trend_1y_pct": 6.1
+  },
+  {
+   "id": "vacheron-constantin:49150/000R-9454",
+   "ref": "49150/000R-9454",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 29168,
+   "risk_score": 43,
+   "trend_1y_pct": 2.5
+  },
+  {
+   "id": "vacheron-constantin:49150/000W-9501",
+   "ref": "49150/000W-9501",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "150M",
+   "retail": 23900,
+   "market": 18269,
+   "risk_score": 39,
+   "trend_1y_pct": 5.2
+  },
+  {
+   "id": "vacheron-constantin:49150/B01A-9095",
+   "ref": "49150/B01A-9095",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": 19700,
+   "market": 16861,
+   "risk_score": 35,
+   "trend_1y_pct": 12.6
+  },
+  {
+   "id": "vacheron-constantin:49150/B01A-9097",
+   "ref": "49150/B01A-9097",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 20300,
+   "market": 16889,
+   "risk_score": 52,
+   "trend_1y_pct": 7.9
+  },
+  {
+   "id": "vacheron-constantin:49150/B01A-9745",
+   "ref": "49150/B01A-9745",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 22100,
+   "market": 21884,
+   "risk_score": 30,
+   "trend_1y_pct": 11.8
+  },
+  {
+   "id": "vacheron-constantin:49150/B01R-9338",
+   "ref": "49150/B01R-9338",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey",
+    "Brown"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 43103,
+   "risk_score": 35,
+   "trend_1y_pct": 9.1
+  },
+  {
+   "id": "vacheron-constantin:5000H/000A-B582",
+   "ref": "5000H/000A-B582",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 53000,
+   "market": 31701,
+   "risk_score": 53,
+   "trend_1y_pct": 15.2
+  },
+  {
+   "id": "vacheron-constantin:5000H/000R-B059",
+   "ref": "5000H/000R-B059",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 38.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 72500,
+   "market": 35118,
+   "risk_score": 77,
+   "trend_1y_pct": -4.5
+  },
+  {
+   "id": "vacheron-constantin:5300S/000R-B124",
+   "ref": "5300S/000R-B124",
+   "brand": "Vacheron Constantin",
+   "model": "Harmony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 34480,
+   "risk_score": 64,
+   "trend_1y_pct": -10.4
+  },
+  {
+   "id": "vacheron-constantin:5500V/000R-B074",
+   "ref": "5500V/000R-B074",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": 54500,
+   "market": 41325,
+   "risk_score": 29,
+   "trend_1y_pct": 12.7
+  },
+  {
+   "id": "vacheron-constantin:5500V/110A-B075",
+   "ref": "5500V/110A-B075",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "150M",
+   "retail": 32400,
+   "market": 22758,
+   "risk_score": 50,
+   "trend_1y_pct": 4.5
+  },
+  {
+   "id": "vacheron-constantin:5500V/110A-B148",
+   "ref": "5500V/110A-B148",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 35600,
+   "market": 29196,
+   "risk_score": 49,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "vacheron-constantin:5500V/110A-B481",
+   "ref": "5500V/110A-B481",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 35600,
+   "market": 27144,
+   "risk_score": 48,
+   "trend_1y_pct": 7.4
+  },
+  {
+   "id": "vacheron-constantin:5500V/110A-B686",
+   "ref": "5500V/110A-B686",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": 35600,
+   "market": 33901,
+   "risk_score": 52,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "vacheron-constantin:5520V/210A-B481",
+   "ref": "5520V/210A-B481",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "current",
+   "material": "Steel",
+   "size_mm": 42.5,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 40500,
+   "market": 35272,
+   "risk_score": 83,
+   "trend_1y_pct": 4.4
+  },
+  {
+   "id": "vacheron-constantin:57260",
+   "ref": "57260",
+   "brand": "Vacheron Constantin",
+   "model": "57260",
+   "featured": false,
+   "status": "discontinued",
+   "material": null,
+   "size_mm": null,
+   "dial": null,
+   "dial_options": [],
+   "water_resistance": null,
+   "retail": null,
+   "market": 5065,
+   "risk_score": 58,
+   "trend_1y_pct": 0
+  },
+  {
+   "id": "vacheron-constantin:6000V/110R-B733",
+   "ref": "6000V/110R-B733",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "50M",
+   "retail": null,
+   "market": 123099,
+   "risk_score": 76,
+   "trend_1y_pct": -0.3
+  },
+  {
+   "id": "vacheron-constantin:7700V/110A-B129",
+   "ref": "7700V/110A-B129",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 43.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": 42200,
+   "market": 25296,
+   "risk_score": 52,
+   "trend_1y_pct": 7.2
+  },
+  {
+   "id": "vacheron-constantin:7700V/110A-B172",
+   "ref": "7700V/110A-B172",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 43.5,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 36700,
+   "market": 25086,
+   "risk_score": 37,
+   "trend_1y_pct": 18.4
+  },
+  {
+   "id": "vacheron-constantin:7810S/000G-B050",
+   "ref": "7810S/000G-B050",
+   "brand": "Vacheron Constantin",
+   "model": "Harmony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 42100,
+   "market": 19657,
+   "risk_score": 40,
+   "trend_1y_pct": 14.5
+  },
+  {
+   "id": "vacheron-constantin:7810S/000R-B051",
+   "ref": "7810S/000R-B051",
+   "brand": "Vacheron Constantin",
+   "model": "Harmony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 38300,
+   "market": 21193,
+   "risk_score": 46,
+   "trend_1y_pct": 5.7
+  },
+  {
+   "id": "vacheron-constantin:7900V/000R-B336",
+   "ref": "7900V/000R-B336",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "200M",
+   "retail": 48500,
+   "market": 39787,
+   "risk_score": 39,
+   "trend_1y_pct": 3.1
+  },
+  {
+   "id": "vacheron-constantin:7900V/110A-B333",
+   "ref": "7900V/110A-B333",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "150M",
+   "retail": 30900,
+   "market": 25912,
+   "risk_score": 29,
+   "trend_1y_pct": 14.6
+  },
+  {
+   "id": "vacheron-constantin:7900V/110A-B334",
+   "ref": "7900V/110A-B334",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": 30900,
+   "market": 31786,
+   "risk_score": 25,
+   "trend_1y_pct": 19.5
+  },
+  {
+   "id": "vacheron-constantin:7900V/110A-B546",
+   "ref": "7900V/110A-B546",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Steel",
+   "size_mm": 41,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "150M",
+   "retail": 30900,
+   "market": 28187,
+   "risk_score": 32,
+   "trend_1y_pct": 23.4
+  },
+  {
+   "id": "vacheron-constantin:7910V/000T-B922",
+   "ref": "7910V/000T-B922",
+   "brand": "Vacheron Constantin",
+   "model": "Overseas",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Titanium",
+   "size_mm": 41,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey",
+    "Blue"
+   ],
+   "water_resistance": "150M",
+   "retail": null,
+   "market": 95436,
+   "risk_score": 57,
+   "trend_1y_pct": 6.8
+  },
+  {
+   "id": "vacheron-constantin:81015/000R-B282",
+   "ref": "81015/000R-B282",
+   "brand": "Vacheron Constantin",
+   "model": "Malte",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 28.4,
+   "dial": "White",
+   "dial_options": [
+    "White",
+    "Mother of pearl"
+   ],
+   "water_resistance": "30M",
+   "retail": 24100,
+   "market": 9700,
+   "risk_score": 82,
+   "trend_1y_pct": -0.2
+  },
+  {
+   "id": "vacheron-constantin:81160/000G-9062",
+   "ref": "81160/000G-9062",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 35,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 8227,
+   "risk_score": 42,
+   "trend_1y_pct": 2.6
+  },
+  {
+   "id": "vacheron-constantin:81180/000J-9118",
+   "ref": "81180/000J-9118",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 20100,
+   "market": 12612,
+   "risk_score": 36,
+   "trend_1y_pct": 4.5
+  },
+  {
+   "id": "vacheron-constantin:81180/000P-9539",
+   "ref": "81180/000P-9539",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 40,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 28000,
+   "market": 15337,
+   "risk_score": 47,
+   "trend_1y_pct": 3.5
+  },
+  {
+   "id": "vacheron-constantin:81180/000R-9162",
+   "ref": "81180/000R-9162",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 20100,
+   "market": 11318,
+   "risk_score": 51,
+   "trend_1y_pct": -0.9
+  },
+  {
+   "id": "vacheron-constantin:81180/000R-9283",
+   "ref": "81180/000R-9283",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black"
+   ],
+   "water_resistance": "30M",
+   "retail": 20100,
+   "market": 11539,
+   "risk_score": 45,
+   "trend_1y_pct": 8.9
+  },
+  {
+   "id": "vacheron-constantin:81180/000R-B518",
+   "ref": "81180/000R-B518",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 25400,
+   "market": 13864,
+   "risk_score": 63,
+   "trend_1y_pct": -1.8
+  },
+  {
+   "id": "vacheron-constantin:81590/000R-9847",
+   "ref": "81590/000R-9847",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 33,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 29600,
+   "market": 11612,
+   "risk_score": 64,
+   "trend_1y_pct": 4.7
+  },
+  {
+   "id": "vacheron-constantin:82035/000G-B735",
+   "ref": "82035/000G-B735",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "current",
+   "material": "White Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 45000,
+   "market": 31445,
+   "risk_score": 51,
+   "trend_1y_pct": 10.9
+  },
+  {
+   "id": "vacheron-constantin:82035/000J-9964",
+   "ref": "82035/000J-9964",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 25032,
+   "risk_score": 54,
+   "trend_1y_pct": 2.3
+  },
+  {
+   "id": "vacheron-constantin:82035/000R-9359",
+   "ref": "82035/000R-9359",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 45000,
+   "market": 26505,
+   "risk_score": 18,
+   "trend_1y_pct": 18.4
+  },
+  {
+   "id": "vacheron-constantin:82172/000G-9383",
+   "ref": "82172/000G-9383",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": 21600,
+   "market": 14106,
+   "risk_score": 38,
+   "trend_1y_pct": 6.6
+  },
+  {
+   "id": "vacheron-constantin:82172/000P-9811",
+   "ref": "82172/000P-9811",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Platinum",
+   "size_mm": 38,
+   "dial": "Grey",
+   "dial_options": [
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 30100,
+   "market": 19177,
+   "risk_score": 63,
+   "trend_1y_pct": -2.1
+  },
+  {
+   "id": "vacheron-constantin:82172/000R-9412",
+   "ref": "82172/000R-9412",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 13323,
+   "risk_score": 72,
+   "trend_1y_pct": 2.1
+  },
+  {
+   "id": "vacheron-constantin:82172/000R-9888",
+   "ref": "82172/000R-9888",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne"
+   ],
+   "water_resistance": "30M",
+   "retail": 24100,
+   "market": 15965,
+   "risk_score": 83,
+   "trend_1y_pct": -12.3
+  },
+  {
+   "id": "vacheron-constantin:82172/000R-B402",
+   "ref": "82172/000R-B402",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 21600,
+   "market": 15791,
+   "risk_score": 60,
+   "trend_1y_pct": -4.7
+  },
+  {
+   "id": "vacheron-constantin:82230/000G-9962",
+   "ref": "82230/000G-9962",
+   "brand": "Vacheron Constantin",
+   "model": "Malte",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 47.61,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 31300,
+   "market": 10339,
+   "risk_score": 58,
+   "trend_1y_pct": 5.2
+  },
+  {
+   "id": "vacheron-constantin:85180/000J-9231",
+   "ref": "85180/000J-9231",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 40,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 31800,
+   "market": 15258,
+   "risk_score": 48,
+   "trend_1y_pct": 3.1
+  },
+  {
+   "id": "vacheron-constantin:85180/000R-9166",
+   "ref": "85180/000R-9166",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 27700,
+   "market": 13693,
+   "risk_score": 55,
+   "trend_1y_pct": -6.4
+  },
+  {
+   "id": "vacheron-constantin:85180/000R-B515",
+   "ref": "85180/000R-B515",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "current",
+   "material": "Rose Gold",
+   "size_mm": 40,
+   "dial": "Blue",
+   "dial_options": [
+    "Blue"
+   ],
+   "water_resistance": "30M",
+   "retail": 37800,
+   "market": 19528,
+   "risk_score": 50,
+   "trend_1y_pct": 12.1
+  },
+  {
+   "id": "vacheron-constantin:85515/CA1R-9840",
+   "ref": "85515/CA1R-9840",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "Champagne",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 24610,
+   "risk_score": 64,
+   "trend_1y_pct": 2.8
+  },
+  {
+   "id": "vacheron-constantin:86020/000G-9508",
+   "ref": "86020/000G-9508",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 15772,
+   "risk_score": 64,
+   "trend_1y_pct": 1
+  },
+  {
+   "id": "vacheron-constantin:86020/000R-9239",
+   "ref": "86020/000R-9239",
+   "brand": "Vacheron Constantin",
+   "model": "Patrimony",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 18880,
+   "risk_score": 57,
+   "trend_1y_pct": 1.9
+  },
+  {
+   "id": "vacheron-constantin:86060/000R-8985",
+   "ref": "86060/000R-8985",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White",
+    "Gold"
+   ],
+   "water_resistance": "30M",
+   "retail": 57200,
+   "market": 21214,
+   "risk_score": 66,
+   "trend_1y_pct": -3.4
+  },
+  {
+   "id": "vacheron-constantin:86060/000R-9640",
+   "ref": "86060/000R-9640",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 42.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 57985,
+   "market": 19475,
+   "risk_score": 65,
+   "trend_1y_pct": -7.4
+  },
+  {
+   "id": "vacheron-constantin:86300/000R-9826",
+   "ref": "86300/000R-9826",
+   "brand": "Vacheron Constantin",
+   "model": "Historiques",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 36.5,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": null,
+   "market": 13529,
+   "risk_score": 53,
+   "trend_1y_pct": 4.9
+  },
+  {
+   "id": "vacheron-constantin:87172/000G-9301",
+   "ref": "87172/000G-9301",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "White Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 27800,
+   "market": 12679,
+   "risk_score": 54,
+   "trend_1y_pct": 3.4
+  },
+  {
+   "id": "vacheron-constantin:87172/000J-9512",
+   "ref": "87172/000J-9512",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Yellow Gold",
+   "size_mm": 38,
+   "dial": "Silver",
+   "dial_options": [
+    "Silver",
+    "White"
+   ],
+   "water_resistance": "30M",
+   "retail": 29300,
+   "market": 14242,
+   "risk_score": 27,
+   "trend_1y_pct": 18.7
+  },
+  {
+   "id": "vacheron-constantin:87172/000R-B403",
+   "ref": "87172/000R-B403",
+   "brand": "Vacheron Constantin",
+   "model": "Traditionnelle",
+   "featured": false,
+   "status": "discontinued",
+   "material": "Rose Gold",
+   "size_mm": 38,
+   "dial": "Black",
+   "dial_options": [
+    "Black",
+    "Grey"
+   ],
+   "water_resistance": "30M",
+   "retail": 27800,
+   "market": 15215,
+   "risk_score": 49,
+   "trend_1y_pct": 9.8
+  }
+ ],
+ "unpriced": [
+  {
+   "id": "vacheron-constantin:1110U/000P-B087",
+   "ref": "1110U/000P-B087",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:1110U/000P-B306",
+   "ref": "1110U/000P-B306",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:1205F/000R-B622",
+   "ref": "1205F/000R-B622",
+   "model": "1205F/000R-B622",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:1205V/000R-B592",
+   "ref": "1205V/000R-B592",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:2300V/100A-B078",
+   "ref": "2300V/100A-B078",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:2305V/000R-B077",
+   "ref": "2305V/000R-B077",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:25558/000G-B157",
+   "ref": "25558/000G-B157",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:30130/000R-9754",
+   "ref": "30130/000R-9754",
+   "model": "Malte",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:30130/000R-B289",
+   "ref": "30130/000R-B289",
+   "model": "Malte",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:30135/000R-8973",
+   "ref": "30135/000R-8973",
+   "model": "Malte",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:3100V/000R-B359",
+   "ref": "3100V/000R-B359",
+   "model": "Historiques",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:3100V/000R-B422",
+   "ref": "3100V/000R-B422",
+   "model": "Historiques",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:33558/000G-9394",
+   "ref": "33558/000G-9394",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4000U/000G-B112",
+   "ref": "4000U/000G-B112",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4000U/000P-H003",
+   "ref": "4000U/000P-H003",
+   "model": "Patrimony",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4000U/000R-B111",
+   "ref": "4000U/000R-B111",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4010T/000P-B345",
+   "ref": "4010T/000P-B345",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4010U/000G-B330",
+   "ref": "4010U/000G-B330",
+   "model": "Patrimony",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4010U/000R-B329",
+   "ref": "4010U/000R-B329",
+   "model": "Patrimony",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4100U/000G-B181",
+   "ref": "4100U/000G-B181",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4100U/000R-B180",
+   "ref": "4100U/000R-B180",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4100U/000R-B643",
+   "ref": "4100U/000R-B643",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4100U/001G-B181",
+   "ref": "4100U/001G-B181",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4100U/001R-B180",
+   "ref": "4100U/001R-B180",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4100U/110R-B180",
+   "ref": "4100U/110R-B180",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4110U/000G-B906",
+   "ref": "4110U/000G-B906",
+   "model": "Patrimony",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4115U/000R-B907",
+   "ref": "4115U/000R-B907",
+   "model": "Patrimony",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:42008/000J-9061",
+   "ref": "42008/000J-9061",
+   "model": "42008/000J-9061",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:42100/000J-8711",
+   "ref": "42100/000J-8711",
+   "model": "Historiques",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4300V/120G-B102",
+   "ref": "4300V/120G-B102",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4300V/120G-B946",
+   "ref": "4300V/120G-B946",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:43075/000R-B404",
+   "ref": "43075/000R-B404",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:43172/000P-9236",
+   "ref": "43172/000P-9236",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:43175/000P-B190",
+   "ref": "43175/000P-B190",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:43175/000R-B343",
+   "ref": "43175/000R-B343",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:43175/000R-B519",
+   "ref": "43175/000R-B519",
+   "model": "Patrimony",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:43178/000G-9393",
+   "ref": "43178/000G-9393",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4500V/000M-B127",
+   "ref": "4500V/000M-B127",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:4600E/000R-H101",
+   "ref": "4600E/000R-H101",
+   "model": "FiftySix",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4600V/200R-B979",
+   "ref": "4600V/200R-B979",
+   "model": "Overseas",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4605F/000R-B496",
+   "ref": "4605F/000R-B496",
+   "model": "4605F/000R-B496",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4605F/110A-B495",
+   "ref": "4605F/110A-B495",
+   "model": "4605F/110A-B495",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4605F/110R-B496",
+   "ref": "4605F/110R-B496",
+   "model": "4605F/110R-B496",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4605V/200A-B971",
+   "ref": "4605V/200A-B971",
+   "model": "Overseas",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:4606F/000G-B649",
+   "ref": "4606F/000G-B649",
+   "model": "4606F/000G-B649",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:47070/000J-9086",
+   "ref": "47070/000J-9086",
+   "model": "Métiers d'Art",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:47111/000J-7522",
+   "ref": "47111/000J-7522",
+   "model": "Historiques",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:47112/000J-8913",
+   "ref": "47112/000J-8913",
+   "model": "Malte",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:47192/000B-9352",
+   "ref": "47192/000B-9352",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:47292/000P-9590",
+   "ref": "47292/000P-9590",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:47292/000R-9392",
+   "ref": "47292/000R-9392",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:47660/000G-9829",
+   "ref": "47660/000G-9829",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:49020/000W-9656",
+   "ref": "49020/000W-9656",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:49150/000M-9338",
+   "ref": "49150/000M-9338",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:49150/000W-9015",
+   "ref": "49150/000W-9015",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:49150/B01R-9454",
+   "ref": "49150/B01R-9454",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:49180/000R-9361",
+   "ref": "49180/000R-9361",
+   "model": "Malte",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:5000H/000P-B058",
+   "ref": "5000H/000P-B058",
+   "model": "Historiques",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:5000S/000R-B139",
+   "ref": "5000S/000R-B139",
+   "model": "Harmony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:5000T/000P-B048",
+   "ref": "5000T/000P-B048",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:5000T/000R-B304",
+   "ref": "5000T/000R-B304",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:5100T/000R-B623",
+   "ref": "5100T/000R-B623",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:5300S/000R-B055",
+   "ref": "5300S/000R-B055",
+   "model": "Harmony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:5500V/110R-B952",
+   "ref": "5500V/110R-B952",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:5510V/000T-B923",
+   "ref": "5510V/000T-B923",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:6000E/000R-B488",
+   "ref": "6000E/000R-B488",
+   "model": "FiftySix",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:6000T/000P-B347",
+   "ref": "6000T/000P-B347",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:6000T/000R-B346",
+   "ref": "6000T/000R-B346",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:6000V/110R-B934",
+   "ref": "6000V/110R-B934",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:6035T/000R-B634",
+   "ref": "6035T/000R-B634",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:7000M/000R-B109",
+   "ref": "7000M/000R-B109",
+   "model": "Malte",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:7700V/110A-B176",
+   "ref": "7700V/110A-B176",
+   "model": "Overseas",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:7800S/000R-B140",
+   "ref": "7800S/000R-B140",
+   "model": "Harmony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:7805S/000G-B052",
+   "ref": "7805S/000G-B052",
+   "model": "Harmony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:7805S/000R-B140",
+   "ref": "7805S/000R-B140",
+   "model": "Harmony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:7810S/000G-B142",
+   "ref": "7810S/000G-B142",
+   "model": "Harmony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:7810S/000R-B141",
+   "ref": "7810S/000R-B141",
+   "model": "Harmony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:8005F/000R-B498",
+   "ref": "8005F/000R-B498",
+   "model": "8005F/000R-B498",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:8005F/120A-B497",
+   "ref": "8005F/120A-B497",
+   "model": "8005F/120A-B497",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:81160/000R-9102",
+   "ref": "81160/000R-9102",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:81180/CB1R-9159",
+   "ref": "81180/CB1R-9159",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:81515/000G-9891",
+   "ref": "81515/000G-9891",
+   "model": "Malte",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:81515/000R-9892",
+   "ref": "81515/000R-9892",
+   "model": "Malte",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:81530/000G-9681",
+   "ref": "81530/000G-9681",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:81530/000R-9682",
+   "ref": "81530/000R-9682",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:81576/V01R-9695",
+   "ref": "81576/V01R-9695",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:81590/000G-9848",
+   "ref": "81590/000G-9848",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:82020/000G-9926",
+   "ref": "82020/000G-9926",
+   "model": "Métiers d'Art",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:82035/000P-B168",
+   "ref": "82035/000P-B168",
+   "model": "Historiques",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:82172/000R-H008",
+   "ref": "82172/000R-H008",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:82230/000G-9185",
+   "ref": "82230/000G-9185",
+   "model": "Malte",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:82230/000R-9963",
+   "ref": "82230/000R-9963",
+   "model": "Malte",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:82572/000G-9605",
+   "ref": "82572/000G-9605",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:82572/000R-9604",
+   "ref": "82572/000R-9604",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:82573/000R-9815",
+   "ref": "82573/000R-9815",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:82673/000G-9821",
+   "ref": "82673/000G-9821",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:83080/000G-9408",
+   "ref": "83080/000G-9408",
+   "model": "Malte",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:83520/000R-9909",
+   "ref": "83520/000R-9909",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:83570/000G-9916",
+   "ref": "83570/000G-9916",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:83570/000R-9915",
+   "ref": "83570/000R-9915",
+   "model": "Traditionnelle",
+   "status": "current"
+  },
+  {
+   "id": "vacheron-constantin:85180/000R-9232",
+   "ref": "85180/000R-9232",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:85290/000R-9969",
+   "ref": "85290/000R-9969",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:85290/000R-B405",
+   "ref": "85290/000R-B405",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:85515/000G-9841",
+   "ref": "85515/000G-9841",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:85515/000R-9840",
+   "ref": "85515/000R-9840",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:85520/000R-9850",
+   "ref": "85520/000R-9850",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:86020/000P-9345",
+   "ref": "86020/000P-9345",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:86020/000R-9940",
+   "ref": "86020/000R-9940",
+   "model": "Patrimony",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:86050/000R-I0P29",
+   "ref": "86050/000R-I0P29",
+   "model": "86050/000R-I0P29",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:86060/000G-8982",
+   "ref": "86060/000G-8982",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:86060/000P-9979",
+   "ref": "86060/000P-9979",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:86073/000P-B647",
+   "ref": "86073/000P-B647",
+   "model": "Métiers d'Art",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:86122/000R-9362",
+   "ref": "86122/000R-9362",
+   "model": "Historiques",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:87172/000R-B167",
+   "ref": "87172/000R-B167",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  },
+  {
+   "id": "vacheron-constantin:89000/000R-9655",
+   "ref": "89000/000R-9655",
+   "model": "Traditionnelle",
+   "status": "discontinued"
+  }
+ ]
+}
