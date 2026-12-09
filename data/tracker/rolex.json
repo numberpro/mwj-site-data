@@ -25,6 +25,9 @@
    "retail": 8950,
    "market": 9659,
    "risk_score": 44,
+   "dealer": 10728,
+   "trend_3m_pct": -4.6,
+   "trend_6m_pct": -0.7,
    "trend_1y_pct": 0.8
   },
   {
@@ -47,6 +50,9 @@
    "retail": 11650,
    "market": 13982,
    "risk_score": 31,
+   "dealer": 15441,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": 0.1,
    "trend_1y_pct": 5.6
   },
   {
@@ -66,6 +72,9 @@
    "retail": 12300,
    "market": 15879,
    "risk_score": 62,
+   "dealer": 17501,
+   "trend_3m_pct": -3.6,
+   "trend_6m_pct": -3.2,
    "trend_1y_pct": -1.6
   },
   {
@@ -86,6 +95,9 @@
    "retail": 10600,
    "market": 10605,
    "risk_score": 57,
+   "dealer": 11728,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -0.3,
    "trend_1y_pct": 1.1
   },
   {
@@ -105,6 +117,9 @@
    "retail": 11900,
    "market": 14257,
    "risk_score": 54,
+   "dealer": 15527,
+   "trend_3m_pct": -2.3,
+   "trend_6m_pct": -1,
    "trend_1y_pct": 2.2
   },
   {
@@ -124,6 +139,9 @@
    "retail": 20450,
    "market": 20508,
    "risk_score": 47,
+   "dealer": 22467,
+   "trend_3m_pct": -3,
+   "trend_6m_pct": -1.2,
    "trend_1y_pct": 2.6
   },
   {
@@ -143,6 +161,9 @@
    "retail": 11800,
    "market": 20059,
    "risk_score": 56,
+   "dealer": 21768,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 1,
    "trend_1y_pct": 4.3
   },
   {
@@ -162,6 +183,9 @@
    "retail": 19450,
    "market": 16800,
    "risk_score": 50,
+   "dealer": 18503,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": 0.9,
    "trend_1y_pct": 1.6
   },
   {
@@ -181,6 +205,9 @@
    "retail": 20050,
    "market": 18410,
    "risk_score": 53,
+   "dealer": 20556,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 1.4
   },
   {
@@ -204,6 +231,9 @@
    "retail": 8150,
    "market": 8867,
    "risk_score": 31,
+   "dealer": 9668,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 6.6
   },
   {
@@ -223,6 +253,9 @@
    "retail": 8150,
    "market": 8238,
    "risk_score": 42,
+   "dealer": 9118,
+   "trend_3m_pct": -2.3,
+   "trend_6m_pct": 0.5,
    "trend_1y_pct": 5.5
   },
   {
@@ -243,6 +276,9 @@
    "retail": 13200,
    "market": 13505,
    "risk_score": 56,
+   "dealer": 14718,
+   "trend_3m_pct": -3.8,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": -1.9
   },
   {
@@ -265,6 +301,9 @@
    "retail": 7050,
    "market": 9955,
    "risk_score": 65,
+   "dealer": 11055,
+   "trend_3m_pct": -0.6,
+   "trend_6m_pct": -1.9,
    "trend_1y_pct": 0.5
   },
   {
@@ -286,6 +325,9 @@
    "retail": 44800,
    "market": 46881,
    "risk_score": 42,
+   "dealer": 52427,
+   "trend_3m_pct": 0.3,
+   "trend_6m_pct": 2.9,
    "trend_1y_pct": 4.9
   },
   {
@@ -307,6 +349,9 @@
    "retail": 17550,
    "market": 16889,
    "risk_score": 32,
+   "dealer": 18400,
+   "trend_3m_pct": 1.5,
+   "trend_6m_pct": 1,
    "trend_1y_pct": 5.1
   },
   {
@@ -327,6 +372,9 @@
    "retail": 54200,
    "market": 52928,
    "risk_score": 33,
+   "dealer": 56374,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": 1.7,
    "trend_1y_pct": 8.9
   },
   {
@@ -347,6 +395,9 @@
    "retail": 16900,
    "market": 31644,
    "risk_score": 48,
+   "dealer": 34944,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": 0.8,
    "trend_1y_pct": 3.2
   },
   {
@@ -366,6 +417,9 @@
    "retail": 7900,
    "market": 7935,
    "risk_score": 43,
+   "dealer": 9059,
+   "trend_3m_pct": -0.2,
+   "trend_6m_pct": 1.3,
    "trend_1y_pct": 9.4
   },
   {
@@ -385,6 +439,9 @@
    "retail": 19450,
    "market": 15214,
    "risk_score": 61,
+   "dealer": 17152,
+   "trend_3m_pct": -4.1,
+   "trend_6m_pct": -4.5,
    "trend_1y_pct": -2.8
   },
   {
@@ -405,6 +462,9 @@
    "retail": 15550,
    "market": 13582,
    "risk_score": 64,
+   "dealer": 14510,
+   "trend_3m_pct": -1.4,
+   "trend_6m_pct": -2.1,
    "trend_1y_pct": -4.1
   },
   {
@@ -424,6 +484,9 @@
    "retail": 8350,
    "market": 8546,
    "risk_score": 46,
+   "dealer": 9622,
+   "trend_3m_pct": -0.3,
+   "trend_6m_pct": 1,
    "trend_1y_pct": 6.5
   },
   {
@@ -443,6 +506,9 @@
    "retail": 10050,
    "market": 12120,
    "risk_score": 43,
+   "dealer": 13278,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -2.5,
    "trend_1y_pct": 3
   },
   {
@@ -463,6 +529,9 @@
    "retail": 19750,
    "market": 15281,
    "risk_score": 54,
+   "dealer": 16907,
+   "trend_3m_pct": -3.1,
+   "trend_6m_pct": -5.8,
    "trend_1y_pct": -1
   },
   {
@@ -485,6 +554,9 @@
    "retail": 9350,
    "market": 12336,
    "risk_score": 26,
+   "dealer": 13314,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": -0.3,
    "trend_1y_pct": 8.4
   },
   {
@@ -507,6 +579,9 @@
    "retail": 17750,
    "market": 22223,
    "risk_score": 60,
+   "dealer": 23926,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -4.7,
    "trend_1y_pct": -4
   },
   {
@@ -526,6 +601,9 @@
    "retail": 14600,
    "market": 10333,
    "risk_score": 52,
+   "dealer": 11669,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 2,
    "trend_1y_pct": 6.4
   },
   {
@@ -545,6 +623,9 @@
    "retail": 53100,
    "market": 38269,
    "risk_score": 56,
+   "dealer": 42519,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": -1,
    "trend_1y_pct": 2.7
   },
   {
@@ -566,6 +647,9 @@
    "retail": 24550,
    "market": 24953,
    "risk_score": 54,
+   "dealer": 26894,
+   "trend_3m_pct": -3.5,
+   "trend_6m_pct": -0.5,
    "trend_1y_pct": 0.2
   },
   {
@@ -589,6 +673,9 @@
    "retail": 13200,
    "market": 16733,
    "risk_score": 31,
+   "dealer": 18318,
+   "trend_3m_pct": -2.8,
+   "trend_6m_pct": 3.6,
    "trend_1y_pct": 3.3
   },
   {
@@ -608,6 +695,9 @@
    "retail": 14550,
    "market": 11835,
    "risk_score": 52,
+   "dealer": 13058,
+   "trend_3m_pct": -1.4,
+   "trend_6m_pct": -0.9,
    "trend_1y_pct": 2.4
   },
   {
@@ -629,6 +719,9 @@
    "retail": 15450,
    "market": 15811,
    "risk_score": 41,
+   "dealer": 17080,
+   "trend_3m_pct": -0.4,
+   "trend_6m_pct": 0.6,
    "trend_1y_pct": 0.1
   },
   {
@@ -650,6 +743,9 @@
    "retail": 59100,
    "market": 54946,
    "risk_score": 42,
+   "dealer": 60054,
+   "trend_3m_pct": 0.5,
+   "trend_6m_pct": 2.5,
    "trend_1y_pct": 5.9
   },
   {
@@ -675,6 +771,9 @@
    "retail": 6300,
    "market": 8601,
    "risk_score": 34,
+   "dealer": 9028,
+   "trend_3m_pct": -3,
+   "trend_6m_pct": 3.5,
    "trend_1y_pct": 7
   },
   {
@@ -694,6 +793,9 @@
    "retail": 11800,
    "market": 22269,
    "risk_score": 22,
+   "dealer": 24689,
+   "trend_3m_pct": -1.1,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": 11.1
   },
   {
@@ -717,6 +819,9 @@
    "retail": 15150,
    "market": 15125,
    "risk_score": 39,
+   "dealer": 16581,
+   "trend_3m_pct": -2.6,
+   "trend_6m_pct": -3,
    "trend_1y_pct": 2.7
   },
   {
@@ -736,6 +841,9 @@
    "retail": 40000,
    "market": 27460,
    "risk_score": 46,
+   "dealer": 30953,
+   "trend_3m_pct": 1.8,
+   "trend_6m_pct": -0.6,
    "trend_1y_pct": 5.9
   },
   {
@@ -755,6 +863,9 @@
    "retail": 50800,
    "market": 44269,
    "risk_score": 53,
+   "dealer": 48821,
+   "trend_3m_pct": -2.2,
+   "trend_6m_pct": -2.4,
    "trend_1y_pct": 3.9
   },
   {
@@ -774,6 +885,9 @@
    "retail": 16050,
    "market": 22889,
    "risk_score": 72,
+   "dealer": 24497,
+   "trend_3m_pct": -5.5,
+   "trend_6m_pct": -7.7,
    "trend_1y_pct": -7.7
   },
   {
@@ -796,6 +910,9 @@
    "retail": 6400,
    "market": 7333,
    "risk_score": 45,
+   "dealer": 8013,
+   "trend_3m_pct": -5.6,
+   "trend_6m_pct": -7.5,
    "trend_1y_pct": -1.8
   },
   {
@@ -820,6 +937,9 @@
    "retail": 50400,
    "market": 50870,
    "risk_score": 27,
+   "dealer": 54937,
+   "trend_3m_pct": 0.7,
+   "trend_6m_pct": 0.2,
    "trend_1y_pct": 9.4
   },
   {
@@ -845,6 +965,9 @@
    "retail": 6750,
    "market": 10105,
    "risk_score": 28,
+   "dealer": 11507,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": 10.5,
    "trend_1y_pct": 16.4
   },
   {
@@ -864,6 +987,9 @@
    "retail": 22450,
    "market": 15257,
    "risk_score": 56,
+   "dealer": 16839,
+   "trend_3m_pct": -1.2,
+   "trend_6m_pct": -0.7,
    "trend_1y_pct": -0.5
   },
   {
@@ -883,6 +1009,9 @@
    "retail": 50900,
    "market": 37446,
    "risk_score": 60,
+   "dealer": 43156,
+   "trend_3m_pct": -5,
+   "trend_6m_pct": -4.2,
    "trend_1y_pct": -0.5
   },
   {
@@ -902,6 +1031,9 @@
    "retail": 38100,
    "market": 31823,
    "risk_score": 44,
+   "dealer": 34403,
+   "trend_3m_pct": 0.1,
+   "trend_6m_pct": -0.4,
    "trend_1y_pct": 5.8
   },
   {
@@ -923,6 +1055,9 @@
    "retail": 53450,
    "market": 41374,
    "risk_score": 46,
+   "dealer": 44816,
+   "trend_3m_pct": -1,
+   "trend_6m_pct": -2.5,
    "trend_1y_pct": 5.3
   },
   {
@@ -945,6 +1080,9 @@
    "retail": 13650,
    "market": 16382,
    "risk_score": 27,
+   "dealer": 17749,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": 2.5,
    "trend_1y_pct": 6.8
   },
   {
@@ -964,6 +1102,9 @@
    "retail": 52100,
    "market": 34387,
    "risk_score": 60,
+   "dealer": 37901,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": 0.5,
    "trend_1y_pct": 0.8
   },
   {
@@ -985,6 +1126,9 @@
    "retail": 54200,
    "market": 45193,
    "risk_score": 33,
+   "dealer": 48796,
+   "trend_3m_pct": 2.1,
+   "trend_6m_pct": 3.4,
    "trend_1y_pct": 8.5
   },
   {
@@ -1007,6 +1151,9 @@
    "retail": 7700,
    "market": 8421,
    "risk_score": 36,
+   "dealer": 9132,
+   "trend_3m_pct": -4.9,
+   "trend_6m_pct": -6.3,
    "trend_1y_pct": 5.4
   },
   {
@@ -1026,6 +1173,9 @@
    "retail": 11800,
    "market": 17070,
    "risk_score": 41,
+   "dealer": 18632,
+   "trend_3m_pct": -4,
+   "trend_6m_pct": -1.3,
    "trend_1y_pct": 3.3
   },
   {
@@ -1047,6 +1197,9 @@
    "retail": 59100,
    "market": 51742,
    "risk_score": 44,
+   "dealer": 54282,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": 3.7,
    "trend_1y_pct": 9.2
   },
   {
@@ -1066,6 +1219,9 @@
    "retail": 12500,
    "market": 11645,
    "risk_score": 54,
+   "dealer": 12780,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": -4.2,
    "trend_1y_pct": -1.4
   },
   {
@@ -1085,6 +1241,9 @@
    "retail": 37700,
    "market": 26555,
    "risk_score": 60,
+   "dealer": 31211,
+   "trend_3m_pct": -6.1,
+   "trend_6m_pct": -5.3,
    "trend_1y_pct": -3.3
   },
   {
@@ -1109,6 +1268,9 @@
    "retail": 21800,
    "market": 22337,
    "risk_score": 43,
+   "dealer": 25365,
+   "trend_3m_pct": 1.8,
+   "trend_6m_pct": 3.7,
    "trend_1y_pct": 0.5
   },
   {
@@ -1130,6 +1292,9 @@
    "retail": 9150,
    "market": 10603,
    "risk_score": 34,
+   "dealer": 11316,
+   "trend_3m_pct": 1.6,
+   "trend_6m_pct": 2.7,
    "trend_1y_pct": 4.1
   },
   {
@@ -1152,6 +1317,9 @@
    "retail": 6200,
    "market": 7083,
    "risk_score": 32,
+   "dealer": 7892,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": 6.2,
    "trend_1y_pct": 6.5
   },
   {
@@ -1171,6 +1339,9 @@
    "retail": 15350,
    "market": 17740,
    "risk_score": 77,
+   "dealer": 19495,
+   "trend_3m_pct": -8.3,
+   "trend_6m_pct": -12.6,
    "trend_1y_pct": -28.7
   },
   {
@@ -1194,6 +1365,9 @@
    "retail": 12650,
    "market": 14349,
    "risk_score": 35,
+   "dealer": 15626,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": 1.9,
    "trend_1y_pct": 2.7
   },
   {
@@ -1215,6 +1389,9 @@
    "retail": 63700,
    "market": 56768,
    "risk_score": 70,
+   "dealer": 60739,
+   "trend_3m_pct": -10.6,
+   "trend_6m_pct": -10.6,
    "trend_1y_pct": -7
   },
   {
@@ -1238,6 +1415,9 @@
    "retail": 9900,
    "market": 12222,
    "risk_score": 38,
+   "dealer": 13334,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -0.5,
    "trend_1y_pct": 2.1
   },
   {
@@ -1259,6 +1439,9 @@
    "retail": 12350,
    "market": 13759,
    "risk_score": 35,
+   "dealer": 14853,
+   "trend_3m_pct": -2.3,
+   "trend_6m_pct": 3,
    "trend_1y_pct": 8.4
   },
   {
@@ -1280,6 +1463,9 @@
    "retail": 17450,
    "market": 13950,
    "risk_score": 51,
+   "dealer": 15661,
+   "trend_3m_pct": 4.6,
+   "trend_6m_pct": 5.7,
    "trend_1y_pct": 5
   },
   {
@@ -1300,6 +1486,9 @@
    "retail": 44800,
    "market": 49702,
    "risk_score": 30,
+   "dealer": 50851,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": 5,
    "trend_1y_pct": 8.7
   },
   {
@@ -1321,6 +1510,9 @@
    "retail": 24050,
    "market": 21510,
    "risk_score": 49,
+   "dealer": 23597,
+   "trend_3m_pct": -0.4,
+   "trend_6m_pct": -1,
    "trend_1y_pct": 0.7
   },
   {
@@ -1344,6 +1536,9 @@
    "retail": 18050,
    "market": 18294,
    "risk_score": 55,
+   "dealer": 20397,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -8.1,
    "trend_1y_pct": -1.2
   },
   {
@@ -1366,6 +1561,9 @@
    "retail": 7600,
    "market": 7196,
    "risk_score": 39,
+   "dealer": 8393,
+   "trend_3m_pct": 7.9,
+   "trend_6m_pct": 9,
    "trend_1y_pct": 14.8
   },
   {
@@ -1387,6 +1585,9 @@
    "retail": 50700,
    "market": 52345,
    "risk_score": 33,
+   "dealer": 55472,
+   "trend_3m_pct": 1.9,
+   "trend_6m_pct": -2.5,
    "trend_1y_pct": 10
   },
   {
@@ -1406,6 +1607,9 @@
    "retail": 84600,
    "market": 115814,
    "risk_score": 52,
+   "dealer": 127111,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 1.8
   },
   {
@@ -1429,6 +1633,9 @@
    "retail": 16900,
    "market": 15062,
    "risk_score": 46,
+   "dealer": 16972,
+   "trend_3m_pct": -2.2,
+   "trend_6m_pct": -1.4,
    "trend_1y_pct": 1.6
   },
   {
@@ -1452,6 +1659,9 @@
    "retail": 23500,
    "market": 21838,
    "risk_score": 38,
+   "dealer": 24326,
+   "trend_3m_pct": -5.7,
+   "trend_6m_pct": -7.4,
    "trend_1y_pct": 3.3
   },
   {
@@ -1476,6 +1686,9 @@
    "retail": 23900,
    "market": 22440,
    "risk_score": 24,
+   "dealer": 25045,
+   "trend_3m_pct": 0.8,
+   "trend_6m_pct": 2.2,
    "trend_1y_pct": 11.6
   },
   {
@@ -1496,6 +1709,9 @@
    "retail": 17750,
    "market": 14154,
    "risk_score": 62,
+   "dealer": 14950,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -5.6,
    "trend_1y_pct": -3.9
   },
   {
@@ -1518,6 +1734,9 @@
    "retail": 20000,
    "market": 20724,
    "risk_score": 41,
+   "dealer": 22647,
+   "trend_3m_pct": 4.7,
+   "trend_6m_pct": 4.4,
    "trend_1y_pct": 2.3
   },
   {
@@ -1537,6 +1756,9 @@
    "retail": 11350,
    "market": 13281,
    "risk_score": 46,
+   "dealer": 14532,
+   "trend_3m_pct": -3,
+   "trend_6m_pct": -1.4,
    "trend_1y_pct": 1.9
   },
   {
@@ -1559,6 +1781,9 @@
    "retail": 55200,
    "market": 69558,
    "risk_score": 20,
+   "dealer": 72309,
+   "trend_3m_pct": 3.1,
+   "trend_6m_pct": 5.2,
    "trend_1y_pct": 21.2
   },
   {
@@ -1579,6 +1804,9 @@
    "retail": 28850,
    "market": 28954,
    "risk_score": 33,
+   "dealer": 29338,
+   "trend_3m_pct": -4.5,
+   "trend_6m_pct": 6.5,
    "trend_1y_pct": 13.9
   },
   {
@@ -1601,6 +1829,9 @@
    "retail": 17150,
    "market": 19385,
    "risk_score": 29,
+   "dealer": 21525,
+   "trend_3m_pct": -0.8,
+   "trend_6m_pct": 0.1,
    "trend_1y_pct": 7.7
   },
   {
@@ -1620,6 +1851,9 @@
    "retail": 33600,
    "market": 36328,
    "risk_score": 84,
+   "dealer": 41664,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -9.3,
    "trend_1y_pct": -19.6
   },
   {
@@ -1641,6 +1875,9 @@
    "retail": 121700,
    "market": 109902,
    "risk_score": 54,
+   "dealer": 120513,
+   "trend_3m_pct": -3.2,
+   "trend_6m_pct": -4.6,
    "trend_1y_pct": -1.9
   },
   {
@@ -1662,6 +1899,9 @@
    "retail": 39400,
    "market": 39933,
    "risk_score": 26,
+   "dealer": 44103,
+   "trend_3m_pct": -3,
+   "trend_6m_pct": -1.3,
    "trend_1y_pct": 9.3
   },
   {
@@ -1681,6 +1921,9 @@
    "retail": 32500,
    "market": 22956,
    "risk_score": 48,
+   "dealer": 25890,
+   "trend_3m_pct": 1.2,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 3.6
   },
   {
@@ -1704,6 +1947,9 @@
    "retail": 16800,
    "market": 12377,
    "risk_score": 54,
+   "dealer": 14540,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": 2.6,
    "trend_1y_pct": 2.6
   },
   {
@@ -1726,6 +1972,9 @@
    "retail": 49600,
    "market": 47365,
    "risk_score": 37,
+   "dealer": 50766,
+   "trend_3m_pct": -3,
+   "trend_6m_pct": -4.6,
    "trend_1y_pct": 5.1
   },
   {
@@ -1745,6 +1994,9 @@
    "retail": 49400,
    "market": 47436,
    "risk_score": 86,
+   "dealer": 52707,
+   "trend_3m_pct": -1.4,
+   "trend_6m_pct": -2.3,
    "trend_1y_pct": -8.6
   },
   {
@@ -1764,6 +2016,9 @@
    "retail": 54700,
    "market": 46351,
    "risk_score": 81,
+   "dealer": 49080,
+   "trend_3m_pct": -0.6,
+   "trend_6m_pct": -3.6,
    "trend_1y_pct": -6.1
   },
   {
@@ -1784,6 +2039,9 @@
    "retail": 30300,
    "market": 22298,
    "risk_score": 83,
+   "dealer": 24116,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": -5.5,
    "trend_1y_pct": -8.3
   },
   {
@@ -1807,6 +2065,9 @@
    "retail": 13550,
    "market": 12508,
    "risk_score": 49,
+   "dealer": 15714,
+   "trend_3m_pct": 4.7,
+   "trend_6m_pct": 6.2,
    "trend_1y_pct": 0.6
   },
   {
@@ -1826,6 +2087,9 @@
    "retail": 16450,
    "market": 22486,
    "risk_score": 74,
+   "dealer": 24281,
+   "trend_3m_pct": -10.2,
+   "trend_6m_pct": -17.2,
    "trend_1y_pct": -30.1
   },
   {
@@ -1847,6 +2111,9 @@
    "retail": 54500,
    "market": 47989,
    "risk_score": 33,
+   "dealer": 55028,
+   "trend_3m_pct": 1.6,
+   "trend_6m_pct": 6.6,
    "trend_1y_pct": 16.8
   },
   {
@@ -1867,6 +2134,9 @@
    "retail": 53450,
    "market": 37478,
    "risk_score": 72,
+   "dealer": 40871,
+   "trend_3m_pct": -1.8,
+   "trend_6m_pct": -7.2,
    "trend_1y_pct": -5.6
   },
   {
@@ -1886,6 +2156,9 @@
    "retail": 29100,
    "market": 36297,
    "risk_score": 68,
+   "dealer": 40005,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": -7,
    "trend_1y_pct": -8.5
   },
   {
@@ -1909,6 +2182,9 @@
    "retail": 17400,
    "market": 17395,
    "risk_score": 33,
+   "dealer": 19029,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -3.2,
    "trend_1y_pct": 10.3
   },
   {
@@ -1931,6 +2207,9 @@
    "retail": 15350,
    "market": 12625,
    "risk_score": 47,
+   "dealer": 15026,
+   "trend_3m_pct": -3.1,
+   "trend_6m_pct": -0.9,
    "trend_1y_pct": 6.8
   },
   {
@@ -1953,6 +2232,9 @@
    "retail": 12950,
    "market": 15918,
    "risk_score": 30,
+   "dealer": 17258,
+   "trend_3m_pct": 4.1,
+   "trend_6m_pct": 12.4,
    "trend_1y_pct": 9.6
   },
   {
@@ -1973,6 +2255,9 @@
    "retail": 68800,
    "market": 76890,
    "risk_score": 58,
+   "dealer": 86778,
+   "trend_3m_pct": 3.7,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 1.2
   },
   {
@@ -1994,6 +2279,9 @@
    "retail": 42700,
    "market": 62845,
    "risk_score": 36,
+   "dealer": 66576,
+   "trend_3m_pct": 11.2,
+   "trend_6m_pct": 15.6,
    "trend_1y_pct": 2.3
   },
   {
@@ -2017,6 +2305,9 @@
    "retail": 21450,
    "market": 23991,
    "risk_score": 34,
+   "dealer": 25662,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 2.1,
    "trend_1y_pct": 6.9
   },
   {
@@ -2037,6 +2328,9 @@
    "retail": 34100,
    "market": 26465,
    "risk_score": 33,
+   "dealer": 33777,
+   "trend_3m_pct": 14.2,
+   "trend_6m_pct": 22,
    "trend_1y_pct": 20.8
   },
   {
@@ -2058,6 +2352,9 @@
    "retail": 45900,
    "market": 47763,
    "risk_score": 37,
+   "dealer": 52546,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0.4,
    "trend_1y_pct": 6.2
   },
   {
@@ -2081,6 +2378,9 @@
    "retail": 16450,
    "market": 16341,
    "risk_score": 29,
+   "dealer": 18410,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 0.3,
    "trend_1y_pct": 10.8
   },
   {
@@ -2104,6 +2404,9 @@
    "retail": 49600,
    "market": 38737,
    "risk_score": 58,
+   "dealer": 46007,
+   "trend_3m_pct": -2.2,
+   "trend_6m_pct": 7.5,
    "trend_1y_pct": -1.7
   },
   {
@@ -2127,6 +2430,9 @@
    "retail": 15050,
    "market": 12586,
    "risk_score": 37,
+   "dealer": 14227,
+   "trend_3m_pct": -3.3,
+   "trend_6m_pct": 2.4,
    "trend_1y_pct": 7.1
   },
   {
@@ -2149,6 +2455,9 @@
    "retail": 73100,
    "market": 62790,
    "risk_score": 44,
+   "dealer": 69983,
+   "trend_3m_pct": -11.8,
+   "trend_6m_pct": 1,
    "trend_1y_pct": 0.6
   },
   {
@@ -2171,6 +2480,9 @@
    "retail": 51400,
    "market": 42791,
    "risk_score": 47,
+   "dealer": 44092,
+   "trend_3m_pct": 1.5,
+   "trend_6m_pct": -3.2,
    "trend_1y_pct": -2.3
   },
   {
@@ -2193,6 +2505,9 @@
    "retail": 60100,
    "market": 54715,
    "risk_score": 59,
+   "dealer": 56559,
+   "trend_3m_pct": -11.5,
+   "trend_6m_pct": -12.9,
    "trend_1y_pct": -5.7
   },
   {
@@ -2214,6 +2529,9 @@
    "retail": 69000,
    "market": 63035,
    "risk_score": 64,
+   "dealer": 67199,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -0.1,
    "trend_1y_pct": -8.5
   },
   {
@@ -2235,6 +2553,9 @@
    "retail": 65400,
    "market": 62201,
    "risk_score": 62,
+   "dealer": 70571,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -2.8,
    "trend_1y_pct": -11
   },
   {
@@ -2254,6 +2575,9 @@
    "retail": 64100,
    "market": 62792,
    "risk_score": 54,
+   "dealer": 68126,
+   "trend_3m_pct": 1,
+   "trend_6m_pct": 8.9,
    "trend_1y_pct": 5.4
   },
   {
@@ -2273,6 +2597,9 @@
    "retail": 54100,
    "market": 57508,
    "risk_score": 78,
+   "dealer": 62050,
+   "trend_3m_pct": 1.6,
+   "trend_6m_pct": -1,
    "trend_1y_pct": -2.1
   },
   {
@@ -2295,6 +2622,9 @@
    "retail": 50200,
    "market": 34403,
    "risk_score": 66,
+   "dealer": 42565,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0.7,
    "trend_1y_pct": 1.5
   },
   {
@@ -2314,6 +2644,9 @@
    "retail": 50900,
    "market": 37872,
    "risk_score": 52,
+   "dealer": 42456,
+   "trend_3m_pct": -1.8,
+   "trend_6m_pct": -0.9,
    "trend_1y_pct": 4.9
   },
   {
@@ -2335,6 +2668,9 @@
    "retail": 98000,
    "market": 86944,
    "risk_score": 75,
+   "dealer": 96112,
+   "trend_3m_pct": 1,
+   "trend_6m_pct": 2.1,
    "trend_1y_pct": -3.4
   },
   {
@@ -2354,6 +2690,9 @@
    "retail": 80450,
    "market": 73111,
    "risk_score": 96,
+   "dealer": 82050,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -2.5,
    "trend_1y_pct": -8.7
   },
   {
@@ -2373,6 +2712,9 @@
    "retail": 68100,
    "market": 59682,
    "risk_score": 74,
+   "dealer": 65570,
+   "trend_3m_pct": 0.1,
+   "trend_6m_pct": 2.1,
    "trend_1y_pct": 0.9
   },
   {
@@ -2392,6 +2734,9 @@
    "retail": 91650,
    "market": 81029,
    "risk_score": 92,
+   "dealer": 90195,
+   "trend_3m_pct": -4.2,
+   "trend_6m_pct": -4.1,
    "trend_1y_pct": -2.8
   },
   {
@@ -2412,6 +2757,9 @@
    "retail": 76900,
    "market": 63651,
    "risk_score": 64,
+   "dealer": 73688,
+   "trend_3m_pct": -5.7,
+   "trend_6m_pct": -8.8,
    "trend_1y_pct": -8.6
   },
   {
@@ -2434,6 +2782,9 @@
    "retail": 37300,
    "market": 29986,
    "risk_score": 25,
+   "dealer": 36988,
+   "trend_3m_pct": -0.3,
+   "trend_6m_pct": -4.1,
    "trend_1y_pct": 18.7
   },
   {
@@ -2457,6 +2808,9 @@
    "retail": 13100,
    "market": 14721,
    "risk_score": 34,
+   "dealer": 15905,
+   "trend_3m_pct": -2.3,
+   "trend_6m_pct": -1,
    "trend_1y_pct": 10.1
   },
   {
@@ -2480,6 +2834,9 @@
    "retail": 42900,
    "market": 37362,
    "risk_score": 25,
+   "dealer": 42337,
+   "trend_3m_pct": 0.7,
+   "trend_6m_pct": 4.3,
    "trend_1y_pct": 17
   },
   {
@@ -2501,6 +2858,9 @@
    "retail": 58000,
    "market": 45487,
    "risk_score": 47,
+   "dealer": 55158,
+   "trend_3m_pct": 2.5,
+   "trend_6m_pct": 5,
    "trend_1y_pct": 3.8
   },
   {
@@ -2524,6 +2884,9 @@
    "retail": 69000,
    "market": 66659,
    "risk_score": 54,
+   "dealer": 77771,
+   "trend_3m_pct": -0.2,
+   "trend_6m_pct": -7.5,
    "trend_1y_pct": -2.6
   },
   {
@@ -2546,6 +2909,9 @@
    "retail": 112100,
    "market": 98144,
    "risk_score": 53,
+   "dealer": 98182,
+   "trend_3m_pct": 3.2,
+   "trend_6m_pct": 3.2,
    "trend_1y_pct": 2.9
   },
   {
@@ -2568,6 +2934,9 @@
    "retail": 58000,
    "market": 46918,
    "risk_score": 37,
+   "dealer": 53086,
+   "trend_3m_pct": 21.6,
+   "trend_6m_pct": 27.7,
    "trend_1y_pct": 30
   },
   {
@@ -2589,6 +2958,9 @@
    "retail": 12200,
    "market": 9605,
    "risk_score": 51,
+   "dealer": 11234,
+   "trend_3m_pct": 1.9,
+   "trend_6m_pct": 7.2,
    "trend_1y_pct": 4.8
   },
   {
@@ -2610,6 +2982,9 @@
    "retail": 12550,
    "market": 10582,
    "risk_score": 33,
+   "dealer": 12241,
+   "trend_3m_pct": -1.9,
+   "trend_6m_pct": 5.9,
    "trend_1y_pct": 7.1
   },
   {
@@ -2630,6 +3005,9 @@
    "retail": 47000,
    "market": 37669,
    "risk_score": 29,
+   "dealer": 43612,
+   "trend_3m_pct": 1.1,
+   "trend_6m_pct": 4.3,
    "trend_1y_pct": 17.2
   },
   {
@@ -2653,6 +3031,9 @@
    "retail": 17050,
    "market": 16303,
    "risk_score": 47,
+   "dealer": 20448,
+   "trend_3m_pct": 1.7,
+   "trend_6m_pct": 3.4,
    "trend_1y_pct": 4.1
   },
   {
@@ -2675,6 +3056,9 @@
    "retail": 19500,
    "market": 17107,
    "risk_score": 43,
+   "dealer": 20712,
+   "trend_3m_pct": -5.3,
+   "trend_6m_pct": -1.2,
    "trend_1y_pct": -0.7
   },
   {
@@ -2697,6 +3081,9 @@
    "retail": 76900,
    "market": 60717,
    "risk_score": 60,
+   "dealer": 67580,
+   "trend_3m_pct": -5.9,
+   "trend_6m_pct": -2,
    "trend_1y_pct": -3.8
   },
   {
@@ -2716,6 +3103,9 @@
    "retail": null,
    "market": 2855,
    "risk_score": 71,
+   "dealer": 3504,
+   "trend_3m_pct": -16.8,
+   "trend_6m_pct": -20.4,
    "trend_1y_pct": -13.4
   },
   {
@@ -2735,6 +3125,9 @@
    "retail": null,
    "market": 3669,
    "risk_score": 26,
+   "dealer": 4023,
+   "trend_3m_pct": -1.4,
+   "trend_6m_pct": 13.2,
    "trend_1y_pct": 20.8
   },
   {
@@ -2757,6 +3150,9 @@
    "retail": null,
    "market": 5327,
    "risk_score": 17,
+   "dealer": 5642,
+   "trend_3m_pct": 14.4,
+   "trend_6m_pct": 6.4,
    "trend_1y_pct": 23.3
   },
   {
@@ -2776,6 +3172,9 @@
    "retail": null,
    "market": 3203,
    "risk_score": 49,
+   "dealer": 3815,
+   "trend_3m_pct": -7,
+   "trend_6m_pct": -9.3,
    "trend_1y_pct": 4.3
   },
   {
@@ -2797,6 +3196,9 @@
    "retail": null,
    "market": 3423,
    "risk_score": 71,
+   "dealer": 4066,
+   "trend_3m_pct": -13.2,
+   "trend_6m_pct": -12.2,
    "trend_1y_pct": -7.7
   },
   {
@@ -2816,6 +3218,9 @@
    "retail": 3700,
    "market": 16710,
    "risk_score": 67,
+   "dealer": 19941,
+   "trend_3m_pct": 1.2,
+   "trend_6m_pct": -14.4,
    "trend_1y_pct": -1.8
   },
   {
@@ -2836,6 +3241,9 @@
    "retail": null,
    "market": 4482,
    "risk_score": 57,
+   "dealer": 5299,
+   "trend_3m_pct": -14.8,
+   "trend_6m_pct": -7.6,
    "trend_1y_pct": -10.3
   },
   {
@@ -2856,6 +3264,9 @@
    "retail": null,
    "market": 27806,
    "risk_score": 53,
+   "dealer": 32256,
+   "trend_3m_pct": 3.6,
+   "trend_6m_pct": 5.3,
    "trend_1y_pct": -0.3
   },
   {
@@ -2877,6 +3288,9 @@
    "retail": null,
    "market": 3550,
    "risk_score": 44,
+   "dealer": 4119,
+   "trend_3m_pct": -2.6,
+   "trend_6m_pct": -4.9,
    "trend_1y_pct": 1.9
   },
   {
@@ -2896,6 +3310,9 @@
    "retail": 7900,
    "market": 10579,
    "risk_score": 36,
+   "dealer": 11806,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 0.4,
    "trend_1y_pct": 5.2
   },
   {
@@ -2920,6 +3337,9 @@
    "retail": 5050,
    "market": 5894,
    "risk_score": 34,
+   "dealer": 6837,
+   "trend_3m_pct": 0.6,
+   "trend_6m_pct": 2.6,
    "trend_1y_pct": 4
   },
   {
@@ -2941,6 +3361,9 @@
    "retail": 6400,
    "market": 5409,
    "risk_score": 48,
+   "dealer": 6087,
+   "trend_3m_pct": -5.6,
+   "trend_6m_pct": -10.2,
    "trend_1y_pct": -11.5
   },
   {
@@ -2963,6 +3386,9 @@
    "retail": 7900,
    "market": 6006,
    "risk_score": 33,
+   "dealer": 7218,
+   "trend_3m_pct": -2.6,
+   "trend_6m_pct": 4.1,
    "trend_1y_pct": 8.5
   },
   {
@@ -2982,6 +3408,9 @@
    "retail": 5050,
    "market": 6421,
    "risk_score": 33,
+   "dealer": 7286,
+   "trend_3m_pct": -4,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 5.3
   },
   {
@@ -3005,6 +3434,9 @@
    "retail": 6000,
    "market": 7964,
    "risk_score": 35,
+   "dealer": 8950,
+   "trend_3m_pct": 1,
+   "trend_6m_pct": 2.8,
    "trend_1y_pct": 4.9
   },
   {
@@ -3027,6 +3459,9 @@
    "retail": 7300,
    "market": 6273,
    "risk_score": 34,
+   "dealer": 7141,
+   "trend_3m_pct": -6.1,
+   "trend_6m_pct": 2.7,
    "trend_1y_pct": 4
   },
   {
@@ -3049,6 +3484,9 @@
    "retail": 7800,
    "market": 5995,
    "risk_score": 37,
+   "dealer": 6845,
+   "trend_3m_pct": -6.8,
+   "trend_6m_pct": -1.6,
    "trend_1y_pct": 8.4
   },
   {
@@ -3072,6 +3510,9 @@
    "retail": 8600,
    "market": 7066,
    "risk_score": 54,
+   "dealer": 8304,
+   "trend_3m_pct": 2.1,
+   "trend_6m_pct": -6.1,
    "trend_1y_pct": 0.9
   },
   {
@@ -3095,6 +3536,9 @@
    "retail": 6000,
    "market": 6627,
    "risk_score": 23,
+   "dealer": 7553,
+   "trend_3m_pct": -1.6,
+   "trend_6m_pct": 0.2,
    "trend_1y_pct": 7.8
   },
   {
@@ -3116,6 +3560,9 @@
    "retail": 8300,
    "market": 6942,
    "risk_score": 27,
+   "dealer": 7878,
+   "trend_3m_pct": 1,
+   "trend_6m_pct": -1.6,
    "trend_1y_pct": 11.3
   },
   {
@@ -3137,6 +3584,9 @@
    "retail": 25300,
    "market": 20038,
    "risk_score": 17,
+   "dealer": 21055,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": 3.7,
    "trend_1y_pct": 14.8
   },
   {
@@ -3158,6 +3608,9 @@
    "retail": 23800,
    "market": 14549,
    "risk_score": 50,
+   "dealer": 17787,
+   "trend_3m_pct": -3.2,
+   "trend_6m_pct": -6.3,
    "trend_1y_pct": -1.2
   },
   {
@@ -3181,6 +3634,9 @@
    "retail": 18200,
    "market": 14004,
    "risk_score": 39,
+   "dealer": 16085,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": -1.6,
    "trend_1y_pct": 6.8
   },
   {
@@ -3200,6 +3656,9 @@
    "retail": 41400,
    "market": 23327,
    "risk_score": 35,
+   "dealer": 27064,
+   "trend_3m_pct": -1.3,
+   "trend_6m_pct": -0.9,
    "trend_1y_pct": 3.5
   },
   {
@@ -3222,6 +3681,9 @@
    "retail": 42300,
    "market": 21865,
    "risk_score": 22,
+   "dealer": 23137,
+   "trend_3m_pct": 0.2,
+   "trend_6m_pct": 3.9,
    "trend_1y_pct": 9.5
   },
   {
@@ -3244,6 +3706,9 @@
    "retail": 42100,
    "market": 19025,
    "risk_score": 58,
+   "dealer": 22810,
+   "trend_3m_pct": -7.8,
+   "trend_6m_pct": -8.3,
    "trend_1y_pct": -13.1
   },
   {
@@ -3264,6 +3729,9 @@
    "retail": 107000,
    "market": 47059,
    "risk_score": 50,
+   "dealer": 51772,
+   "trend_3m_pct": 0.6,
+   "trend_6m_pct": 0.6,
    "trend_1y_pct": -0.7
   },
   {
@@ -3286,6 +3754,9 @@
    "retail": 7350,
    "market": 6675,
    "risk_score": 46,
+   "dealer": 7625,
+   "trend_3m_pct": -5.6,
+   "trend_6m_pct": -5.1,
    "trend_1y_pct": -3.4
   },
   {
@@ -3307,6 +3778,9 @@
    "retail": 12000,
    "market": 9186,
    "risk_score": 70,
+   "dealer": 11120,
+   "trend_3m_pct": -1.3,
+   "trend_6m_pct": -3.4,
    "trend_1y_pct": -3
   },
   {
@@ -3331,6 +3805,9 @@
    "retail": 12000,
    "market": 8522,
    "risk_score": 57,
+   "dealer": 10401,
+   "trend_3m_pct": -0.9,
+   "trend_6m_pct": 0.3,
    "trend_1y_pct": -0.7
   },
   {
@@ -3352,6 +3829,9 @@
    "retail": 33400,
    "market": 17569,
    "risk_score": 58,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -3374,6 +3854,9 @@
    "retail": 13250,
    "market": 10068,
    "risk_score": 43,
+   "dealer": 11504,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": -2.3,
    "trend_1y_pct": -0.8
   },
   {
@@ -3396,6 +3879,9 @@
    "retail": 7950,
    "market": 8822,
    "risk_score": 40,
+   "dealer": 9867,
+   "trend_3m_pct": -1.6,
+   "trend_6m_pct": -2,
    "trend_1y_pct": 1.2
   },
   {
@@ -3417,6 +3903,9 @@
    "retail": 34700,
    "market": 27767,
    "risk_score": 15,
+   "dealer": 32236,
+   "trend_3m_pct": 11.1,
+   "trend_6m_pct": 17.2,
    "trend_1y_pct": 20.3
   },
   {
@@ -3439,6 +3928,9 @@
    "retail": 19900,
    "market": 14668,
    "risk_score": 50,
+   "dealer": 16352,
+   "trend_3m_pct": 2.2,
+   "trend_6m_pct": 4.8,
    "trend_1y_pct": 1.3
   },
   {
@@ -3461,6 +3953,9 @@
    "retail": 15700,
    "market": 12450,
    "risk_score": 63,
+   "dealer": 14434,
+   "trend_3m_pct": -3.7,
+   "trend_6m_pct": -5.2,
    "trend_1y_pct": -8.1
   },
   {
@@ -3482,6 +3977,9 @@
    "retail": 13500,
    "market": 9988,
    "risk_score": 22,
+   "dealer": 11056,
+   "trend_3m_pct": 5.9,
+   "trend_6m_pct": 11.1,
    "trend_1y_pct": 10.9
   },
   {
@@ -3503,6 +4001,9 @@
    "retail": 9900,
    "market": 9102,
    "risk_score": 61,
+   "dealer": 10746,
+   "trend_3m_pct": -1.5,
+   "trend_6m_pct": -7,
    "trend_1y_pct": -6.4
   },
   {
@@ -3524,6 +4025,9 @@
    "retail": 7650,
    "market": 7835,
    "risk_score": 38,
+   "dealer": 8518,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": 0.4
   },
   {
@@ -3545,6 +4049,9 @@
    "retail": 8600,
    "market": 7915,
    "risk_score": 50,
+   "dealer": 9122,
+   "trend_3m_pct": -3.5,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": 0
   },
   {
@@ -3566,6 +4073,9 @@
    "retail": 12700,
    "market": 11251,
    "risk_score": 48,
+   "dealer": 12874,
+   "trend_3m_pct": -1.9,
+   "trend_6m_pct": -2.6,
    "trend_1y_pct": -0.8
   },
   {
@@ -3588,6 +4098,9 @@
    "retail": 9350,
    "market": 9381,
    "risk_score": 48,
+   "dealer": 10918,
+   "trend_3m_pct": -3.5,
+   "trend_6m_pct": 0.9,
    "trend_1y_pct": 0.7
   },
   {
@@ -3608,6 +4121,9 @@
    "retail": 9300,
    "market": 11305,
    "risk_score": 25,
+   "dealer": 12560,
+   "trend_3m_pct": 0.6,
+   "trend_6m_pct": 2.9,
    "trend_1y_pct": 9.7
   },
   {
@@ -3628,6 +4144,9 @@
    "retail": 14800,
    "market": 27753,
    "risk_score": 44,
+   "dealer": 30306,
+   "trend_3m_pct": -1.3,
+   "trend_6m_pct": -1.5,
    "trend_1y_pct": 2.9
   },
   {
@@ -3649,6 +4168,9 @@
    "retail": 19100,
    "market": 20087,
    "risk_score": 45,
+   "dealer": 22374,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": -0.5,
    "trend_1y_pct": 2.1
   },
   {
@@ -3670,6 +4192,9 @@
    "retail": 41600,
    "market": 45458,
    "risk_score": 53,
+   "dealer": 49711,
+   "trend_3m_pct": -1.1,
+   "trend_6m_pct": -1,
    "trend_1y_pct": 0.4
   },
   {
@@ -3689,6 +4214,9 @@
    "retail": 93000,
    "market": 91478,
    "risk_score": 51,
+   "dealer": 103774,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": 1.2,
    "trend_1y_pct": 4
   },
   {
@@ -3709,6 +4237,9 @@
    "retail": 38700,
    "market": 62884,
    "risk_score": 45,
+   "dealer": 70099,
+   "trend_3m_pct": 3,
+   "trend_6m_pct": 6.5,
    "trend_1y_pct": 6.8
   },
   {
@@ -3730,6 +4261,9 @@
    "retail": 41600,
    "market": 40007,
    "risk_score": 40,
+   "dealer": 43978,
+   "trend_3m_pct": -0.2,
+   "trend_6m_pct": -1.1,
    "trend_1y_pct": 9
   },
   {
@@ -3751,6 +4285,9 @@
    "retail": 31500,
    "market": 37146,
    "risk_score": 49,
+   "dealer": 41399,
+   "trend_3m_pct": -2.3,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": 1.4
   },
   {
@@ -3772,6 +4309,9 @@
    "retail": 29950,
    "market": 41072,
    "risk_score": 38,
+   "dealer": 43756,
+   "trend_3m_pct": 5.1,
+   "trend_6m_pct": -1.5,
    "trend_1y_pct": 8.3
   },
   {
@@ -3793,6 +4333,9 @@
    "retail": 31500,
    "market": 38768,
    "risk_score": 34,
+   "dealer": 43776,
+   "trend_3m_pct": -3.7,
+   "trend_6m_pct": 1.2,
    "trend_1y_pct": 6.3
   },
   {
@@ -3813,6 +4356,9 @@
    "retail": 14900,
    "market": 21156,
    "risk_score": 40,
+   "dealer": 24338,
+   "trend_3m_pct": -1.5,
+   "trend_6m_pct": 0.8,
    "trend_1y_pct": 5.9
   },
   {
@@ -3834,6 +4380,9 @@
    "retail": 21100,
    "market": 17702,
    "risk_score": 50,
+   "dealer": 20269,
+   "trend_3m_pct": -4,
+   "trend_6m_pct": 0.7,
    "trend_1y_pct": -0.3
   },
   {
@@ -3855,6 +4404,9 @@
    "retail": 42200,
    "market": 43776,
    "risk_score": 29,
+   "dealer": 45679,
+   "trend_3m_pct": 0.8,
+   "trend_6m_pct": 5.5,
    "trend_1y_pct": 10.5
   },
   {
@@ -3874,6 +4426,9 @@
    "retail": 75900,
    "market": 189020,
    "risk_score": 79,
+   "dealer": 205089,
+   "trend_3m_pct": 0.5,
+   "trend_6m_pct": 0.7,
    "trend_1y_pct": -14.1
   },
   {
@@ -3895,6 +4450,9 @@
    "retail": 61000,
    "market": 53600,
    "risk_score": 59,
+   "dealer": 56108,
+   "trend_3m_pct": -4.1,
+   "trend_6m_pct": -12.6,
    "trend_1y_pct": -27.7
   },
   {
@@ -3915,6 +4473,9 @@
    "retail": 128800,
    "market": 375720,
    "risk_score": 27,
+   "dealer": 443270,
+   "trend_3m_pct": -5.7,
+   "trend_6m_pct": -2.5,
    "trend_1y_pct": 17.4
   },
   {
@@ -3936,6 +4497,9 @@
    "retail": 84900,
    "market": 89745,
    "risk_score": 42,
+   "dealer": 102627,
+   "trend_3m_pct": -1.9,
+   "trend_6m_pct": -2,
    "trend_1y_pct": -1
   },
   {
@@ -3957,6 +4521,9 @@
    "retail": null,
    "market": 75874,
    "risk_score": 64,
+   "dealer": 83634,
+   "trend_3m_pct": -2.2,
+   "trend_6m_pct": -5.6,
    "trend_1y_pct": -26.5
   },
   {
@@ -3976,6 +4543,9 @@
    "retail": 10400,
    "market": 12867,
    "risk_score": 47,
+   "dealer": 14065,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 2.7,
    "trend_1y_pct": 3.9
   },
   {
@@ -3995,6 +4565,9 @@
    "retail": 8950,
    "market": 10967,
    "risk_score": 45,
+   "dealer": 12407,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": -1.3,
    "trend_1y_pct": 0.7
   },
   {
@@ -4014,6 +4587,9 @@
    "retail": 9050,
    "market": 18732,
    "risk_score": 39,
+   "dealer": 21064,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": 0.8,
    "trend_1y_pct": 4.7
   },
   {
@@ -4033,6 +4609,9 @@
    "retail": 15800,
    "market": 13837,
    "risk_score": 46,
+   "dealer": 15332,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -2.3,
    "trend_1y_pct": 1
   },
   {
@@ -4052,6 +4631,9 @@
    "retail": 15800,
    "market": 13519,
    "risk_score": 44,
+   "dealer": 14824,
+   "trend_3m_pct": -2.6,
+   "trend_6m_pct": 2.8,
    "trend_1y_pct": 2.6
   },
   {
@@ -4071,6 +4653,9 @@
    "retail": 36950,
    "market": 33276,
    "risk_score": 46,
+   "dealer": 37467,
+   "trend_3m_pct": -0.2,
+   "trend_6m_pct": -1.3,
    "trend_1y_pct": 1.9
   },
   {
@@ -4090,6 +4675,9 @@
    "retail": 36950,
    "market": 32839,
    "risk_score": 45,
+   "dealer": 37851,
+   "trend_3m_pct": 3.4,
+   "trend_6m_pct": 2.5,
    "trend_1y_pct": 7.8
   },
   {
@@ -4109,6 +4697,9 @@
    "retail": 39650,
    "market": 41097,
    "risk_score": 39,
+   "dealer": 45788,
+   "trend_3m_pct": 2,
+   "trend_6m_pct": 6.6,
    "trend_1y_pct": 6.6
   },
   {
@@ -4129,6 +4720,9 @@
    "retail": 14100,
    "market": 13914,
    "risk_score": 45,
+   "dealer": 15649,
+   "trend_3m_pct": -0.6,
+   "trend_6m_pct": -2.4,
    "trend_1y_pct": 0.9
   },
   {
@@ -4150,6 +4744,9 @@
    "retail": 12000,
    "market": 11956,
    "risk_score": 44,
+   "dealer": 13285,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": 1.8
   },
   {
@@ -4169,6 +4766,9 @@
    "retail": 25000,
    "market": 24296,
    "risk_score": 51,
+   "dealer": 28244,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": -0.5,
    "trend_1y_pct": 1.3
   },
   {
@@ -4190,6 +4790,9 @@
    "retail": 104900,
    "market": 130679,
    "risk_score": 44,
+   "dealer": 149005,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": -9.9,
    "trend_1y_pct": 4.6
   },
   {
@@ -4210,6 +4813,9 @@
    "retail": 11900,
    "market": 9285,
    "risk_score": 57,
+   "dealer": 10682,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -4.5,
    "trend_1y_pct": -6.3
   },
   {
@@ -4229,6 +4835,9 @@
    "retail": 25400,
    "market": 19549,
    "risk_score": 53,
+   "dealer": 21641,
+   "trend_3m_pct": -4.4,
+   "trend_6m_pct": -3.2,
    "trend_1y_pct": 1.3
   },
   {
@@ -4248,6 +4857,9 @@
    "retail": 43500,
    "market": 36987,
    "risk_score": 47,
+   "dealer": 40415,
+   "trend_3m_pct": -4.3,
+   "trend_6m_pct": -5.2,
    "trend_1y_pct": 5.5
   },
   {
@@ -4267,6 +4879,9 @@
    "retail": 48150,
    "market": 29001,
    "risk_score": 48,
+   "dealer": 34122,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -0.6,
    "trend_1y_pct": 6.5
   },
   {
@@ -4287,6 +4902,9 @@
    "retail": null,
    "market": 105685,
    "risk_score": 68,
+   "dealer": 120087,
+   "trend_3m_pct": -1.2,
+   "trend_6m_pct": -1.4,
    "trend_1y_pct": null
   },
   {
@@ -4306,6 +4924,9 @@
    "retail": 8450,
    "market": 12086,
    "risk_score": 41,
+   "dealer": 13538,
+   "trend_3m_pct": -1,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 2.7
   },
   {
@@ -4325,6 +4946,9 @@
    "retail": 9800,
    "market": 14038,
    "risk_score": 50,
+   "dealer": 15875,
+   "trend_3m_pct": -3.1,
+   "trend_6m_pct": -2.1,
    "trend_1y_pct": 0.1
   },
   {
@@ -4344,6 +4968,9 @@
    "retail": 13000,
    "market": 12824,
    "risk_score": 56,
+   "dealer": 14425,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": -1.1,
    "trend_1y_pct": -1.6
   },
   {
@@ -4364,6 +4991,9 @@
    "retail": 33250,
    "market": 37140,
    "risk_score": 61,
+   "dealer": 41822,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 0.8
   },
   {
@@ -4384,6 +5014,9 @@
    "retail": 36750,
    "market": 32546,
    "risk_score": 51,
+   "dealer": 38037,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": -6.3,
    "trend_1y_pct": 5.7
   },
   {
@@ -4403,6 +5036,9 @@
    "retail": 93800,
    "market": 91211,
    "risk_score": 61,
+   "dealer": 109957,
+   "trend_3m_pct": 6.5,
+   "trend_6m_pct": 2.8,
    "trend_1y_pct": -0.3
   },
   {
@@ -4422,6 +5058,9 @@
    "retail": 154900,
    "market": 80873,
    "risk_score": 47,
+   "dealer": 94670,
+   "trend_3m_pct": -1,
+   "trend_6m_pct": -1,
    "trend_1y_pct": 4.1
   },
   {
@@ -4441,6 +5080,9 @@
    "retail": 100100,
    "market": 109286,
    "risk_score": 16,
+   "dealer": 112236,
+   "trend_3m_pct": 1.1,
+   "trend_6m_pct": 1,
    "trend_1y_pct": 15.2
   },
   {
@@ -4460,6 +5102,9 @@
    "retail": 128300,
    "market": 104044,
    "risk_score": 39,
+   "dealer": 110153,
+   "trend_3m_pct": 1.9,
+   "trend_6m_pct": 1.7,
    "trend_1y_pct": 2.4
   },
   {
@@ -4479,6 +5124,9 @@
    "retail": 159500,
    "market": 88511,
    "risk_score": 49,
+   "dealer": 115317,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": -3.4,
    "trend_1y_pct": -2.9
   },
   {
@@ -4498,6 +5146,9 @@
    "retail": 100900,
    "market": 104602,
    "risk_score": 32,
+   "dealer": 118667,
+   "trend_3m_pct": 5.4,
+   "trend_6m_pct": 7,
    "trend_1y_pct": 5.7
   },
   {
@@ -4517,6 +5168,9 @@
    "retail": 7150,
    "market": 6834,
    "risk_score": 51,
+   "dealer": 7834,
+   "trend_3m_pct": -4.8,
+   "trend_6m_pct": -2.4,
    "trend_1y_pct": 1.1
   },
   {
@@ -4537,6 +5191,9 @@
    "retail": 26500,
    "market": 22789,
    "risk_score": 31,
+   "dealer": 26346,
+   "trend_3m_pct": 3.2,
+   "trend_6m_pct": 1.1,
    "trend_1y_pct": 6
   },
   {
@@ -4557,6 +5214,9 @@
    "retail": 25200,
    "market": 23412,
    "risk_score": 59,
+   "dealer": 28104,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": 1.3,
    "trend_1y_pct": -3.1
   },
   {
@@ -4577,6 +5237,9 @@
    "retail": 27300,
    "market": 23071,
    "risk_score": 32,
+   "dealer": 26478,
+   "trend_3m_pct": -6.6,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": 3.6
   },
   {
@@ -4599,6 +5262,9 @@
    "retail": 33100,
    "market": 26083,
    "risk_score": 36,
+   "dealer": 29573,
+   "trend_3m_pct": -4.5,
+   "trend_6m_pct": -0.6,
    "trend_1y_pct": 6.3
   },
   {
@@ -4619,6 +5285,9 @@
    "retail": 66700,
    "market": 31544,
    "risk_score": 71,
+   "dealer": 37405,
+   "trend_3m_pct": -5.5,
+   "trend_6m_pct": -2.8,
    "trend_1y_pct": -8.7
   },
   {
@@ -4641,6 +5310,9 @@
    "retail": 29650,
    "market": 24831,
    "risk_score": 41,
+   "dealer": 29508,
+   "trend_3m_pct": 5.7,
+   "trend_6m_pct": 6.1,
    "trend_1y_pct": 9.1
   },
   {
@@ -4662,6 +5334,9 @@
    "retail": 37800,
    "market": 24112,
    "risk_score": 28,
+   "dealer": 28105,
+   "trend_3m_pct": 7.7,
+   "trend_6m_pct": -2.2,
    "trend_1y_pct": 13.7
   },
   {
@@ -4683,6 +5358,9 @@
    "retail": 37900,
    "market": 31577,
    "risk_score": 57,
+   "dealer": 35082,
+   "trend_3m_pct": -3.2,
+   "trend_6m_pct": 6,
    "trend_1y_pct": -1.1
   },
   {
@@ -4705,6 +5383,9 @@
    "retail": 34800,
    "market": 27908,
    "risk_score": 36,
+   "dealer": 32382,
+   "trend_3m_pct": -7.2,
+   "trend_6m_pct": -0.3,
    "trend_1y_pct": 7.1
   },
   {
@@ -4726,6 +5407,9 @@
    "retail": 37900,
    "market": 26797,
    "risk_score": 23,
+   "dealer": 29996,
+   "trend_3m_pct": -1.6,
+   "trend_6m_pct": 5.3,
    "trend_1y_pct": 8.7
   },
   {
@@ -4747,6 +5431,9 @@
    "retail": 83700,
    "market": 33983,
    "risk_score": 43,
+   "dealer": 39535,
+   "trend_3m_pct": 2.4,
+   "trend_6m_pct": 2,
    "trend_1y_pct": 1.7
   },
   {
@@ -4768,6 +5455,9 @@
    "retail": 42500,
    "market": 32256,
    "risk_score": 39,
+   "dealer": 35177,
+   "trend_3m_pct": 16.8,
+   "trend_6m_pct": 14.4,
    "trend_1y_pct": 3.6
   },
   {
@@ -4789,6 +5479,9 @@
    "retail": 45900,
    "market": 29163,
    "risk_score": 37,
+   "dealer": 31836,
+   "trend_3m_pct": 0.1,
+   "trend_6m_pct": 2.5,
    "trend_1y_pct": 7.6
   },
   {
@@ -4809,6 +5502,9 @@
    "retail": 80500,
    "market": 39237,
    "risk_score": 47,
+   "dealer": 45186,
+   "trend_3m_pct": 0.5,
+   "trend_6m_pct": 5.5,
    "trend_1y_pct": 4.1
   },
   {
@@ -4831,6 +5527,9 @@
    "retail": 51700,
    "market": 33097,
    "risk_score": 62,
+   "dealer": 39961,
+   "trend_3m_pct": 4,
+   "trend_6m_pct": 10.9,
    "trend_1y_pct": -9.4
   },
   {
@@ -4851,6 +5550,9 @@
    "retail": 129900,
    "market": 58654,
    "risk_score": 24,
+   "dealer": 66842,
+   "trend_3m_pct": -0.5,
+   "trend_6m_pct": 5.9,
    "trend_1y_pct": 9.6
   },
   {
@@ -4873,6 +5575,9 @@
    "retail": 60900,
    "market": 43560,
    "risk_score": 19,
+   "dealer": 45213,
+   "trend_3m_pct": 2.6,
+   "trend_6m_pct": 8.6,
    "trend_1y_pct": 12.4
   },
   {
@@ -4893,6 +5598,9 @@
    "retail": 67500,
    "market": 32541,
    "risk_score": 69,
+   "dealer": 40347,
+   "trend_3m_pct": 4.8,
+   "trend_6m_pct": 3.2,
    "trend_1y_pct": -2.7
   },
   {
@@ -4917,6 +5625,9 @@
    "retail": 6500,
    "market": 8726,
    "risk_score": 55,
+   "dealer": 9560,
+   "trend_3m_pct": -4.4,
+   "trend_6m_pct": -0.3,
    "trend_1y_pct": 0.5
   },
   {
@@ -4936,6 +5647,9 @@
    "retail": 8450,
    "market": 11827,
    "risk_score": 94,
+   "dealer": 13095,
+   "trend_3m_pct": -6.5,
+   "trend_6m_pct": -16.5,
    "trend_1y_pct": null
   },
   {
@@ -4955,6 +5669,9 @@
    "retail": 51400,
    "market": 212484,
    "risk_score": 57,
+   "dealer": 228969,
+   "trend_3m_pct": 1.5,
+   "trend_6m_pct": 2.5,
    "trend_1y_pct": -0.3
   },
   {
@@ -4976,6 +5693,9 @@
    "retail": 147000,
    "market": 427088,
    "risk_score": 90,
+   "dealer": null,
+   "trend_3m_pct": null,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -4996,6 +5716,9 @@
    "retail": 13500,
    "market": 11494,
    "risk_score": 57,
+   "dealer": 12702,
+   "trend_3m_pct": -4.8,
+   "trend_6m_pct": -1.4,
    "trend_1y_pct": 0.3
   },
   {
@@ -5015,6 +5738,9 @@
    "retail": null,
    "market": 392271,
    "risk_score": 83,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -5034,6 +5760,9 @@
    "retail": 20300,
    "market": 23778,
    "risk_score": 94,
+   "dealer": 25342,
+   "trend_3m_pct": -11.3,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -5054,6 +5783,9 @@
    "retail": null,
    "market": 138940,
    "risk_score": 82,
+   "dealer": 141518,
+   "trend_3m_pct": -1.3,
+   "trend_6m_pct": -9.7,
    "trend_1y_pct": null
   },
   {
@@ -5073,6 +5805,9 @@
    "retail": 103750,
    "market": 692677,
    "risk_score": 90,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -5092,6 +5827,9 @@
    "retail": 68400,
    "market": 512163,
    "risk_score": 90,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -5111,6 +5849,9 @@
    "retail": 9650,
    "market": 13772,
    "risk_score": 93,
+   "dealer": 15380,
+   "trend_3m_pct": -11.5,
+   "trend_6m_pct": -9.1,
    "trend_1y_pct": null
   },
   {
@@ -5133,6 +5874,9 @@
    "retail": 2600,
    "market": 4633,
    "risk_score": 38,
+   "dealer": 5287,
+   "trend_3m_pct": -8.9,
+   "trend_6m_pct": -7.2,
    "trend_1y_pct": 2.4
   },
   {
@@ -5155,6 +5899,9 @@
    "retail": 2600,
    "market": 4472,
    "risk_score": 51,
+   "dealer": 5414,
+   "trend_3m_pct": 0.6,
+   "trend_6m_pct": -4,
    "trend_1y_pct": -0.4
   },
   {
@@ -5174,6 +5921,9 @@
    "retail": 2800,
    "market": 9556,
    "risk_score": 37,
+   "dealer": 10572,
+   "trend_3m_pct": 1.2,
+   "trend_6m_pct": 2.2,
    "trend_1y_pct": 6.4
   },
   {
@@ -5193,6 +5943,9 @@
    "retail": 5825,
    "market": 9611,
    "risk_score": 34,
+   "dealer": 10940,
+   "trend_3m_pct": -1,
+   "trend_6m_pct": 2.1,
    "trend_1y_pct": 7
   },
   {
@@ -5215,6 +5968,9 @@
    "retail": null,
    "market": 5857,
    "risk_score": 20,
+   "dealer": 6878,
+   "trend_3m_pct": 2,
+   "trend_6m_pct": 1.2,
    "trend_1y_pct": 10
   },
   {
@@ -5236,6 +5992,9 @@
    "retail": null,
    "market": 11293,
    "risk_score": 17,
+   "dealer": 13566,
+   "trend_3m_pct": 0.5,
+   "trend_6m_pct": 8.7,
    "trend_1y_pct": 19.7
   },
   {
@@ -5257,6 +6016,9 @@
    "retail": 3200,
    "market": 5429,
    "risk_score": 22,
+   "dealer": 6036,
+   "trend_3m_pct": 7.8,
+   "trend_6m_pct": 9.7,
    "trend_1y_pct": 9.3
   },
   {
@@ -5278,6 +6040,9 @@
    "retail": null,
    "market": 8843,
    "risk_score": 52,
+   "dealer": 10954,
+   "trend_3m_pct": -1.4,
+   "trend_6m_pct": -5.7,
    "trend_1y_pct": -3.2
   },
   {
@@ -5297,6 +6062,9 @@
    "retail": 3700,
    "market": 6338,
    "risk_score": 48,
+   "dealer": 7127,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": 0.9,
    "trend_1y_pct": 4.7
   },
   {
@@ -5314,6 +6082,9 @@
    "retail": null,
    "market": 5380,
    "risk_score": 74,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -5335,6 +6106,9 @@
    "retail": 3400,
    "market": 3595,
    "risk_score": 55,
+   "dealer": 4219,
+   "trend_3m_pct": -5.1,
+   "trend_6m_pct": -9.6,
    "trend_1y_pct": -5
   },
   {
@@ -5356,6 +6130,9 @@
    "retail": 3500,
    "market": 3964,
    "risk_score": 39,
+   "dealer": 4622,
+   "trend_3m_pct": -7.5,
+   "trend_6m_pct": -12.5,
    "trend_1y_pct": 2.3
   },
   {
@@ -5377,6 +6154,9 @@
    "retail": null,
    "market": 4204,
    "risk_score": 36,
+   "dealer": 5604,
+   "trend_3m_pct": 11.5,
+   "trend_6m_pct": 10.2,
    "trend_1y_pct": 11
   },
   {
@@ -5397,6 +6177,9 @@
    "retail": null,
    "market": 9196,
    "risk_score": 17,
+   "dealer": 10252,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": 2.3,
    "trend_1y_pct": 18.1
   },
   {
@@ -5417,6 +6200,9 @@
    "retail": 1700,
    "market": 3545,
    "risk_score": 49,
+   "dealer": 4028,
+   "trend_3m_pct": -8.6,
+   "trend_6m_pct": 2.8,
    "trend_1y_pct": -2.3
   },
   {
@@ -5437,6 +6223,9 @@
    "retail": null,
    "market": 4179,
    "risk_score": 51,
+   "dealer": 4818,
+   "trend_3m_pct": -5.9,
+   "trend_6m_pct": 2.1,
    "trend_1y_pct": 0.8
   },
   {
@@ -5458,6 +6247,9 @@
    "retail": null,
    "market": 10808,
    "risk_score": 24,
+   "dealer": 12420,
+   "trend_3m_pct": -1.3,
+   "trend_6m_pct": 17.7,
    "trend_1y_pct": 11.8
   },
   {
@@ -5480,6 +6272,9 @@
    "retail": null,
    "market": 10031,
    "risk_score": 23,
+   "dealer": 10972,
+   "trend_3m_pct": 13.5,
+   "trend_6m_pct": 18.6,
    "trend_1y_pct": 14.5
   },
   {
@@ -5502,6 +6297,9 @@
    "retail": 1900,
    "market": 4275,
    "risk_score": 40,
+   "dealer": 5134,
+   "trend_3m_pct": 5.2,
+   "trend_6m_pct": 18.6,
    "trend_1y_pct": 4.7
   },
   {
@@ -5523,6 +6321,9 @@
    "retail": null,
    "market": 4874,
    "risk_score": 46,
+   "dealer": 6089,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": 0.8,
    "trend_1y_pct": -0.7
   },
   {
@@ -5545,6 +6346,9 @@
    "retail": 2600,
    "market": 4721,
    "risk_score": 36,
+   "dealer": 5427,
+   "trend_3m_pct": -6.9,
+   "trend_6m_pct": -4.8,
    "trend_1y_pct": 2
   },
   {
@@ -5568,6 +6372,9 @@
    "retail": 4000,
    "market": 5512,
    "risk_score": 29,
+   "dealer": 6633,
+   "trend_3m_pct": -4.6,
+   "trend_6m_pct": -7.5,
    "trend_1y_pct": 10.8
   },
   {
@@ -5590,6 +6397,9 @@
    "retail": 2700,
    "market": 4904,
    "risk_score": 24,
+   "dealer": 5701,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": 4,
    "trend_1y_pct": 10.1
   },
   {
@@ -5612,6 +6422,9 @@
    "retail": 3900,
    "market": 5138,
    "risk_score": 62,
+   "dealer": 6000,
+   "trend_3m_pct": -13.7,
+   "trend_6m_pct": -15.2,
    "trend_1y_pct": -14.5
   },
   {
@@ -5634,6 +6447,9 @@
    "retail": null,
    "market": 5037,
    "risk_score": 58,
+   "dealer": 6256,
+   "trend_3m_pct": -3.4,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": -9.6
   },
   {
@@ -5656,6 +6472,9 @@
    "retail": null,
    "market": 14236,
    "risk_score": 40,
+   "dealer": 15002,
+   "trend_3m_pct": -2.9,
+   "trend_6m_pct": -3.2,
    "trend_1y_pct": 1.2
   },
   {
@@ -5676,6 +6495,9 @@
    "retail": null,
    "market": 7367,
    "risk_score": 27,
+   "dealer": 9706,
+   "trend_3m_pct": 8.4,
+   "trend_6m_pct": -1.6,
    "trend_1y_pct": 64
   },
   {
@@ -5697,6 +6519,9 @@
    "retail": null,
    "market": 3336,
    "risk_score": 79,
+   "dealer": 3906,
+   "trend_3m_pct": -6.7,
+   "trend_6m_pct": 0.8,
    "trend_1y_pct": -8.3
   },
   {
@@ -5717,6 +6542,9 @@
    "retail": null,
    "market": 4261,
    "risk_score": 28,
+   "dealer": 5234,
+   "trend_3m_pct": 3.9,
+   "trend_6m_pct": 22,
    "trend_1y_pct": 21.5
   },
   {
@@ -5737,6 +6565,9 @@
    "retail": null,
    "market": 4548,
    "risk_score": 35,
+   "dealer": 5450,
+   "trend_3m_pct": 5.2,
+   "trend_6m_pct": 0.4,
    "trend_1y_pct": 13.2
   },
   {
@@ -5757,6 +6588,9 @@
    "retail": null,
    "market": 4710,
    "risk_score": 61,
+   "dealer": 5786,
+   "trend_3m_pct": -5.5,
+   "trend_6m_pct": -15.5,
    "trend_1y_pct": -14.7
   },
   {
@@ -5779,6 +6613,9 @@
    "retail": null,
    "market": 5157,
    "risk_score": 43,
+   "dealer": 5787,
+   "trend_3m_pct": 2.2,
+   "trend_6m_pct": 3.3,
    "trend_1y_pct": 0.8
   },
   {
@@ -5800,6 +6637,9 @@
    "retail": 4000,
    "market": 4837,
    "risk_score": 39,
+   "dealer": 5713,
+   "trend_3m_pct": -5.1,
+   "trend_6m_pct": -0.8,
    "trend_1y_pct": 5.2
   },
   {
@@ -5821,6 +6661,9 @@
    "retail": 4500,
    "market": 5412,
    "risk_score": 46,
+   "dealer": 6430,
+   "trend_3m_pct": -3.4,
+   "trend_6m_pct": -4.4,
    "trend_1y_pct": 0.8
   },
   {
@@ -5842,6 +6685,9 @@
    "retail": 2600,
    "market": 5587,
    "risk_score": 33,
+   "dealer": 6410,
+   "trend_3m_pct": -4.9,
+   "trend_6m_pct": -1.3,
    "trend_1y_pct": 6.4
   },
   {
@@ -5864,6 +6710,9 @@
    "retail": null,
    "market": 12428,
    "risk_score": 58,
+   "dealer": 14610,
+   "trend_3m_pct": -14.3,
+   "trend_6m_pct": -16.9,
    "trend_1y_pct": -9.6
   },
   {
@@ -5884,6 +6733,9 @@
    "retail": null,
    "market": 4548,
    "risk_score": 49,
+   "dealer": 5354,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": -8.9,
    "trend_1y_pct": -0.2
   },
   {
@@ -5906,6 +6758,9 @@
    "retail": 3100,
    "market": 5133,
    "risk_score": 52,
+   "dealer": 6055,
+   "trend_3m_pct": -2.2,
+   "trend_6m_pct": -2.4,
    "trend_1y_pct": 3.2
   },
   {
@@ -5926,6 +6781,9 @@
    "retail": null,
    "market": 14153,
    "risk_score": 31,
+   "dealer": 17465,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": 0.4,
    "trend_1y_pct": 1.2
   },
   {
@@ -5948,6 +6806,9 @@
    "retail": 2900,
    "market": 5809,
    "risk_score": 41,
+   "dealer": 6862,
+   "trend_3m_pct": -1.1,
+   "trend_6m_pct": -3.5,
    "trend_1y_pct": 1.5
   },
   {
@@ -5970,6 +6831,9 @@
    "retail": 4500,
    "market": 6877,
    "risk_score": 46,
+   "dealer": 8071,
+   "trend_3m_pct": -0.5,
+   "trend_6m_pct": 4.5,
    "trend_1y_pct": 4.3
   },
   {
@@ -5992,6 +6856,9 @@
    "retail": 3300,
    "market": 5739,
    "risk_score": 41,
+   "dealer": 6740,
+   "trend_3m_pct": -3.4,
+   "trend_6m_pct": -0.1,
    "trend_1y_pct": 1.3
   },
   {
@@ -6013,6 +6880,9 @@
    "retail": 5900,
    "market": 6736,
    "risk_score": 42,
+   "dealer": 7910,
+   "trend_3m_pct": -3.5,
+   "trend_6m_pct": -3.4,
    "trend_1y_pct": -0.2
   },
   {
@@ -6035,6 +6905,9 @@
    "retail": 4500,
    "market": 6495,
    "risk_score": 43,
+   "dealer": 7586,
+   "trend_3m_pct": -4.4,
+   "trend_6m_pct": -2.3,
    "trend_1y_pct": -1.3
   },
   {
@@ -6058,6 +6931,9 @@
    "retail": 13400,
    "market": 13812,
    "risk_score": 61,
+   "dealer": 18143,
+   "trend_3m_pct": -7.3,
+   "trend_6m_pct": -15.5,
    "trend_1y_pct": -24.9
   },
   {
@@ -6079,6 +6955,9 @@
    "retail": null,
    "market": 11080,
    "risk_score": 53,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -6100,6 +6979,9 @@
    "retail": null,
    "market": 4748,
    "risk_score": 61,
+   "dealer": 5815,
+   "trend_3m_pct": 1.3,
+   "trend_6m_pct": -10.6,
    "trend_1y_pct": 0.3
   },
   {
@@ -6120,6 +7002,9 @@
    "retail": null,
    "market": 5861,
    "risk_score": 14,
+   "dealer": 6639,
+   "trend_3m_pct": 5.8,
+   "trend_6m_pct": 7.9,
    "trend_1y_pct": 18.5
   },
   {
@@ -6140,6 +7025,9 @@
    "retail": null,
    "market": 5920,
    "risk_score": 56,
+   "dealer": 7500,
+   "trend_3m_pct": -0.4,
+   "trend_6m_pct": -3,
    "trend_1y_pct": -2.8
   },
   {
@@ -6161,6 +7049,9 @@
    "retail": null,
    "market": 6759,
    "risk_score": 31,
+   "dealer": 7771,
+   "trend_3m_pct": -3.6,
+   "trend_6m_pct": 2.8,
    "trend_1y_pct": 11.1
   },
   {
@@ -6183,6 +7074,9 @@
    "retail": 3700,
    "market": 6046,
    "risk_score": 53,
+   "dealer": 7092,
+   "trend_3m_pct": -5.2,
+   "trend_6m_pct": -1.8,
    "trend_1y_pct": -2
   },
   {
@@ -6203,6 +7097,9 @@
    "retail": null,
    "market": 8430,
    "risk_score": 19,
+   "dealer": 10605,
+   "trend_3m_pct": 6.9,
+   "trend_6m_pct": 4.8,
    "trend_1y_pct": 16.8
   },
   {
@@ -6222,6 +7119,9 @@
    "retail": 9600,
    "market": 27011,
    "risk_score": 27,
+   "dealer": 29704,
+   "trend_3m_pct": 0.9,
+   "trend_6m_pct": 2.2,
    "trend_1y_pct": 12.5
   },
   {
@@ -6244,6 +7144,9 @@
    "retail": 13700,
    "market": 29718,
    "risk_score": 71,
+   "dealer": 36615,
+   "trend_3m_pct": 7.1,
+   "trend_6m_pct": 17.3,
    "trend_1y_pct": 0.9
   },
   {
@@ -6264,6 +7167,9 @@
    "retail": 5500,
    "market": 27848,
    "risk_score": 47,
+   "dealer": 31725,
+   "trend_3m_pct": -2.9,
+   "trend_6m_pct": -1,
    "trend_1y_pct": 7.4
   },
   {
@@ -6285,6 +7191,9 @@
    "retail": 9100,
    "market": 16513,
    "risk_score": 54,
+   "dealer": 19201,
+   "trend_3m_pct": -0.5,
+   "trend_6m_pct": -7,
    "trend_1y_pct": -0.7
   },
   {
@@ -6307,6 +7216,9 @@
    "retail": 16400,
    "market": 42629,
    "risk_score": 51,
+   "dealer": 46126,
+   "trend_3m_pct": -2.8,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": 3.2
   },
   {
@@ -6326,6 +7238,9 @@
    "retail": null,
    "market": 24212,
    "risk_score": 59,
+   "dealer": 28389,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": 6.4,
    "trend_1y_pct": 1.1
   },
   {
@@ -6346,6 +7261,9 @@
    "retail": 3200,
    "market": 11018,
    "risk_score": 47,
+   "dealer": 12265,
+   "trend_3m_pct": -6.6,
+   "trend_6m_pct": -0.1,
    "trend_1y_pct": 0.6
   },
   {
@@ -6366,6 +7284,9 @@
    "retail": 6325,
    "market": 8072,
    "risk_score": 36,
+   "dealer": 9124,
+   "trend_3m_pct": -1.8,
+   "trend_6m_pct": 1.9,
    "trend_1y_pct": 5.6
   },
   {
@@ -6385,6 +7306,9 @@
    "retail": 6400,
    "market": 9052,
    "risk_score": 34,
+   "dealer": 10494,
+   "trend_3m_pct": 2.4,
+   "trend_6m_pct": 2.7,
    "trend_1y_pct": 5.8
   },
   {
@@ -6404,6 +7328,9 @@
    "retail": 7375,
    "market": 9113,
    "risk_score": 35,
+   "dealer": 10516,
+   "trend_3m_pct": -2.6,
+   "trend_6m_pct": 0.3,
    "trend_1y_pct": 4.8
   },
   {
@@ -6423,6 +7350,9 @@
    "retail": 6400,
    "market": 13276,
    "risk_score": 51,
+   "dealer": 14901,
+   "trend_3m_pct": -0.7,
+   "trend_6m_pct": -1.7,
    "trend_1y_pct": 3.4
   },
   {
@@ -6443,6 +7373,9 @@
    "retail": 9300,
    "market": 10485,
    "risk_score": 44,
+   "dealer": 12139,
+   "trend_3m_pct": -3.3,
+   "trend_6m_pct": -1.9,
    "trend_1y_pct": 2.2
   },
   {
@@ -6463,6 +7396,9 @@
    "retail": 27500,
    "market": 26981,
    "risk_score": 50,
+   "dealer": 32002,
+   "trend_3m_pct": 1.1,
+   "trend_6m_pct": -2.2,
    "trend_1y_pct": 0.3
   },
   {
@@ -6483,6 +7419,9 @@
    "retail": 11650,
    "market": 8944,
    "risk_score": 37,
+   "dealer": 10207,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": -0.3,
    "trend_1y_pct": 1.9
   },
   {
@@ -6504,6 +7443,9 @@
    "retail": 15600,
    "market": 11049,
    "risk_score": 42,
+   "dealer": 12446,
+   "trend_3m_pct": -4.5,
+   "trend_6m_pct": -2.9,
    "trend_1y_pct": 3.2
   },
   {
@@ -6525,6 +7467,9 @@
    "retail": 36800,
    "market": 23994,
    "risk_score": 42,
+   "dealer": 27787,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": -2.6,
    "trend_1y_pct": 3.9
   },
   {
@@ -6544,6 +7489,9 @@
    "retail": 19300,
    "market": 22416,
    "risk_score": 78,
+   "dealer": 24248,
+   "trend_3m_pct": 20.4,
+   "trend_6m_pct": 11.6,
    "trend_1y_pct": -11.9
   },
   {
@@ -6563,6 +7511,9 @@
    "retail": 5200,
    "market": 11080,
    "risk_score": 38,
+   "dealer": 12059,
+   "trend_3m_pct": -7.3,
+   "trend_6m_pct": 4.7,
    "trend_1y_pct": 15.3
   },
   {
@@ -6582,6 +7533,9 @@
    "retail": 3300,
    "market": 12274,
    "risk_score": 34,
+   "dealer": 13934,
+   "trend_3m_pct": -3.4,
+   "trend_6m_pct": -1.5,
    "trend_1y_pct": 6
   },
   {
@@ -6601,6 +7555,9 @@
    "retail": 5750,
    "market": 12828,
    "risk_score": 29,
+   "dealer": 14278,
+   "trend_3m_pct": -3.5,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 6.9
   },
   {
@@ -6621,6 +7578,9 @@
    "retail": 8925,
    "market": 11590,
    "risk_score": 36,
+   "dealer": 13737,
+   "trend_3m_pct": -2.2,
+   "trend_6m_pct": -4.2,
    "trend_1y_pct": 3
   },
   {
@@ -6642,6 +7602,9 @@
    "retail": null,
    "market": 29114,
    "risk_score": 65,
+   "dealer": 37606,
+   "trend_3m_pct": 8.8,
+   "trend_6m_pct": 9.1,
    "trend_1y_pct": -6.7
   },
   {
@@ -6662,6 +7625,9 @@
    "retail": 4800,
    "market": 14943,
    "risk_score": 36,
+   "dealer": 17723,
+   "trend_3m_pct": -14.1,
+   "trend_6m_pct": -20.9,
    "trend_1y_pct": 6.3
   },
   {
@@ -6681,6 +7647,9 @@
    "retail": 2900,
    "market": 12493,
    "risk_score": 67,
+   "dealer": 14785,
+   "trend_3m_pct": -11.8,
+   "trend_6m_pct": -7.2,
    "trend_1y_pct": -7.4
   },
   {
@@ -6701,6 +7670,9 @@
    "retail": 5300,
    "market": 12330,
    "risk_score": 34,
+   "dealer": 14263,
+   "trend_3m_pct": 2.6,
+   "trend_6m_pct": 8.4,
    "trend_1y_pct": 9.6
   },
   {
@@ -6721,6 +7693,9 @@
    "retail": null,
    "market": 29499,
    "risk_score": 66,
+   "dealer": 32976,
+   "trend_3m_pct": -4.3,
+   "trend_6m_pct": 0.2,
    "trend_1y_pct": -0.9
   },
   {
@@ -6740,6 +7715,9 @@
    "retail": 2900,
    "market": 14282,
    "risk_score": 48,
+   "dealer": 15654,
+   "trend_3m_pct": 5.9,
+   "trend_6m_pct": 9,
    "trend_1y_pct": 5.3
   },
   {
@@ -6759,6 +7737,9 @@
    "retail": 3500,
    "market": 9915,
    "risk_score": 57,
+   "dealer": 11580,
+   "trend_3m_pct": -5.5,
+   "trend_6m_pct": -4.2,
    "trend_1y_pct": -2.6
   },
   {
@@ -6778,6 +7759,9 @@
    "retail": null,
    "market": 9955,
    "risk_score": 61,
+   "dealer": 11347,
+   "trend_3m_pct": -5,
+   "trend_6m_pct": -8.7,
    "trend_1y_pct": -7.3
   },
   {
@@ -6798,6 +7782,9 @@
    "retail": null,
    "market": 9799,
    "risk_score": 61,
+   "dealer": 12018,
+   "trend_3m_pct": 3.7,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": -3.2
   },
   {
@@ -6818,6 +7805,9 @@
    "retail": null,
    "market": 28512,
    "risk_score": 42,
+   "dealer": 34498,
+   "trend_3m_pct": 19,
+   "trend_6m_pct": 4.3,
    "trend_1y_pct": 15.7
   },
   {
@@ -6838,6 +7828,9 @@
    "retail": 13400,
    "market": 7101,
    "risk_score": 40,
+   "dealer": 7964,
+   "trend_3m_pct": -5.7,
+   "trend_6m_pct": -4,
    "trend_1y_pct": 1.2
   },
   {
@@ -6859,6 +7852,9 @@
    "retail": 14000,
    "market": 8246,
    "risk_score": 28,
+   "dealer": 9545,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": 2.4,
    "trend_1y_pct": 9.4
   },
   {
@@ -6880,6 +7876,9 @@
    "retail": 33100,
    "market": 17460,
    "risk_score": 32,
+   "dealer": 21176,
+   "trend_3m_pct": 2.8,
+   "trend_6m_pct": 3.9,
    "trend_1y_pct": 7.3
   },
   {
@@ -6900,6 +7899,9 @@
    "retail": 10900,
    "market": 5490,
    "risk_score": 42,
+   "dealer": 6273,
+   "trend_3m_pct": -5.2,
+   "trend_6m_pct": -3.7,
    "trend_1y_pct": 4.1
   },
   {
@@ -6921,6 +7923,9 @@
    "retail": 12400,
    "market": 6872,
    "risk_score": 42,
+   "dealer": 7769,
+   "trend_3m_pct": -3,
+   "trend_6m_pct": 7,
    "trend_1y_pct": 2.8
   },
   {
@@ -6943,6 +7948,9 @@
    "retail": 30000,
    "market": 15090,
    "risk_score": 14,
+   "dealer": 17383,
+   "trend_3m_pct": 9.2,
+   "trend_6m_pct": 13.6,
    "trend_1y_pct": 19.6
   },
   {
@@ -6965,6 +7973,9 @@
    "retail": null,
    "market": 6244,
    "risk_score": 51,
+   "dealer": 7513,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": -5,
    "trend_1y_pct": 1.9
   },
   {
@@ -6986,6 +7997,9 @@
    "retail": null,
    "market": 6244,
    "risk_score": 42,
+   "dealer": 7403,
+   "trend_3m_pct": -2.9,
+   "trend_6m_pct": 6.4,
    "trend_1y_pct": 1.2
   },
   {
@@ -7008,6 +8022,9 @@
    "retail": null,
    "market": 8057,
    "risk_score": 32,
+   "dealer": 9998,
+   "trend_3m_pct": -5.9,
+   "trend_6m_pct": -8.2,
    "trend_1y_pct": 6.9
   },
   {
@@ -7032,6 +8049,9 @@
    "retail": 5400,
    "market": 4703,
    "risk_score": 22,
+   "dealer": 5436,
+   "trend_3m_pct": -1.8,
+   "trend_6m_pct": 0.9,
    "trend_1y_pct": 6.2
   },
   {
@@ -7054,6 +8074,9 @@
    "retail": 6100,
    "market": 3810,
    "risk_score": 59,
+   "dealer": 4781,
+   "trend_3m_pct": 1.8,
+   "trend_6m_pct": 0.3,
    "trend_1y_pct": -4.8
   },
   {
@@ -7075,6 +8098,9 @@
    "retail": 7850,
    "market": 5054,
    "risk_score": 22,
+   "dealer": 5389,
+   "trend_3m_pct": -4,
+   "trend_6m_pct": 3.2,
    "trend_1y_pct": 23.1
   },
   {
@@ -7098,6 +8124,9 @@
    "retail": 5500,
    "market": 5267,
    "risk_score": 27,
+   "dealer": 6095,
+   "trend_3m_pct": -2.6,
+   "trend_6m_pct": 0.6,
    "trend_1y_pct": 3.2
   },
   {
@@ -7121,6 +8150,9 @@
    "retail": 6200,
    "market": 4785,
    "risk_score": 27,
+   "dealer": 5623,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": 3.2,
    "trend_1y_pct": 8
   },
   {
@@ -7143,6 +8175,9 @@
    "retail": 7800,
    "market": 6241,
    "risk_score": 21,
+   "dealer": 7137,
+   "trend_3m_pct": 4.9,
+   "trend_6m_pct": 18.9,
    "trend_1y_pct": 37.5
   },
   {
@@ -7163,6 +8198,9 @@
    "retail": 57100,
    "market": 24346,
    "risk_score": 73,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -7186,6 +8224,9 @@
    "retail": 7200,
    "market": 6447,
    "risk_score": 46,
+   "dealer": 7484,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": -2.4,
    "trend_1y_pct": 1.3
   },
   {
@@ -7207,6 +8248,9 @@
    "retail": 10700,
    "market": 10922,
    "risk_score": 32,
+   "dealer": 12460,
+   "trend_3m_pct": 8.9,
+   "trend_6m_pct": 14.7,
    "trend_1y_pct": 12.2
   },
   {
@@ -7228,6 +8272,9 @@
    "retail": 10300,
    "market": 9185,
    "risk_score": 42,
+   "dealer": 10138,
+   "trend_3m_pct": 1.9,
+   "trend_6m_pct": 1.3,
    "trend_1y_pct": -2.5
   },
   {
@@ -7251,6 +8298,9 @@
    "retail": 41700,
    "market": 21177,
    "risk_score": 73,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -7271,6 +8321,9 @@
    "retail": 67500,
    "market": 21808,
    "risk_score": 58,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -7294,6 +8347,9 @@
    "retail": 10800,
    "market": 12051,
    "risk_score": 54,
+   "dealer": 13784,
+   "trend_3m_pct": -3.4,
+   "trend_6m_pct": -9,
    "trend_1y_pct": -8.1
   },
   {
@@ -7316,6 +8372,9 @@
    "retail": 10400,
    "market": 11415,
    "risk_score": 37,
+   "dealer": 13658,
+   "trend_3m_pct": -7,
+   "trend_6m_pct": -4.3,
    "trend_1y_pct": -3.4
   },
   {
@@ -7339,6 +8398,9 @@
    "retail": 8500,
    "market": 9351,
    "risk_score": 34,
+   "dealer": 10464,
+   "trend_3m_pct": -4.9,
+   "trend_6m_pct": -8.9,
    "trend_1y_pct": 0.9
   },
   {
@@ -7361,6 +8423,9 @@
    "retail": 35800,
    "market": 26207,
    "risk_score": 33,
+   "dealer": 31712,
+   "trend_3m_pct": -0.7,
+   "trend_6m_pct": 0.1,
    "trend_1y_pct": 4.9
   },
   {
@@ -7383,6 +8448,9 @@
    "retail": 34500,
    "market": 24658,
    "risk_score": 30,
+   "dealer": 30368,
+   "trend_3m_pct": 2.9,
+   "trend_6m_pct": 7.7,
    "trend_1y_pct": 7.2
   },
   {
@@ -7405,6 +8473,9 @@
    "retail": 35800,
    "market": 18341,
    "risk_score": 42,
+   "dealer": 19225,
+   "trend_3m_pct": 0.6,
+   "trend_6m_pct": 0.3,
    "trend_1y_pct": 5.5
   },
   {
@@ -7424,6 +8495,9 @@
    "retail": 48100,
    "market": 30308,
    "risk_score": 60,
+   "dealer": 33886,
+   "trend_3m_pct": -0.6,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": -3.9
   },
   {
@@ -7446,6 +8520,9 @@
    "retail": 12300,
    "market": 11502,
    "risk_score": 27,
+   "dealer": 13840,
+   "trend_3m_pct": 0.8,
+   "trend_6m_pct": 0.3,
    "trend_1y_pct": 4.4
   },
   {
@@ -7467,6 +8544,9 @@
    "retail": 13700,
    "market": 13059,
    "risk_score": 56,
+   "dealer": 14303,
+   "trend_3m_pct": -5.8,
+   "trend_6m_pct": -7.2,
    "trend_1y_pct": -4.6
   },
   {
@@ -7489,6 +8569,9 @@
    "retail": 13300,
    "market": 12427,
    "risk_score": 57,
+   "dealer": 14520,
+   "trend_3m_pct": 3.8,
+   "trend_6m_pct": -4.6,
    "trend_1y_pct": -1.3
   },
   {
@@ -7510,6 +8593,9 @@
    "retail": 11400,
    "market": 11605,
    "risk_score": 26,
+   "dealer": 13013,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 5.1,
    "trend_1y_pct": 8.4
   },
   {
@@ -7532,6 +8618,9 @@
    "retail": 16900,
    "market": 16175,
    "risk_score": 31,
+   "dealer": 19676,
+   "trend_3m_pct": -2.4,
+   "trend_6m_pct": 0.6,
    "trend_1y_pct": 4
   },
   {
@@ -7553,6 +8642,9 @@
    "retail": 14900,
    "market": 13364,
    "risk_score": 56,
+   "dealer": 15581,
+   "trend_3m_pct": -4.8,
+   "trend_6m_pct": 4.8,
    "trend_1y_pct": -0.9
   },
   {
@@ -7574,6 +8666,9 @@
    "retail": 67700,
    "market": 22296,
    "risk_score": 59,
+   "dealer": 26730,
+   "trend_3m_pct": 1.6,
+   "trend_6m_pct": 3,
    "trend_1y_pct": 1.4
   },
   {
@@ -7594,6 +8689,9 @@
    "retail": 44400,
    "market": 22259,
    "risk_score": 20,
+   "dealer": 25037,
+   "trend_3m_pct": 9.1,
+   "trend_6m_pct": 17.1,
    "trend_1y_pct": 24
   },
   {
@@ -7615,6 +8713,9 @@
    "retail": 45700,
    "market": 23529,
    "risk_score": 23,
+   "dealer": 26236,
+   "trend_3m_pct": 6.4,
+   "trend_6m_pct": 6.6,
    "trend_1y_pct": 15.1
   },
   {
@@ -7636,6 +8737,9 @@
    "retail": 48900,
    "market": 18955,
    "risk_score": 37,
+   "dealer": 21865,
+   "trend_3m_pct": -0.3,
+   "trend_6m_pct": 4,
    "trend_1y_pct": 11.6
   },
   {
@@ -7659,6 +8763,9 @@
    "retail": 7100,
    "market": 5027,
    "risk_score": 52,
+   "dealer": 5866,
+   "trend_3m_pct": 3.3,
+   "trend_6m_pct": 0.4,
    "trend_1y_pct": -0.1
   },
   {
@@ -7681,6 +8788,9 @@
    "retail": 10600,
    "market": 8172,
    "risk_score": 42,
+   "dealer": 9119,
+   "trend_3m_pct": -1.9,
+   "trend_6m_pct": -4.4,
    "trend_1y_pct": 6.4
   },
   {
@@ -7702,6 +8812,9 @@
    "retail": 10800,
    "market": 6723,
    "risk_score": 40,
+   "dealer": 7702,
+   "trend_3m_pct": 9.6,
+   "trend_6m_pct": 7.8,
    "trend_1y_pct": 12.9
   },
   {
@@ -7724,6 +8837,9 @@
    "retail": 31300,
    "market": 15792,
    "risk_score": 19,
+   "dealer": 18502,
+   "trend_3m_pct": 5.3,
+   "trend_6m_pct": 7.1,
    "trend_1y_pct": 15.7
   },
   {
@@ -7745,6 +8861,9 @@
    "retail": 53800,
    "market": 17283,
    "risk_score": 63,
+   "dealer": 18318,
+   "trend_3m_pct": -2.9,
+   "trend_6m_pct": -5.2,
    "trend_1y_pct": -3.8
   },
   {
@@ -7768,6 +8887,9 @@
    "retail": 20600,
    "market": 12233,
    "risk_score": 35,
+   "dealer": 14277,
+   "trend_3m_pct": 2,
+   "trend_6m_pct": 5.1,
    "trend_1y_pct": 13.6
   },
   {
@@ -7789,6 +8911,9 @@
    "retail": 9800,
    "market": 9709,
    "risk_score": 17,
+   "dealer": 10675,
+   "trend_3m_pct": 2.4,
+   "trend_6m_pct": 1.8,
    "trend_1y_pct": 12.3
   },
   {
@@ -7811,6 +8936,9 @@
    "retail": 9400,
    "market": 8559,
    "risk_score": 23,
+   "dealer": 9882,
+   "trend_3m_pct": -3.5,
+   "trend_6m_pct": 1.8,
    "trend_1y_pct": 8.7
   },
   {
@@ -7834,6 +8962,9 @@
    "retail": 8200,
    "market": 7097,
    "risk_score": 32,
+   "dealer": 7786,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 1.1,
    "trend_1y_pct": 2.6
   },
   {
@@ -7854,6 +8985,9 @@
    "retail": 34500,
    "market": 19312,
    "risk_score": 31,
+   "dealer": 21478,
+   "trend_3m_pct": -4.5,
+   "trend_6m_pct": -0.3,
    "trend_1y_pct": 8.9
   },
   {
@@ -7875,6 +9009,9 @@
    "retail": 31400,
    "market": 15068,
    "risk_score": 36,
+   "dealer": 19535,
+   "trend_3m_pct": -5.5,
+   "trend_6m_pct": -2.6,
    "trend_1y_pct": 1.9
   },
   {
@@ -7895,6 +9032,9 @@
    "retail": 32500,
    "market": 15497,
    "risk_score": 14,
+   "dealer": 16435,
+   "trend_3m_pct": 2.3,
+   "trend_6m_pct": 8,
    "trend_1y_pct": 19.1
   },
   {
@@ -7916,6 +9056,9 @@
    "retail": 32400,
    "market": 14916,
    "risk_score": 73,
+   "dealer": 18608,
+   "trend_3m_pct": 1.1,
+   "trend_6m_pct": 1.1,
    "trend_1y_pct": -12.1
   },
   {
@@ -7936,6 +9079,9 @@
    "retail": 39700,
    "market": 13323,
    "risk_score": 67,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": null
   },
   {
@@ -7959,6 +9105,9 @@
    "retail": 18300,
    "market": 8468,
    "risk_score": 36,
+   "dealer": 10114,
+   "trend_3m_pct": 1.5,
+   "trend_6m_pct": 4.6,
    "trend_1y_pct": 7.5
   },
   {
@@ -7982,6 +9131,9 @@
    "retail": 15800,
    "market": 13142,
    "risk_score": 36,
+   "dealer": 15154,
+   "trend_3m_pct": 5.6,
+   "trend_6m_pct": 2.2,
    "trend_1y_pct": 9.7
   },
   {
@@ -8004,6 +9156,9 @@
    "retail": 14700,
    "market": 11858,
    "risk_score": 31,
+   "dealer": 13020,
+   "trend_3m_pct": 2,
+   "trend_6m_pct": 2.1,
    "trend_1y_pct": 14.1
   },
   {
@@ -8025,6 +9180,9 @@
    "retail": null,
    "market": 15041,
    "risk_score": 29,
+   "dealer": 18757,
+   "trend_3m_pct": -5.9,
+   "trend_6m_pct": 11,
    "trend_1y_pct": 7.3
   },
   {
@@ -8045,6 +9203,9 @@
    "retail": null,
    "market": 9407,
    "risk_score": 59,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -8066,6 +9227,9 @@
    "retail": null,
    "market": 15210,
    "risk_score": 15,
+   "dealer": 17472,
+   "trend_3m_pct": 7.3,
+   "trend_6m_pct": 20.8,
    "trend_1y_pct": 18.6
   },
   {
@@ -8087,6 +9251,9 @@
    "retail": 15400,
    "market": 18580,
    "risk_score": 38,
+   "dealer": 21244,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": 0.5,
    "trend_1y_pct": 4.3
   },
   {
@@ -8107,6 +9274,9 @@
    "retail": null,
    "market": 23376,
    "risk_score": 20,
+   "dealer": 23641,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 3.2,
    "trend_1y_pct": 33.1
   },
   {
@@ -8128,6 +9298,9 @@
    "retail": null,
    "market": 21540,
    "risk_score": 20,
+   "dealer": 25697,
+   "trend_3m_pct": 1.9,
+   "trend_6m_pct": 12.4,
    "trend_1y_pct": 14.3
   },
   {
@@ -8149,6 +9322,9 @@
    "retail": null,
    "market": 18584,
    "risk_score": 17,
+   "dealer": 21720,
+   "trend_3m_pct": 33.8,
+   "trend_6m_pct": 50.3,
    "trend_1y_pct": 68
   },
   {
@@ -8170,6 +9346,9 @@
    "retail": null,
    "market": 14194,
    "risk_score": 30,
+   "dealer": 16796,
+   "trend_3m_pct": 8.7,
+   "trend_6m_pct": 26.6,
    "trend_1y_pct": 31
   },
   {
@@ -8191,6 +9370,9 @@
    "retail": null,
    "market": 16931,
    "risk_score": 55,
+   "dealer": 19293,
+   "trend_3m_pct": -10.2,
+   "trend_6m_pct": -11.6,
    "trend_1y_pct": 0.7
   },
   {
@@ -8211,6 +9393,9 @@
    "retail": null,
    "market": 18655,
    "risk_score": 67,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": -3.3
   },
   {
@@ -8231,6 +9416,9 @@
    "retail": null,
    "market": 30470,
    "risk_score": 38,
+   "dealer": 35368,
+   "trend_3m_pct": 0.6,
+   "trend_6m_pct": 0.6,
    "trend_1y_pct": 5.2
   },
   {
@@ -8252,6 +9440,9 @@
    "retail": null,
    "market": 22169,
    "risk_score": 82,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": -6.3
   },
   {
@@ -8273,6 +9464,9 @@
    "retail": 15400,
    "market": 21805,
    "risk_score": 26,
+   "dealer": 24461,
+   "trend_3m_pct": -2.6,
+   "trend_6m_pct": -0.9,
    "trend_1y_pct": 8.8
   },
   {
@@ -8293,6 +9487,9 @@
    "retail": 17500,
    "market": 24125,
    "risk_score": 13,
+   "dealer": 24597,
+   "trend_3m_pct": -7.8,
+   "trend_6m_pct": 3.4,
    "trend_1y_pct": 19.8
   },
   {
@@ -8314,6 +9511,9 @@
    "retail": 9300,
    "market": 21868,
    "risk_score": 35,
+   "dealer": 24470,
+   "trend_3m_pct": -2,
+   "trend_6m_pct": -3.4,
    "trend_1y_pct": 3.8
   },
   {
@@ -8333,6 +9533,9 @@
    "retail": null,
    "market": 26379,
    "risk_score": 51,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -8354,6 +9557,9 @@
    "retail": null,
    "market": 22727,
    "risk_score": 17,
+   "dealer": 27398,
+   "trend_3m_pct": 11.3,
+   "trend_6m_pct": 12.1,
    "trend_1y_pct": 18.8
   },
   {
@@ -8374,6 +9580,9 @@
    "retail": null,
    "market": 24864,
    "risk_score": 44,
+   "dealer": 28685,
+   "trend_3m_pct": 4.3,
+   "trend_6m_pct": 2.7,
    "trend_1y_pct": -1.5
   },
   {
@@ -8393,6 +9602,9 @@
    "retail": null,
    "market": 24741,
    "risk_score": 63,
+   "dealer": 29692,
+   "trend_3m_pct": 10,
+   "trend_6m_pct": 9.1,
    "trend_1y_pct": -10.9
   },
   {
@@ -8413,6 +9625,9 @@
    "retail": null,
    "market": 26262,
    "risk_score": 39,
+   "dealer": 29724,
+   "trend_3m_pct": 1.8,
+   "trend_6m_pct": 6.8,
    "trend_1y_pct": 5
   },
   {
@@ -8433,6 +9648,9 @@
    "retail": null,
    "market": 21881,
    "risk_score": 33,
+   "dealer": 23205,
+   "trend_3m_pct": 4.8,
+   "trend_6m_pct": 4.8,
    "trend_1y_pct": 7.6
   },
   {
@@ -8453,6 +9671,9 @@
    "retail": null,
    "market": 29424,
    "risk_score": 57,
+   "dealer": 35274,
+   "trend_3m_pct": -8.1,
+   "trend_6m_pct": -9,
    "trend_1y_pct": -6
   },
   {
@@ -8474,6 +9695,9 @@
    "retail": 125700,
    "market": 46824,
    "risk_score": 52,
+   "dealer": 51992,
+   "trend_3m_pct": 2.3,
+   "trend_6m_pct": 10.3,
    "trend_1y_pct": 4
   },
   {
@@ -8496,6 +9720,9 @@
    "retail": 79100,
    "market": 45268,
    "risk_score": 37,
+   "dealer": 50082,
+   "trend_3m_pct": 0.5,
+   "trend_6m_pct": 1.9,
    "trend_1y_pct": 4.3
   },
   {
@@ -8517,6 +9744,9 @@
    "retail": 360300,
    "market": 56340,
    "risk_score": 83,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": -43.1,
    "trend_1y_pct": -43.1
   },
   {
@@ -8538,6 +9768,9 @@
    "retail": null,
    "market": 18223,
    "risk_score": 28,
+   "dealer": 21768,
+   "trend_3m_pct": 2.2,
+   "trend_6m_pct": 5.8,
    "trend_1y_pct": 5.5
   },
   {
@@ -8558,6 +9791,9 @@
    "retail": null,
    "market": 22781,
    "risk_score": 24,
+   "dealer": 26497,
+   "trend_3m_pct": 1,
+   "trend_6m_pct": 5.2,
    "trend_1y_pct": 9.6
   },
   {
@@ -8580,6 +9816,9 @@
    "retail": null,
    "market": 26046,
    "risk_score": 19,
+   "dealer": 31465,
+   "trend_3m_pct": 3.2,
+   "trend_6m_pct": 5.8,
    "trend_1y_pct": 13.6
   },
   {
@@ -8599,6 +9838,9 @@
    "retail": 6550,
    "market": 7499,
    "risk_score": 46,
+   "dealer": 8402,
+   "trend_3m_pct": -1.6,
+   "trend_6m_pct": -0.4,
    "trend_1y_pct": 4.9
   },
   {
@@ -8619,6 +9861,9 @@
    "retail": 8350,
    "market": 8772,
    "risk_score": 50,
+   "dealer": 9894,
+   "trend_3m_pct": -3.9,
+   "trend_6m_pct": -1.7,
    "trend_1y_pct": 0.7
   },
   {
@@ -8638,6 +9883,9 @@
    "retail": 63250,
    "market": 44329,
    "risk_score": 77,
+   "dealer": 51244,
+   "trend_3m_pct": -11.4,
+   "trend_6m_pct": -15.8,
    "trend_1y_pct": -14.8
   },
   {
@@ -8659,6 +9907,9 @@
    "retail": 45800,
    "market": 39821,
    "risk_score": 38,
+   "dealer": 43883,
+   "trend_3m_pct": -0.6,
+   "trend_6m_pct": 2.7,
    "trend_1y_pct": 15.1
   },
   {
@@ -8681,6 +9932,9 @@
    "retail": 36650,
    "market": 36632,
    "risk_score": 47,
+   "dealer": 42514,
+   "trend_3m_pct": -1.5,
+   "trend_6m_pct": 5,
    "trend_1y_pct": 7.1
   },
   {
@@ -8702,6 +9956,9 @@
    "retail": 39250,
    "market": 33069,
    "risk_score": 37,
+   "dealer": 37421,
+   "trend_3m_pct": -1.9,
+   "trend_6m_pct": 5.2,
    "trend_1y_pct": 14.6
   },
   {
@@ -8723,6 +9980,9 @@
    "retail": 61400,
    "market": 45644,
    "risk_score": 65,
+   "dealer": 54602,
+   "trend_3m_pct": 0.3,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": -3.2
   },
   {
@@ -8743,6 +10003,9 @@
    "retail": 111700,
    "market": 38739,
    "risk_score": 65,
+   "dealer": 48615,
+   "trend_3m_pct": -2.2,
+   "trend_6m_pct": -10.5,
    "trend_1y_pct": -15.2
   },
   {
@@ -8762,6 +10025,9 @@
    "retail": null,
    "market": 86854,
    "risk_score": 79,
+   "dealer": 101084,
+   "trend_3m_pct": 1.1,
+   "trend_6m_pct": 2.2,
    "trend_1y_pct": -4.8
   },
   {
@@ -8781,6 +10047,9 @@
    "retail": 70300,
    "market": 54045,
    "risk_score": 69,
+   "dealer": 63662,
+   "trend_3m_pct": -4.3,
+   "trend_6m_pct": -4.8,
    "trend_1y_pct": -2.9
   },
   {
@@ -8802,6 +10071,9 @@
    "retail": null,
    "market": 13449,
    "risk_score": 17,
+   "dealer": 17378,
+   "trend_3m_pct": 6.5,
+   "trend_6m_pct": 22.9,
    "trend_1y_pct": 38.5
   },
   {
@@ -8821,6 +10093,9 @@
    "retail": null,
    "market": 2231,
    "risk_score": 32,
+   "dealer": 2364,
+   "trend_3m_pct": 6.1,
+   "trend_6m_pct": 7.9,
    "trend_1y_pct": 19.9
   },
   {
@@ -8841,6 +10116,9 @@
    "retail": 61100,
    "market": 39266,
    "risk_score": 70,
+   "dealer": 48084,
+   "trend_3m_pct": -2.9,
+   "trend_6m_pct": -4.2,
    "trend_1y_pct": -5.3
   },
   {
@@ -8863,6 +10141,9 @@
    "retail": null,
    "market": 16740,
    "risk_score": 43,
+   "dealer": 20255,
+   "trend_3m_pct": 1.2,
+   "trend_6m_pct": 0.9,
    "trend_1y_pct": 1.7
   },
   {
@@ -8885,6 +10166,9 @@
    "retail": null,
    "market": 13979,
    "risk_score": 28,
+   "dealer": 16740,
+   "trend_3m_pct": -1.6,
+   "trend_6m_pct": -4,
    "trend_1y_pct": -11.3
   },
   {
@@ -8906,6 +10190,9 @@
    "retail": null,
    "market": 12984,
    "risk_score": 73,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -8927,6 +10214,9 @@
    "retail": null,
    "market": 3290,
    "risk_score": 27,
+   "dealer": 4129,
+   "trend_3m_pct": 11.1,
+   "trend_6m_pct": 13.8,
    "trend_1y_pct": 24.7
   },
   {
@@ -8948,6 +10238,9 @@
    "retail": 45200,
    "market": 26309,
    "risk_score": 69,
+   "dealer": 30739,
+   "trend_3m_pct": -1.6,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": -4.6
   },
   {
@@ -8971,6 +10264,9 @@
    "retail": 43500,
    "market": 26592,
    "risk_score": 52,
+   "dealer": 30153,
+   "trend_3m_pct": -1,
+   "trend_6m_pct": -5.8,
    "trend_1y_pct": 2.6
   },
   {
@@ -8991,6 +10287,9 @@
    "retail": 44900,
    "market": 25632,
    "risk_score": 37,
+   "dealer": 28635,
+   "trend_3m_pct": 1.5,
+   "trend_6m_pct": 5,
    "trend_1y_pct": 8.6
   },
   {
@@ -9012,6 +10311,9 @@
    "retail": 42700,
    "market": 36408,
    "risk_score": 59,
+   "dealer": 39899,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": -2.2,
    "trend_1y_pct": -1.4
   },
   {
@@ -9033,6 +10335,9 @@
    "retail": 41050,
    "market": 32842,
    "risk_score": 47,
+   "dealer": 36404,
+   "trend_3m_pct": 0.8,
+   "trend_6m_pct": 0.7,
    "trend_1y_pct": 4.3
   },
   {
@@ -9054,6 +10359,9 @@
    "retail": 15650,
    "market": 17879,
    "risk_score": 59,
+   "dealer": 19859,
+   "trend_3m_pct": -3.3,
+   "trend_6m_pct": -2.3,
    "trend_1y_pct": -0.8
   },
   {
@@ -9075,6 +10383,9 @@
    "retail": 50900,
    "market": 39522,
    "risk_score": 59,
+   "dealer": 45393,
+   "trend_3m_pct": -3.6,
+   "trend_6m_pct": 0.1,
    "trend_1y_pct": 0.7
   },
   {
@@ -9098,6 +10409,9 @@
    "retail": 48000,
    "market": 39579,
    "risk_score": 50,
+   "dealer": 42981,
+   "trend_3m_pct": -2.3,
+   "trend_6m_pct": -1.2,
    "trend_1y_pct": 3.2
   },
   {
@@ -9119,6 +10433,9 @@
    "retail": 55400,
    "market": 30266,
    "risk_score": 55,
+   "dealer": 34374,
+   "trend_3m_pct": -1.2,
+   "trend_6m_pct": -2.1,
    "trend_1y_pct": 2.7
   },
   {
@@ -9141,6 +10458,9 @@
    "retail": null,
    "market": 3255,
    "risk_score": 20,
+   "dealer": 4450,
+   "trend_3m_pct": -10.3,
+   "trend_6m_pct": -5.7,
    "trend_1y_pct": 18.7
   },
   {
@@ -9161,6 +10481,9 @@
    "retail": 22700,
    "market": 8990,
    "risk_score": 68,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -9180,6 +10503,9 @@
    "retail": 22000,
    "market": 5948,
    "risk_score": 42,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -9200,6 +10526,9 @@
    "retail": null,
    "market": 2231,
    "risk_score": 40,
+   "dealer": 2508,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": 5.6,
    "trend_1y_pct": 3.6
   },
   {
@@ -9222,6 +10551,9 @@
    "retail": null,
    "market": 4952,
    "risk_score": 17,
+   "dealer": 5755,
+   "trend_3m_pct": 16,
+   "trend_6m_pct": 36.5,
    "trend_1y_pct": 54.7
   },
   {
@@ -9243,6 +10575,9 @@
    "retail": null,
    "market": 4039,
    "risk_score": 20,
+   "dealer": 4782,
+   "trend_3m_pct": 15.1,
+   "trend_6m_pct": 26.7,
    "trend_1y_pct": 44.5
   },
   {
@@ -9264,6 +10599,9 @@
    "retail": null,
    "market": 9329,
    "risk_score": 18,
+   "dealer": 12281,
+   "trend_3m_pct": 7.5,
+   "trend_6m_pct": 4.6,
    "trend_1y_pct": 10.8
   },
   {
@@ -9286,6 +10624,9 @@
    "retail": null,
    "market": 3860,
    "risk_score": 17,
+   "dealer": 4510,
+   "trend_3m_pct": 5.6,
+   "trend_6m_pct": 6.4,
    "trend_1y_pct": 25.6
   },
   {
@@ -9307,6 +10648,9 @@
    "retail": null,
    "market": 4148,
    "risk_score": 17,
+   "dealer": 4579,
+   "trend_3m_pct": 10.6,
+   "trend_6m_pct": 17.4,
    "trend_1y_pct": 51.7
   },
   {
@@ -9328,6 +10672,9 @@
    "retail": null,
    "market": 5553,
    "risk_score": 12,
+   "dealer": 6272,
+   "trend_3m_pct": 8.3,
+   "trend_6m_pct": 23.5,
    "trend_1y_pct": 43.3
   },
   {
@@ -9349,6 +10696,9 @@
    "retail": null,
    "market": 3474,
    "risk_score": 25,
+   "dealer": 3572,
+   "trend_3m_pct": 1.9,
+   "trend_6m_pct": 5,
    "trend_1y_pct": 10.1
   },
   {
@@ -9370,6 +10720,9 @@
    "retail": 5100,
    "market": 4449,
    "risk_score": 19,
+   "dealer": 5325,
+   "trend_3m_pct": -5.9,
+   "trend_6m_pct": 14.1,
    "trend_1y_pct": 16.8
   },
   {
@@ -9391,6 +10744,9 @@
    "retail": null,
    "market": 5088,
    "risk_score": 17,
+   "dealer": 5865,
+   "trend_3m_pct": 7,
+   "trend_6m_pct": 22.9,
    "trend_1y_pct": 31.7
   },
   {
@@ -9411,6 +10767,9 @@
    "retail": 8500,
    "market": 5418,
    "risk_score": 25,
+   "dealer": 6647,
+   "trend_3m_pct": 1,
+   "trend_6m_pct": 8.5,
    "trend_1y_pct": 12.7
   },
   {
@@ -9432,6 +10791,9 @@
    "retail": 11600,
    "market": 8829,
    "risk_score": 26,
+   "dealer": 10311,
+   "trend_3m_pct": 4.9,
+   "trend_6m_pct": -7.3,
    "trend_1y_pct": 6.2
   },
   {
@@ -9453,6 +10815,9 @@
    "retail": null,
    "market": 3282,
    "risk_score": 69,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -9473,6 +10838,9 @@
    "retail": null,
    "market": 1621,
    "risk_score": 61,
+   "dealer": 1889,
+   "trend_3m_pct": -17.4,
+   "trend_6m_pct": -17.2,
    "trend_1y_pct": -16.4
   },
   {
@@ -9493,6 +10861,9 @@
    "retail": 15200,
    "market": 13637,
    "risk_score": 47,
+   "dealer": 15487,
+   "trend_3m_pct": 5.4,
+   "trend_6m_pct": 4.7,
    "trend_1y_pct": 3.3
   },
   {
@@ -9513,6 +10884,9 @@
    "retail": 15200,
    "market": 11122,
    "risk_score": 61,
+   "dealer": 13804,
+   "trend_3m_pct": 5.2,
+   "trend_6m_pct": 7.9,
    "trend_1y_pct": -2.3
   },
   {
@@ -9533,6 +10907,9 @@
    "retail": 17900,
    "market": 14610,
    "risk_score": 50,
+   "dealer": 16873,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": 3.9,
    "trend_1y_pct": 4.2
   },
   {
@@ -9554,6 +10931,9 @@
    "retail": 17900,
    "market": 13915,
    "risk_score": 47,
+   "dealer": 15439,
+   "trend_3m_pct": 6.6,
+   "trend_6m_pct": 4.6,
    "trend_1y_pct": 4.7
   },
   {
@@ -9575,6 +10955,9 @@
    "retail": 21800,
    "market": 15292,
    "risk_score": 58,
+   "dealer": 17391,
+   "trend_3m_pct": -4.3,
+   "trend_6m_pct": -1.7,
    "trend_1y_pct": -3.6
   },
   {
@@ -9595,6 +10978,9 @@
    "retail": 21800,
    "market": 14019,
    "risk_score": 48,
+   "dealer": 16070,
+   "trend_3m_pct": 5.1,
+   "trend_6m_pct": 11.2,
    "trend_1y_pct": 12.7
   },
   {
@@ -9614,6 +11000,9 @@
    "retail": 26700,
    "market": 23825,
    "risk_score": 52,
+   "dealer": 26578,
+   "trend_3m_pct": -5.7,
+   "trend_6m_pct": -1.5,
    "trend_1y_pct": 1.1
   },
   {
@@ -9634,6 +11023,9 @@
    "retail": 22000,
    "market": 15155,
    "risk_score": 50,
+   "dealer": 17144,
+   "trend_3m_pct": 3.4,
+   "trend_6m_pct": 4.8,
    "trend_1y_pct": 7.9
   },
   {
@@ -9654,6 +11046,9 @@
    "retail": 25800,
    "market": 15862,
    "risk_score": 54,
+   "dealer": 18540,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": -0.5,
    "trend_1y_pct": 3.8
   },
   {
@@ -9674,6 +11069,9 @@
    "retail": 25800,
    "market": 13037,
    "risk_score": 61,
+   "dealer": 14978,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": 1.4,
    "trend_1y_pct": 1.6
   },
   {
@@ -9695,6 +11093,9 @@
    "retail": null,
    "market": 7793,
    "risk_score": 62,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": -7.5
   },
   {
@@ -9717,6 +11118,9 @@
    "retail": null,
    "market": 3319,
    "risk_score": 23,
+   "dealer": 3930,
+   "trend_3m_pct": 10,
+   "trend_6m_pct": 11.9,
    "trend_1y_pct": 18.8
   },
   {
@@ -9738,6 +11142,9 @@
    "retail": null,
    "market": 5265,
    "risk_score": 19,
+   "dealer": 5589,
+   "trend_3m_pct": -1.4,
+   "trend_6m_pct": 10.5,
    "trend_1y_pct": 27
   },
   {
@@ -9760,6 +11167,9 @@
    "retail": 7500,
    "market": 5208,
    "risk_score": 25,
+   "dealer": 6143,
+   "trend_3m_pct": 4.1,
+   "trend_6m_pct": -2.3,
    "trend_1y_pct": 7.8
   },
   {
@@ -9783,6 +11193,9 @@
    "retail": null,
    "market": 5055,
    "risk_score": 17,
+   "dealer": 5829,
+   "trend_3m_pct": 2.9,
+   "trend_6m_pct": 7.9,
    "trend_1y_pct": 15.1
   },
   {
@@ -9803,6 +11216,9 @@
    "retail": 20700,
    "market": 7898,
    "risk_score": 39,
+   "dealer": 9583,
+   "trend_3m_pct": 1.2,
+   "trend_6m_pct": 2.5,
    "trend_1y_pct": 7
   },
   {
@@ -9823,6 +11239,9 @@
    "retail": 21400,
    "market": 13472,
    "risk_score": 21,
+   "dealer": 15846,
+   "trend_3m_pct": 5.3,
+   "trend_6m_pct": 18.8,
    "trend_1y_pct": 14.7
   },
   {
@@ -9843,6 +11262,9 @@
    "retail": 10600,
    "market": 7555,
    "risk_score": 12,
+   "dealer": 9441,
+   "trend_3m_pct": 2.9,
+   "trend_6m_pct": 14.9,
    "trend_1y_pct": 33.1
   },
   {
@@ -9863,6 +11285,9 @@
    "retail": 20500,
    "market": 13308,
    "risk_score": 29,
+   "dealer": 15529,
+   "trend_3m_pct": 5.5,
+   "trend_6m_pct": 8.5,
    "trend_1y_pct": 8.8
   },
   {
@@ -9883,6 +11308,9 @@
    "retail": 21300,
    "market": 12768,
    "risk_score": 16,
+   "dealer": 14238,
+   "trend_3m_pct": 4.7,
+   "trend_6m_pct": 15.3,
    "trend_1y_pct": 15.7
   },
   {
@@ -9902,6 +11330,9 @@
    "retail": 22500,
    "market": 13055,
    "risk_score": 24,
+   "dealer": 14772,
+   "trend_3m_pct": 3,
+   "trend_6m_pct": 5.6,
    "trend_1y_pct": 8.5
   },
   {
@@ -9922,6 +11353,9 @@
    "retail": 21300,
    "market": 11326,
    "risk_score": 23,
+   "dealer": 12889,
+   "trend_3m_pct": 4.5,
+   "trend_6m_pct": 6.4,
    "trend_1y_pct": 20.5
   },
   {
@@ -9942,6 +11376,9 @@
    "retail": 2500,
    "market": 3456,
    "risk_score": 52,
+   "dealer": 3921,
+   "trend_3m_pct": -8.4,
+   "trend_6m_pct": -8.7,
    "trend_1y_pct": -5.2
   },
   {
@@ -9962,6 +11399,9 @@
    "retail": null,
    "market": 3384,
    "risk_score": 32,
+   "dealer": 4194,
+   "trend_3m_pct": 1.1,
+   "trend_6m_pct": 4.9,
    "trend_1y_pct": 15.2
   },
   {
@@ -9982,6 +11422,9 @@
    "retail": null,
    "market": 6571,
    "risk_score": 28,
+   "dealer": 7802,
+   "trend_3m_pct": -3,
+   "trend_6m_pct": -15.3,
    "trend_1y_pct": 34.4
   },
   {
@@ -10002,6 +11445,9 @@
    "retail": null,
    "market": 20307,
    "risk_score": 65,
+   "dealer": 25538,
+   "trend_3m_pct": -2.9,
+   "trend_6m_pct": -14.8,
    "trend_1y_pct": -3.1
   },
   {
@@ -10021,6 +11467,9 @@
    "retail": null,
    "market": 21917,
    "risk_score": 32,
+   "dealer": 25600,
+   "trend_3m_pct": 16.2,
+   "trend_6m_pct": 47.3,
    "trend_1y_pct": 78.4
   },
   {
@@ -10040,6 +11489,9 @@
    "retail": 2500,
    "market": 13071,
    "risk_score": 38,
+   "dealer": 14454,
+   "trend_3m_pct": 1.2,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 5.1
   },
   {
@@ -10060,6 +11512,9 @@
    "retail": null,
    "market": 3932,
    "risk_score": 45,
+   "dealer": 4374,
+   "trend_3m_pct": -3.2,
+   "trend_6m_pct": 8.6,
    "trend_1y_pct": 7.4
   },
   {
@@ -10080,6 +11535,9 @@
    "retail": null,
    "market": 1936,
    "risk_score": 65,
+   "dealer": 2415,
+   "trend_3m_pct": -17,
+   "trend_6m_pct": -24.8,
    "trend_1y_pct": -13.8
   },
   {
@@ -10100,6 +11558,9 @@
    "retail": null,
    "market": 3297,
    "risk_score": 29,
+   "dealer": 3926,
+   "trend_3m_pct": -6.9,
+   "trend_6m_pct": -6.7,
    "trend_1y_pct": 5.8
   },
   {
@@ -10121,6 +11582,9 @@
    "retail": null,
    "market": 4303,
    "risk_score": 35,
+   "dealer": 5742,
+   "trend_3m_pct": 3.9,
+   "trend_6m_pct": 1.4,
    "trend_1y_pct": 5.4
   },
   {
@@ -10141,6 +11605,9 @@
    "retail": null,
    "market": 2279,
    "risk_score": 41,
+   "dealer": 2415,
+   "trend_3m_pct": 3.2,
+   "trend_6m_pct": 1.8,
    "trend_1y_pct": -3
   },
   {
@@ -10163,6 +11630,9 @@
    "retail": null,
    "market": 5397,
    "risk_score": 23,
+   "dealer": 6751,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": -11.6,
    "trend_1y_pct": 7.8
   },
   {
@@ -10184,6 +11654,9 @@
    "retail": 6200,
    "market": 4330,
    "risk_score": 17,
+   "dealer": 4783,
+   "trend_3m_pct": 3.7,
+   "trend_6m_pct": 15.4,
    "trend_1y_pct": 39.7
   },
   {
@@ -10203,6 +11676,9 @@
    "retail": null,
    "market": 19088,
    "risk_score": 61,
+   "dealer": 23572,
+   "trend_3m_pct": -6.1,
+   "trend_6m_pct": -4.2,
    "trend_1y_pct": -14.6
   },
   {
@@ -10222,6 +11698,9 @@
    "retail": 94900,
    "market": 4112,
    "risk_score": 82,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": -7.3
   },
   {
@@ -10242,6 +11721,9 @@
    "retail": 7600,
    "market": 4404,
    "risk_score": 25,
+   "dealer": 4594,
+   "trend_3m_pct": 6.3,
+   "trend_6m_pct": 6.8,
    "trend_1y_pct": 10.5
   },
   {
@@ -10262,6 +11744,9 @@
    "retail": null,
    "market": 29454,
    "risk_score": 29,
+   "dealer": 38607,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": 2.2,
    "trend_1y_pct": 10.3
   },
   {
@@ -10283,6 +11768,9 @@
    "retail": null,
    "market": 70982,
    "risk_score": 17,
+   "dealer": 84249,
+   "trend_3m_pct": 11.3,
+   "trend_6m_pct": 13.4,
    "trend_1y_pct": 23.5
   },
   {
@@ -10303,6 +11791,9 @@
    "retail": null,
    "market": 112102,
    "risk_score": 14,
+   "dealer": 112533,
+   "trend_3m_pct": -2.9,
+   "trend_6m_pct": 86.6,
    "trend_1y_pct": 107.1
   },
   {
@@ -10323,6 +11814,9 @@
    "retail": null,
    "market": 62480,
    "risk_score": 52,
+   "dealer": 81987,
+   "trend_3m_pct": 5.6,
+   "trend_6m_pct": 10.8,
    "trend_1y_pct": 9.6
   },
   {
@@ -10344,6 +11838,9 @@
    "retail": null,
    "market": 198223,
    "risk_score": 26,
+   "dealer": 222680,
+   "trend_3m_pct": 4.6,
+   "trend_6m_pct": 4.7,
    "trend_1y_pct": 8.5
   },
   {
@@ -10365,6 +11862,9 @@
    "retail": 37300,
    "market": 134827,
    "risk_score": 12,
+   "dealer": 157498,
+   "trend_3m_pct": 9.9,
+   "trend_6m_pct": -7.3,
    "trend_1y_pct": 17
   },
   {
@@ -10385,6 +11885,9 @@
    "retail": null,
    "market": 120204,
    "risk_score": 22,
+   "dealer": 122411,
+   "trend_3m_pct": 11.7,
+   "trend_6m_pct": 15.1,
    "trend_1y_pct": 11.2
   },
   {
@@ -10406,6 +11909,9 @@
    "retail": null,
    "market": 80842,
    "risk_score": 18,
+   "dealer": 92898,
+   "trend_3m_pct": 8.5,
+   "trend_6m_pct": 7.8,
    "trend_1y_pct": 18.5
   },
   {
@@ -10428,6 +11934,9 @@
    "retail": null,
    "market": 3095,
    "risk_score": 30,
+   "dealer": 3812,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -1.8,
    "trend_1y_pct": 10.5
   },
   {
@@ -10447,6 +11956,9 @@
    "retail": null,
    "market": 4574,
    "risk_score": 53,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 1.9
   },
   {
@@ -10468,6 +11980,9 @@
    "retail": null,
    "market": 2993,
    "risk_score": 29,
+   "dealer": 3226,
+   "trend_3m_pct": 12.2,
+   "trend_6m_pct": 20.2,
    "trend_1y_pct": 32.3
   },
   {
@@ -10490,6 +12005,9 @@
    "retail": null,
    "market": 7123,
    "risk_score": 22,
+   "dealer": 8530,
+   "trend_3m_pct": 8.1,
+   "trend_6m_pct": 30.7,
    "trend_1y_pct": 13.4
   },
   {
@@ -10510,6 +12028,9 @@
    "retail": 20500,
    "market": 8174,
    "risk_score": 61,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -10529,6 +12050,9 @@
    "retail": 23400,
    "market": 7247,
    "risk_score": 54,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -10551,6 +12075,9 @@
    "retail": null,
    "market": 3966,
    "risk_score": 18,
+   "dealer": 4326,
+   "trend_3m_pct": 4.8,
+   "trend_6m_pct": 8.9,
    "trend_1y_pct": 24.5
   },
   {
@@ -10573,6 +12100,9 @@
    "retail": null,
    "market": 2814,
    "risk_score": 36,
+   "dealer": 3241,
+   "trend_3m_pct": 10.2,
+   "trend_6m_pct": 18,
    "trend_1y_pct": 13.4
   },
   {
@@ -10593,6 +12123,9 @@
    "retail": null,
    "market": 3381,
    "risk_score": 22,
+   "dealer": 3664,
+   "trend_3m_pct": 17.7,
+   "trend_6m_pct": 22.7,
    "trend_1y_pct": 46
   },
   {
@@ -10613,6 +12146,9 @@
    "retail": 1200,
    "market": 2957,
    "risk_score": 33,
+   "dealer": 3491,
+   "trend_3m_pct": -3.3,
+   "trend_6m_pct": -6.1,
    "trend_1y_pct": 8.8
   },
   {
@@ -10632,6 +12168,9 @@
    "retail": null,
    "market": 2819,
    "risk_score": 41,
+   "dealer": 3420,
+   "trend_3m_pct": 5.3,
+   "trend_6m_pct": 9.7,
    "trend_1y_pct": 2.9
   },
   {
@@ -10652,6 +12191,9 @@
    "retail": null,
    "market": 2238,
    "risk_score": 58,
+   "dealer": 2573,
+   "trend_3m_pct": -4.7,
+   "trend_6m_pct": -10,
    "trend_1y_pct": -3.5
   },
   {
@@ -10672,6 +12214,9 @@
    "retail": 1700,
    "market": 2825,
    "risk_score": 15,
+   "dealer": 3330,
+   "trend_3m_pct": 4.3,
+   "trend_6m_pct": 31.3,
    "trend_1y_pct": 21.8
   },
   {
@@ -10693,6 +12238,9 @@
    "retail": null,
    "market": 2508,
    "risk_score": 66,
+   "dealer": 3071,
+   "trend_3m_pct": -6.6,
+   "trend_6m_pct": -4.3,
    "trend_1y_pct": -9.4
   },
   {
@@ -10713,6 +12261,9 @@
    "retail": null,
    "market": 2788,
    "risk_score": 29,
+   "dealer": 3184,
+   "trend_3m_pct": 6.8,
+   "trend_6m_pct": -7.6,
    "trend_1y_pct": 5.1
   },
   {
@@ -10733,6 +12284,9 @@
    "retail": null,
    "market": 3255,
    "risk_score": 22,
+   "dealer": 3541,
+   "trend_3m_pct": 17.7,
+   "trend_6m_pct": 12.5,
    "trend_1y_pct": 22.7
   },
   {
@@ -10752,6 +12306,9 @@
    "retail": null,
    "market": 2819,
    "risk_score": 22,
+   "dealer": 2819,
+   "trend_3m_pct": 0.6,
+   "trend_6m_pct": 2.8,
    "trend_1y_pct": 34
   },
   {
@@ -10774,6 +12331,9 @@
    "retail": null,
    "market": 3895,
    "risk_score": 17,
+   "dealer": 4461,
+   "trend_3m_pct": 4.3,
+   "trend_6m_pct": 15.8,
    "trend_1y_pct": 41.2
   },
   {
@@ -10794,6 +12354,9 @@
    "retail": 3700,
    "market": 22082,
    "risk_score": 26,
+   "dealer": 25646,
+   "trend_3m_pct": 10.9,
+   "trend_6m_pct": 9.4,
    "trend_1y_pct": 8.3
   },
   {
@@ -10814,6 +12377,9 @@
    "retail": null,
    "market": 9947,
    "risk_score": 81,
+   "dealer": null,
+   "trend_3m_pct": -20.4,
+   "trend_6m_pct": -25,
    "trend_1y_pct": -28.3
   },
   {
@@ -10834,6 +12400,9 @@
    "retail": null,
    "market": 25019,
    "risk_score": 68,
+   "dealer": 31270,
+   "trend_3m_pct": -8.1,
+   "trend_6m_pct": -44.7,
    "trend_1y_pct": -7.3
   },
   {
@@ -10855,6 +12424,9 @@
    "retail": null,
    "market": 3159,
    "risk_score": 16,
+   "dealer": 3316,
+   "trend_3m_pct": -3.3,
+   "trend_6m_pct": 4.3,
    "trend_1y_pct": 29.2
   },
   {
@@ -10877,6 +12449,9 @@
    "retail": null,
    "market": 3123,
    "risk_score": 13,
+   "dealer": 3773,
+   "trend_3m_pct": -4.7,
+   "trend_6m_pct": 5.1,
    "trend_1y_pct": 26
   },
   {
@@ -10897,6 +12472,9 @@
    "retail": null,
    "market": 3510,
    "risk_score": 38,
+   "dealer": 4410,
+   "trend_3m_pct": 12.9,
+   "trend_6m_pct": 16.9,
    "trend_1y_pct": 5.5
   },
   {
@@ -10918,6 +12496,9 @@
    "retail": null,
    "market": 2727,
    "risk_score": 59,
+   "dealer": 3629,
+   "trend_3m_pct": -13.8,
+   "trend_6m_pct": -18.4,
    "trend_1y_pct": -3.7
   },
   {
@@ -10939,6 +12520,9 @@
    "retail": null,
    "market": 4502,
    "risk_score": 28,
+   "dealer": 5034,
+   "trend_3m_pct": -8.3,
+   "trend_6m_pct": 16.7,
    "trend_1y_pct": 9.6
   },
   {
@@ -10962,6 +12546,9 @@
    "retail": null,
    "market": 4927,
    "risk_score": 63,
+   "dealer": 6521,
+   "trend_3m_pct": 7.2,
+   "trend_6m_pct": 4,
    "trend_1y_pct": -6.6
   },
   {
@@ -10984,6 +12571,9 @@
    "retail": null,
    "market": 6610,
    "risk_score": 42,
+   "dealer": 7250,
+   "trend_3m_pct": 2.5,
+   "trend_6m_pct": -3.9,
    "trend_1y_pct": -5.5
   },
   {
@@ -11003,6 +12593,9 @@
    "retail": null,
    "market": 13308,
    "risk_score": 34,
+   "dealer": 17366,
+   "trend_3m_pct": 21.1,
+   "trend_6m_pct": 15.4,
    "trend_1y_pct": 30.2
   },
   {
@@ -11025,6 +12618,9 @@
    "retail": null,
    "market": 12369,
    "risk_score": 14,
+   "dealer": 12491,
+   "trend_3m_pct": 1.8,
+   "trend_6m_pct": 5.4,
    "trend_1y_pct": 12.6
   },
   {
@@ -11046,6 +12642,9 @@
    "retail": null,
    "market": 2421,
    "risk_score": 37,
+   "dealer": 2771,
+   "trend_3m_pct": 9.9,
+   "trend_6m_pct": -7.3,
    "trend_1y_pct": 7.3
   },
   {
@@ -11068,6 +12667,9 @@
    "retail": null,
    "market": 2701,
    "risk_score": 62,
+   "dealer": 3173,
+   "trend_3m_pct": 14.5,
+   "trend_6m_pct": 5.6,
    "trend_1y_pct": -7.5
   },
   {
@@ -11089,6 +12691,9 @@
    "retail": 9700,
    "market": 5833,
    "risk_score": 16,
+   "dealer": 5920,
+   "trend_3m_pct": 11.6,
+   "trend_6m_pct": 29.2,
    "trend_1y_pct": 51.8
   },
   {
@@ -11110,6 +12715,9 @@
    "retail": null,
    "market": 5810,
    "risk_score": 31,
+   "dealer": 6165,
+   "trend_3m_pct": 8.6,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": 6.2
   },
   {
@@ -11131,6 +12739,9 @@
    "retail": 12300,
    "market": 5967,
    "risk_score": 15,
+   "dealer": 5967,
+   "trend_3m_pct": 37.9,
+   "trend_6m_pct": 53.6,
    "trend_1y_pct": 48.3
   },
   {
@@ -11155,6 +12766,9 @@
    "retail": null,
    "market": 7013,
    "risk_score": 34,
+   "dealer": 7558,
+   "trend_3m_pct": -8,
+   "trend_6m_pct": 3.9,
    "trend_1y_pct": 4.2
   },
   {
@@ -11176,6 +12790,9 @@
    "retail": 16500,
    "market": 5893,
    "risk_score": 50,
+   "dealer": null,
+   "trend_3m_pct": 3.6,
+   "trend_6m_pct": 4.2,
    "trend_1y_pct": 4.2
   },
   {
@@ -11197,6 +12814,9 @@
    "retail": 20700,
    "market": 6739,
    "risk_score": 66,
+   "dealer": 8401,
+   "trend_3m_pct": 1.7,
+   "trend_6m_pct": -0.8,
    "trend_1y_pct": -0.2
   },
   {
@@ -11217,6 +12837,9 @@
    "retail": 18300,
    "market": 5103,
    "risk_score": 74,
+   "dealer": null,
+   "trend_3m_pct": -6.2,
+   "trend_6m_pct": -6.2,
    "trend_1y_pct": -5.2
   },
   {
@@ -11236,6 +12859,9 @@
    "retail": 23800,
    "market": 9836,
    "risk_score": 83,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -11256,6 +12882,9 @@
    "retail": 16600,
    "market": 4973,
    "risk_score": 17,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": -1.3,
    "trend_1y_pct": 20.2
   },
   {
@@ -11278,6 +12907,9 @@
    "retail": 15000,
    "market": 6134,
    "risk_score": 43,
+   "dealer": 6666,
+   "trend_3m_pct": 4.6,
+   "trend_6m_pct": 5.2,
    "trend_1y_pct": 5.2
   },
   {
@@ -11299,6 +12931,9 @@
    "retail": 15000,
    "market": 8469,
    "risk_score": 61,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -11319,6 +12954,9 @@
    "retail": 2400,
    "market": 3154,
    "risk_score": 32,
+   "dealer": 3700,
+   "trend_3m_pct": 2.2,
+   "trend_6m_pct": 1.8,
    "trend_1y_pct": 3.3
   },
   {
@@ -11340,6 +12978,9 @@
    "retail": null,
    "market": 3149,
    "risk_score": 13,
+   "dealer": 3203,
+   "trend_3m_pct": 11.2,
+   "trend_6m_pct": 19.1,
    "trend_1y_pct": 34.4
   },
   {
@@ -11363,6 +13004,9 @@
    "retail": 2100,
    "market": 3379,
    "risk_score": 23,
+   "dealer": 3896,
+   "trend_3m_pct": 6.9,
+   "trend_6m_pct": -2.3,
    "trend_1y_pct": 4.6
   },
   {
@@ -11386,6 +13030,9 @@
    "retail": null,
    "market": 4532,
    "risk_score": 17,
+   "dealer": 5212,
+   "trend_3m_pct": 17.6,
+   "trend_6m_pct": 18.6,
    "trend_1y_pct": 13.7
   },
   {
@@ -11409,6 +13056,9 @@
    "retail": null,
    "market": 7218,
    "risk_score": 20,
+   "dealer": 8751,
+   "trend_3m_pct": 4.8,
+   "trend_6m_pct": 10.7,
    "trend_1y_pct": 18.8
   },
   {
@@ -11430,6 +13080,9 @@
    "retail": null,
    "market": 3855,
    "risk_score": 39,
+   "dealer": 4940,
+   "trend_3m_pct": -4.4,
+   "trend_6m_pct": -8.2,
    "trend_1y_pct": -0.8
   },
   {
@@ -11452,6 +13105,9 @@
    "retail": 2400,
    "market": 3514,
    "risk_score": 23,
+   "dealer": 4216,
+   "trend_3m_pct": 3.5,
+   "trend_6m_pct": 11.7,
    "trend_1y_pct": 9.3
   },
   {
@@ -11474,6 +13130,9 @@
    "retail": null,
    "market": 7013,
    "risk_score": 32,
+   "dealer": 7821,
+   "trend_3m_pct": -9.3,
+   "trend_6m_pct": -10.4,
    "trend_1y_pct": 1.9
   },
   {
@@ -11497,6 +13156,9 @@
    "retail": 3000,
    "market": 3274,
    "risk_score": 22,
+   "dealer": 3782,
+   "trend_3m_pct": 2.9,
+   "trend_6m_pct": 3,
    "trend_1y_pct": 13.1
   },
   {
@@ -11518,6 +13180,9 @@
    "retail": null,
    "market": 3450,
    "risk_score": 18,
+   "dealer": 4301,
+   "trend_3m_pct": 7.9,
+   "trend_6m_pct": 8.6,
    "trend_1y_pct": 23
   },
   {
@@ -11539,6 +13204,9 @@
    "retail": null,
    "market": 3274,
    "risk_score": 59,
+   "dealer": 3679,
+   "trend_3m_pct": 2.1,
+   "trend_6m_pct": 1,
    "trend_1y_pct": -4.7
   },
   {
@@ -11560,6 +13228,9 @@
    "retail": 2300,
    "market": 4696,
    "risk_score": 20,
+   "dealer": 4979,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": 5.5,
    "trend_1y_pct": 7.3
   },
   {
@@ -11582,6 +13253,9 @@
    "retail": null,
    "market": 5227,
    "risk_score": 32,
+   "dealer": 6480,
+   "trend_3m_pct": 2.4,
+   "trend_6m_pct": 7,
    "trend_1y_pct": 2.1
   },
   {
@@ -11605,6 +13279,9 @@
    "retail": null,
    "market": 9524,
    "risk_score": 37,
+   "dealer": 9988,
+   "trend_3m_pct": 0.9,
+   "trend_6m_pct": 6.8,
    "trend_1y_pct": 6.1
   },
   {
@@ -11627,6 +13304,9 @@
    "retail": null,
    "market": 3956,
    "risk_score": 47,
+   "dealer": 4561,
+   "trend_3m_pct": 4.1,
+   "trend_6m_pct": 6.1,
    "trend_1y_pct": 1.2
   },
   {
@@ -11648,6 +13328,9 @@
    "retail": null,
    "market": 5292,
    "risk_score": 18,
+   "dealer": 6439,
+   "trend_3m_pct": 19.3,
+   "trend_6m_pct": 21.3,
    "trend_1y_pct": 25.3
   },
   {
@@ -11670,6 +13353,9 @@
    "retail": null,
    "market": 4656,
    "risk_score": 51,
+   "dealer": 5467,
+   "trend_3m_pct": -0.7,
+   "trend_6m_pct": -5,
    "trend_1y_pct": -1.7
   },
   {
@@ -11690,6 +13376,9 @@
    "retail": null,
    "market": 9224,
    "risk_score": 26,
+   "dealer": 10378,
+   "trend_3m_pct": 23.8,
+   "trend_6m_pct": 21.6,
    "trend_1y_pct": 29
   },
   {
@@ -11709,6 +13398,9 @@
    "retail": null,
    "market": 23049,
    "risk_score": 83,
+   "dealer": null,
+   "trend_3m_pct": null,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -11726,6 +13418,9 @@
    "retail": null,
    "market": 3394,
    "risk_score": 63,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 5.8
   },
   {
@@ -11745,6 +13440,9 @@
    "retail": null,
    "market": 18276,
    "risk_score": 38,
+   "dealer": 21420,
+   "trend_3m_pct": 5,
+   "trend_6m_pct": 5.6,
    "trend_1y_pct": 5.9
   },
   {
@@ -11767,6 +13465,9 @@
    "retail": 3700,
    "market": 4875,
    "risk_score": 49,
+   "dealer": 5564,
+   "trend_3m_pct": -13,
+   "trend_6m_pct": -15.9,
    "trend_1y_pct": -2.7
   },
   {
@@ -11790,6 +13491,9 @@
    "retail": null,
    "market": 5975,
    "risk_score": 44,
+   "dealer": 6943,
+   "trend_3m_pct": -7,
+   "trend_6m_pct": -7.9,
    "trend_1y_pct": -1
   },
   {
@@ -11812,6 +13516,9 @@
    "retail": null,
    "market": 5835,
    "risk_score": 75,
+   "dealer": 6948,
+   "trend_3m_pct": -2.7,
+   "trend_6m_pct": -5.1,
    "trend_1y_pct": -11.4
   },
   {
@@ -11832,6 +13539,9 @@
    "retail": 6000,
    "market": 7390,
    "risk_score": 42,
+   "dealer": 8210,
+   "trend_3m_pct": -4.4,
+   "trend_6m_pct": -6.3,
    "trend_1y_pct": -2.9
   },
   {
@@ -11854,6 +13564,9 @@
    "retail": 2800,
    "market": 6577,
    "risk_score": 47,
+   "dealer": 7161,
+   "trend_3m_pct": -6.1,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": 0.4
   },
   {
@@ -11875,6 +13588,9 @@
    "retail": null,
    "market": 15507,
    "risk_score": 18,
+   "dealer": 18973,
+   "trend_3m_pct": -0.1,
+   "trend_6m_pct": 9.7,
    "trend_1y_pct": 15.2
   },
   {
@@ -11896,6 +13612,9 @@
    "retail": null,
    "market": 16104,
    "risk_score": 17,
+   "dealer": 17597,
+   "trend_3m_pct": 0.8,
+   "trend_6m_pct": 13.4,
    "trend_1y_pct": 16.6
   },
   {
@@ -11916,6 +13635,9 @@
    "retail": 5900,
    "market": 7801,
    "risk_score": 35,
+   "dealer": 8872,
+   "trend_3m_pct": -7.1,
+   "trend_6m_pct": 3.2,
    "trend_1y_pct": 4.8
   },
   {
@@ -11936,6 +13658,9 @@
    "retail": 20100,
    "market": 17124,
    "risk_score": 26,
+   "dealer": 19880,
+   "trend_3m_pct": 1.2,
+   "trend_6m_pct": 6.7,
    "trend_1y_pct": 14.9
   },
   {
@@ -11957,6 +13682,9 @@
    "retail": null,
    "market": 15497,
    "risk_score": 33,
+   "dealer": 18091,
+   "trend_3m_pct": -0.3,
+   "trend_6m_pct": 3.9,
    "trend_1y_pct": 7.3
   },
   {
@@ -11978,6 +13706,9 @@
    "retail": null,
    "market": 13962,
    "risk_score": 17,
+   "dealer": 17697,
+   "trend_3m_pct": 22.1,
+   "trend_6m_pct": 32.6,
    "trend_1y_pct": 19
   },
   {
@@ -11999,6 +13730,9 @@
    "retail": 22000,
    "market": 13235,
    "risk_score": 39,
+   "dealer": 16365,
+   "trend_3m_pct": -2.1,
+   "trend_6m_pct": 16.7,
    "trend_1y_pct": 8.3
   },
   {
@@ -12020,6 +13754,9 @@
    "retail": null,
    "market": 10568,
    "risk_score": 32,
+   "dealer": 12595,
+   "trend_3m_pct": -0.8,
+   "trend_6m_pct": 4.3,
    "trend_1y_pct": 9.5
   },
   {
@@ -12040,6 +13777,9 @@
    "retail": null,
    "market": 15473,
    "risk_score": 66,
+   "dealer": 19447,
+   "trend_3m_pct": -5.8,
+   "trend_6m_pct": -19.7,
    "trend_1y_pct": -12
   },
   {
@@ -12061,6 +13801,9 @@
    "retail": null,
    "market": 3534,
    "risk_score": 16,
+   "dealer": 3805,
+   "trend_3m_pct": 9,
+   "trend_6m_pct": 4.7,
    "trend_1y_pct": 20.8
   },
   {
@@ -12083,6 +13826,9 @@
    "retail": 3200,
    "market": 3493,
    "risk_score": 32,
+   "dealer": 4015,
+   "trend_3m_pct": -8.1,
+   "trend_6m_pct": -5.5,
    "trend_1y_pct": 8.5
   },
   {
@@ -12105,6 +13851,9 @@
    "retail": 3900,
    "market": 4816,
    "risk_score": 17,
+   "dealer": 5651,
+   "trend_3m_pct": 1.3,
+   "trend_6m_pct": 0.9,
    "trend_1y_pct": 25.1
   },
   {
@@ -12126,6 +13875,9 @@
    "retail": null,
    "market": 8147,
    "risk_score": 57,
+   "dealer": 9565,
+   "trend_3m_pct": -1.4,
+   "trend_6m_pct": 3.8,
    "trend_1y_pct": 1.6
   },
   {
@@ -12148,6 +13900,9 @@
    "retail": 3900,
    "market": 3921,
    "risk_score": 62,
+   "dealer": 4425,
+   "trend_3m_pct": -15.8,
+   "trend_6m_pct": -4.5,
    "trend_1y_pct": -15.5
   },
   {
@@ -12169,6 +13924,9 @@
    "retail": 3400,
    "market": 5339,
    "risk_score": 23,
+   "dealer": 6389,
+   "trend_3m_pct": -0.9,
+   "trend_6m_pct": -3.5,
    "trend_1y_pct": 6
   },
   {
@@ -12191,6 +13949,9 @@
    "retail": 2700,
    "market": 5217,
    "risk_score": 27,
+   "dealer": 5766,
+   "trend_3m_pct": -1.1,
+   "trend_6m_pct": -2.2,
    "trend_1y_pct": 4.4
   },
   {
@@ -12211,6 +13972,9 @@
    "retail": 11600,
    "market": 11778,
    "risk_score": 21,
+   "dealer": 13582,
+   "trend_3m_pct": 1.7,
+   "trend_6m_pct": -2.2,
    "trend_1y_pct": 7.8
   },
   {
@@ -12232,6 +13996,9 @@
    "retail": null,
    "market": 12141,
    "risk_score": 25,
+   "dealer": 12184,
+   "trend_3m_pct": 2.8,
+   "trend_6m_pct": 2,
    "trend_1y_pct": 17.6
   },
   {
@@ -12253,6 +14020,9 @@
    "retail": null,
    "market": 11000,
    "risk_score": 64,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 5.7
   },
   {
@@ -12274,6 +14044,9 @@
    "retail": 2100,
    "market": 3492,
    "risk_score": 60,
+   "dealer": 3839,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": -7.5,
    "trend_1y_pct": -6.5
   },
   {
@@ -12295,6 +14068,9 @@
    "retail": null,
    "market": 14326,
    "risk_score": 16,
+   "dealer": 16230,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": 6.4,
    "trend_1y_pct": 22.4
   },
   {
@@ -12316,6 +14092,9 @@
    "retail": 2800,
    "market": 3835,
    "risk_score": 43,
+   "dealer": 4208,
+   "trend_3m_pct": -7.8,
+   "trend_6m_pct": -1.5,
    "trend_1y_pct": -4.9
   },
   {
@@ -12336,6 +14115,9 @@
    "retail": 11100,
    "market": 14506,
    "risk_score": 21,
+   "dealer": 15478,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": -3.1,
    "trend_1y_pct": 12.1
   },
   {
@@ -12357,6 +14139,9 @@
    "retail": null,
    "market": 9197,
    "risk_score": 13,
+   "dealer": 10454,
+   "trend_3m_pct": 3.5,
+   "trend_6m_pct": 11.3,
    "trend_1y_pct": 19.4
   },
   {
@@ -12377,6 +14162,9 @@
    "retail": null,
    "market": 10454,
    "risk_score": 25,
+   "dealer": 12829,
+   "trend_3m_pct": -0.3,
+   "trend_6m_pct": -1.6,
    "trend_1y_pct": 18.1
   },
   {
@@ -12398,6 +14186,9 @@
    "retail": null,
    "market": 11545,
    "risk_score": 26,
+   "dealer": 13253,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": 0.4,
    "trend_1y_pct": 12
   },
   {
@@ -12420,6 +14211,9 @@
    "retail": 18800,
    "market": 20447,
    "risk_score": 31,
+   "dealer": 25528,
+   "trend_3m_pct": -1.1,
+   "trend_6m_pct": -2.5,
    "trend_1y_pct": 7.6
   },
   {
@@ -12441,6 +14235,9 @@
    "retail": 24000,
    "market": 13913,
    "risk_score": 29,
+   "dealer": 16196,
+   "trend_3m_pct": 3.5,
+   "trend_6m_pct": 5.9,
    "trend_1y_pct": 6
   },
   {
@@ -12462,6 +14259,9 @@
    "retail": null,
    "market": 5997,
    "risk_score": 52,
+   "dealer": 7329,
+   "trend_3m_pct": -7,
+   "trend_6m_pct": -3.4,
    "trend_1y_pct": -1.4
   },
   {
@@ -12482,6 +14282,9 @@
    "retail": null,
    "market": 12012,
    "risk_score": 44,
+   "dealer": 14604,
+   "trend_3m_pct": 1.8,
+   "trend_6m_pct": 0.8,
    "trend_1y_pct": -5.3
   },
   {
@@ -12504,6 +14307,9 @@
    "retail": 2400,
    "market": 3186,
    "risk_score": 42,
+   "dealer": 3793,
+   "trend_3m_pct": -11.2,
+   "trend_6m_pct": -12.1,
    "trend_1y_pct": -5.3
   },
   {
@@ -12526,6 +14332,9 @@
    "retail": 2400,
    "market": 3914,
    "risk_score": 14,
+   "dealer": 4572,
+   "trend_3m_pct": -1.2,
+   "trend_6m_pct": 9.9,
    "trend_1y_pct": 12.8
   },
   {
@@ -12546,6 +14355,9 @@
    "retail": 3300,
    "market": 4606,
    "risk_score": 17,
+   "dealer": 5388,
+   "trend_3m_pct": 5.5,
+   "trend_6m_pct": 11.4,
    "trend_1y_pct": 17.9
   },
   {
@@ -12568,6 +14380,9 @@
    "retail": 4500,
    "market": 5146,
    "risk_score": 14,
+   "dealer": 5781,
+   "trend_3m_pct": 6.8,
+   "trend_6m_pct": 7.7,
    "trend_1y_pct": 29.7
   },
   {
@@ -12591,6 +14406,9 @@
    "retail": null,
    "market": 7449,
    "risk_score": 28,
+   "dealer": 9958,
+   "trend_3m_pct": 8.7,
+   "trend_6m_pct": 9.3,
    "trend_1y_pct": 13.3
   },
   {
@@ -12612,6 +14430,9 @@
    "retail": 6400,
    "market": 4577,
    "risk_score": 36,
+   "dealer": 5428,
+   "trend_3m_pct": 4.4,
+   "trend_6m_pct": 5.8,
    "trend_1y_pct": 6.3
   },
   {
@@ -12633,6 +14454,9 @@
    "retail": 2200,
    "market": 4649,
    "risk_score": 38,
+   "dealer": 5040,
+   "trend_3m_pct": -4.6,
+   "trend_6m_pct": -0.5,
    "trend_1y_pct": -2.5
   },
   {
@@ -12654,6 +14478,9 @@
    "retail": null,
    "market": 5122,
    "risk_score": 72,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -12677,6 +14504,9 @@
    "retail": 5300,
    "market": 6128,
    "risk_score": 9,
+   "dealer": 6173,
+   "trend_3m_pct": -1.6,
+   "trend_6m_pct": 7.5,
    "trend_1y_pct": 22.4
   },
   {
@@ -12698,6 +14528,9 @@
    "retail": null,
    "market": 4582,
    "risk_score": 29,
+   "dealer": null,
+   "trend_3m_pct": 2,
+   "trend_6m_pct": 7.6,
    "trend_1y_pct": 9.6
   },
   {
@@ -12719,6 +14552,9 @@
    "retail": null,
    "market": 7620,
    "risk_score": 41,
+   "dealer": 8827,
+   "trend_3m_pct": -6.5,
+   "trend_6m_pct": -9.9,
    "trend_1y_pct": -2.1
   },
   {
@@ -12742,6 +14578,9 @@
    "retail": 3400,
    "market": 6985,
    "risk_score": 38,
+   "dealer": 7682,
+   "trend_3m_pct": -5.7,
+   "trend_6m_pct": -2.6,
    "trend_1y_pct": 2.8
   },
   {
@@ -12762,6 +14601,9 @@
    "retail": null,
    "market": 12184,
    "risk_score": 42,
+   "dealer": 14252,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": 4.3,
    "trend_1y_pct": 7.8
   },
   {
@@ -12785,6 +14627,9 @@
    "retail": 2400,
    "market": 4147,
    "risk_score": 38,
+   "dealer": 4803,
+   "trend_3m_pct": 1.4,
+   "trend_6m_pct": -0.5,
    "trend_1y_pct": 6.5
   },
   {
@@ -12807,6 +14652,9 @@
    "retail": 3400,
    "market": 4624,
    "risk_score": 43,
+   "dealer": 5897,
+   "trend_3m_pct": -1.3,
+   "trend_6m_pct": -3.5,
    "trend_1y_pct": 6.5
   },
   {
@@ -12828,6 +14676,9 @@
    "retail": 7300,
    "market": 5896,
    "risk_score": 17,
+   "dealer": 6876,
+   "trend_3m_pct": -5.2,
+   "trend_6m_pct": -4,
    "trend_1y_pct": 7.1
   },
   {
@@ -12850,6 +14701,9 @@
    "retail": 2700,
    "market": 5686,
    "risk_score": 33,
+   "dealer": 6224,
+   "trend_3m_pct": 4.7,
+   "trend_6m_pct": -5.3,
    "trend_1y_pct": 0.7
   },
   {
@@ -12870,6 +14724,9 @@
    "retail": 18700,
    "market": 13556,
    "risk_score": 21,
+   "dealer": 15319,
+   "trend_3m_pct": 8.3,
+   "trend_6m_pct": 16,
    "trend_1y_pct": 15.7
   },
   {
@@ -12890,6 +14747,9 @@
    "retail": null,
    "market": 12386,
    "risk_score": 19,
+   "dealer": 13519,
+   "trend_3m_pct": 3.6,
+   "trend_6m_pct": 15.2,
    "trend_1y_pct": 25.4
   },
   {
@@ -12913,6 +14773,9 @@
    "retail": 2500,
    "market": 3662,
    "risk_score": 29,
+   "dealer": 4192,
+   "trend_3m_pct": -4,
+   "trend_6m_pct": -4,
    "trend_1y_pct": 12.5
   },
   {
@@ -12935,6 +14798,9 @@
    "retail": 2300,
    "market": 3978,
    "risk_score": 50,
+   "dealer": 4524,
+   "trend_3m_pct": -4.6,
+   "trend_6m_pct": -3.3,
    "trend_1y_pct": -4.3
   },
   {
@@ -12955,6 +14821,9 @@
    "retail": 50400,
    "market": 22168,
    "risk_score": 26,
+   "dealer": 27142,
+   "trend_3m_pct": -5.4,
+   "trend_6m_pct": 5.5,
    "trend_1y_pct": 15
   },
   {
@@ -12975,6 +14844,9 @@
    "retail": 85400,
    "market": 22432,
    "risk_score": 36,
+   "dealer": 25372,
+   "trend_3m_pct": -4.1,
+   "trend_6m_pct": -3.2,
    "trend_1y_pct": -1.2
   },
   {
@@ -12996,6 +14868,9 @@
    "retail": 40000,
    "market": 18869,
    "risk_score": 61,
+   "dealer": 23689,
+   "trend_3m_pct": 0.4,
+   "trend_6m_pct": 8.7,
    "trend_1y_pct": 1.1
   },
   {
@@ -13017,6 +14892,9 @@
    "retail": 35000,
    "market": 14907,
    "risk_score": 43,
+   "dealer": 18509,
+   "trend_3m_pct": -2.5,
+   "trend_6m_pct": -1.2,
    "trend_1y_pct": 6.4
   },
   {
@@ -13038,6 +14916,9 @@
    "retail": 38000,
    "market": 12941,
    "risk_score": 47,
+   "dealer": 15017,
+   "trend_3m_pct": 4.2,
+   "trend_6m_pct": 8.4,
    "trend_1y_pct": 4.6
   },
   {
@@ -13058,6 +14939,9 @@
    "retail": 59900,
    "market": 33038,
    "risk_score": 83,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": null,
    "trend_1y_pct": null
   },
   {
@@ -13079,6 +14963,9 @@
    "retail": 37500,
    "market": 21522,
    "risk_score": 33,
+   "dealer": 24066,
+   "trend_3m_pct": 3.4,
+   "trend_6m_pct": 5.2,
    "trend_1y_pct": 5.5
   },
   {
@@ -13099,6 +14986,9 @@
    "retail": 52400,
    "market": 42365,
    "risk_score": 57,
+   "dealer": null,
+   "trend_3m_pct": 0,
+   "trend_6m_pct": 0,
    "trend_1y_pct": 0
   },
   {
@@ -13119,6 +15009,9 @@
    "retail": 40000,
    "market": 28933,
    "risk_score": 36,
+   "dealer": 32544,
+   "trend_3m_pct": -1.9,
+   "trend_6m_pct": -3.1,
    "trend_1y_pct": 10.1
   },
   {
@@ -13140,6 +15033,9 @@
    "retail": 37000,
    "market": 22589,
    "risk_score": 53,
+   "dealer": 27965,
+   "trend_3m_pct": 0.3,
+   "trend_6m_pct": 1.5,
    "trend_1y_pct": 0.7
   },
   {
@@ -13161,6 +15057,9 @@
    "retail": 40000,
    "market": 21862,
    "risk_score": 66,
+   "dealer": 24055,
+   "trend_3m_pct": -3.8,
+   "trend_6m_pct": -3,
    "trend_1y_pct": -14.2
   },
   {
@@ -13182,6 +15081,9 @@
    "retail": 63600,
    "market": 31947,
    "risk_score": 23,
+   "dealer": 37746,
+   "trend_3m_pct": -0.9,
+   "trend_6m_pct": -0.2,
    "trend_1y_pct": 7.1
   },
   {
@@ -13202,6 +15104,9 @@
    "retail": 73100,
    "market": 60546,
    "risk_score": 43,
+   "dealer": 70306,
+   "trend_3m_pct": -3.7,
+   "trend_6m_pct": 0.1,
    "trend_1y_pct": 2.1
   },
   {
@@ -13221,6 +15126,9 @@
    "retail": 10930,
    "market": 13738,
    "risk_score": 83,
+   "dealer": 14332,
+   "trend_3m_pct": -15.4,
+   "trend_6m_pct": -17.8,
    "trend_1y_pct": null
   },
   {
@@ -13242,6 +15150,9 @@
    "retail": null,
    "market": 3596,
    "risk_score": 17,
+   "dealer": 4627,
+   "trend_3m_pct": 7.5,
+   "trend_6m_pct": 9.2,
    "trend_1y_pct": 18.1
   },
   {
@@ -13263,6 +15174,9 @@
    "retail": 2600,
    "market": 4615,
    "risk_score": 41,
+   "dealer": 5249,
+   "trend_3m_pct": -11,
+   "trend_6m_pct": -10.3,
    "trend_1y_pct": -6.1
   },
   {
@@ -13285,6 +15199,9 @@
    "retail": 13200,
    "market": 11096,
    "risk_score": 54,
+   "dealer": 12771,
+   "trend_3m_pct": -4.5,
+   "trend_6m_pct": -5.5,
    "trend_1y_pct": -3.5
   },
   {
@@ -13305,6 +15222,9 @@
    "retail": 7650,
    "market": 9170,
    "risk_score": 24,
+   "dealer": 10616,
+   "trend_3m_pct": 2.4,
+   "trend_6m_pct": 6.4,
    "trend_1y_pct": 13.2
   },
   {
@@ -13327,6 +15247,9 @@
    "retail": 2200,
    "market": 3521,
    "risk_score": 29,
+   "dealer": 3978,
+   "trend_3m_pct": 3.2,
+   "trend_6m_pct": 7,
    "trend_1y_pct": 4.1
   },
   {
@@ -13349,6 +15272,9 @@
    "retail": 19250,
    "market": 17077,
    "risk_score": 47,
+   "dealer": 19018,
+   "trend_3m_pct": -3.8,
+   "trend_6m_pct": -2.7,
    "trend_1y_pct": 1.4
   },
   {
@@ -13368,6 +15294,9 @@
    "retail": 3000,
    "market": 16752,
    "risk_score": 41,
+   "dealer": 18891,
+   "trend_3m_pct": -21.9,
+   "trend_6m_pct": -13.9,
    "trend_1y_pct": 16.7
   },
   {
@@ -13387,6 +15316,9 @@
    "retail": 18700,
    "market": 16325,
    "risk_score": 39,
+   "dealer": 18164,
+   "trend_3m_pct": -1.7,
+   "trend_6m_pct": 3.2,
    "trend_1y_pct": 5.2
   }
  ],

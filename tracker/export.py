@@ -115,6 +115,9 @@ def row_for(slug, name, ref, model, r, featured, material=None, dial=None):
         "retail": num(r["retail_price_usd"]),
         "market": num(r["market_price_usd"]),
         "risk_score": num(r["risk_score"]),
+        "dealer": num(r["dealer_price_usd"]),
+        "trend_3m_pct": num(r["trend_3m_pct"]),
+        "trend_6m_pct": num(r["trend_6m_pct"]),
         "trend_1y_pct": num(r["trend_1y_pct"]),
     }
 
